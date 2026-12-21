@@ -65,7 +65,7 @@
 
     <div class="nav-bar">
       <nav class="wrap mainnav" aria-label="Primary navigation">
-        {% assign keys = 'home,research,projects,resources,publications,people,news,contact' | split: ',' %}
+        {% assign keys = 'home,research,projects,resources,publications,people,collaborators,news,contact' | split: ',' %}
         {% for key in keys %}
           {% assign candidates = allpages | where: 'translation_key', key %}
           {% assign target = candidates | where: 'lang', lang | first %}

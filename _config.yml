@@ -22,10 +22,10 @@ exclude:
 - DESIGN-NOTES.md
 - HANDOFF.md
 - add-website-illustrations.py
-- images/
-- project_docs/
-- ku-cbd.github.io/
-- ku-cbd.github.io_v1/
+- images
+- project_docs
+- ku-cbd.github.io
+- ku-cbd.github.io_v1
 - Gemfile
 - Gemfile.lock
 - Gemfile~
@@ -33,5 +33,5 @@ exclude:
 - assets/css/style.css.bak
 - assets/css/style.css~
 - _layouts/default.html.bak
-- vendor/
-- .bundle/
+- vendor
+- .bundle

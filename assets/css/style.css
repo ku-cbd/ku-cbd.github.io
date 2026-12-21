@@ -210,7 +210,7 @@ button:focus-visible {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 2px 20px;
+  gap: 2px 16px;
   padding-top: 6px;
   padding-bottom: 6px;
 }
@@ -755,6 +755,40 @@ hr {
 
 .project-arrow:hover {
   text-decoration: underline;
+}
+
+/* Collaborators register */
+.collab-item {
+  grid-template-columns: 1fr auto;
+}
+
+.collab-focus {
+  color: var(--muted);
+}
+
+.sector-tag {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: 3px;
+  border: 1px solid var(--border);
+  background: var(--hero-bg);
+  color: var(--heading);
+  white-space: nowrap;
+}
+
+.sector-clinical,
+.sector-veterinary {
+  border-color: var(--accent);
+  color: var(--accent-text);
+}
+
+.sector-industry {
+  border-color: var(--primary);
+  color: var(--primary);
 }
 
 /* Asymmetric featured project spotlight */

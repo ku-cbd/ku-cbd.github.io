@@ -1,0 +1,100 @@
+# Collaborators and partners organised geographically.
+# Each country entry contains a list of collaborators with name, institution,
+# sector (Academic, Clinical, Veterinary, Industry) and optional research focus.
+
+- country: Denmark
+  entries:
+    - name: Lars Hestbjerg Hansen
+      institution: Aarhus University
+      sector: Academic
+    - name: Henrik Pierre Calum
+      institution: Department of Clinical Microbiology, Hvidovre Hospital
+      sector: Clinical
+      focus: Clinical microbiology and NSTI
+    - name: Peder Klement Jensen
+      institution: Bispebjerg Hospital
+      sector: Clinical
+      focus: Clinical research, NSTI
+    - name: Upender Martin Singh
+      institution: Rigshospitalet
+      sector: Clinical
+      focus: Clinical research, NSTI
+    - name: Jette Neisig
+      institution: Hørsholm Hestepraksis
+      sector: Veterinary
+      focus: Equine pastern dermatitis (MUK MAP for Cure)
+
+- country: United Kingdom
+  entries:
+    - name: Martha Clokie
+      institution: Becky Mayer Centre for Phage Research, University of Leicester
+      sector: Academic
+    - name: Andrew Millard
+      institution: Centre for Phage Research, University of Leicester
+      sector: Academic
+    - name: Edouard Galyov
+      institution: Becky Mayer Centre for Phage Research, University of Leicester
+      sector: Academic
+      focus: Phage endolysins
+    - name: Amaya Albalat
+      institution: Institute of Aquaculture, University of Stirling
+      sector: Academic
+      focus: Aquaculture and seafood phage research
+
+- country: Norway
+  entries:
+    - name: Murat V. Ardelan and Glenn Dunshea
+      institution: Norwegian University of Science and Technology (NTNU)
+      sector: Academic
+      focus: Coastal and marine biodiversity (DiverSEA)
+    - name: ACD Pharmaceuticals AS
+      institution: Aquaculture pharmaceutical R&D
+      sector: Industry
+      focus: Aquaculture phage research and biocontrol
+    - name: STIM AS
+      institution: Fish health and biosecurity services
+      sector: Industry
+      focus: Salmonid health and aquaculture biosecurity
+    - name: Lerøy Seafood Group
+      institution: Atlantic salmon aquaculture
+      sector: Industry
+      focus: Field research in salmon farming
+
+- country: Malaysia
+  entries:
+    - name: Heraa Rajandas
+      institution: COMBio, AIMST University
+      sector: Academic
+    - name: Sivachandran Parimannan
+      institution: COMBio, AIMST University
+      sector: Academic
+
+- country: China
+  entries:
+    - name: Yuqing Liu, Qing Zhang and Zhengjie Liu
+      institution: Shandong Academy of Agricultural Sciences
+      sector: Academic
+      focus: Salmonella phages
+    - name: Yuqing Liu
+      institution: Danish-Chinese Center for Microinformatics
+      sector: Academic
+      focus: Computational biodiscovery
+
+- country: Brazil
+  entries:
+    - name: Guilherme Oliveira
+      institution: Universidade Federal do Pará
+      sector: Academic
+
+- country: India
+  entries:
+    - name: B. K. Thelma
+      institution: Department of Genetics, University of Delhi South Campus (UDSC)
+      sector: Academic
+      focus: Human genetics and genomics
+    - name: Kiran Kondabagil
+      institution: Indian Institute of Technology (IIT) Bombay
+      sector: Academic
+    - name: Mohan Chandra Joshi
+      institution: Multidisciplinary Centre for Advanced Research and Studies (MCARS), Jamia Millia Islamia
+      sector: Academic

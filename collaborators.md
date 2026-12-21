@@ -1,0 +1,32 @@
+---
+title: Collaborators and Partners
+layout: default
+permalink: /collaborators/
+lang: en
+translation_key: collaborators
+summary: Academic, clinical and industrial collaborators working with the Computational Phage Biodiscovery Group across One Health.
+---
+Computational phage biodiscovery brings together expertise from computational biology, microbiology, structural biology, microbial ecology, clinical medicine and biotechnology.
+
+Our research is embedded within an international network of academic, clinical and industrial collaborators. Together, we investigate the fundamental biology of bacteriophages and explore their potential applications in human health, animal health, aquaculture and environmental biotechnology.
+
+These collaborations connect computational discovery with experimental validation and practical applications within a One Health framework.
+
+{% for group in site.data.collaborators %}
+<section class="project-section">
+  <h2 class="project-section-title">{{ group.country }}</h2>
+  <ul class="project-list">
+    {% for c in group.entries %}
+      <li class="project-item collab-item">
+        <div class="project-main">
+          <h3>{{ c.name }}</h3>
+          <p class="project-subtitle">{{ c.institution }}{% if c.focus %} · <span class="collab-focus">{{ c.focus }}</span>{% endif %}</p>
+        </div>
+        <div class="project-meta">
+          <span class="sector-tag sector-{{ c.sector | downcase }}">{{ c.sector }}</span>
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}

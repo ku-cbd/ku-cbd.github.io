@@ -9,4 +9,5 @@ translation_key: people
 
 Our research brings together computational, experimental, clinical and veterinary expertise.
 
-[Official KU group and staff information](https://globe.ku.dk/research/hologenomics/sicheritz-group/)
+- [Collaborators and Partners]({{ '/collaborators/' | relative_url }})
+- [Official KU group and staff information](https://globe.ku.dk/research/hologenomics/sicheritz-group/)

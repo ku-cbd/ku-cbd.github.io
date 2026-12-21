@@ -6,6 +6,7 @@ en:
   resources: Resources
   publications: Publications
   people: People
+  collaborators: Collaborators
   news: News
   contact: Contact
   skip: Skip to content
@@ -19,6 +20,7 @@ da:
   resources: Ressourcer
   publications: Publikationer
   people: Personer
+  collaborators: Partnere
   news: Nyheder
   contact: Kontakt
   skip: Gå til indhold
@@ -32,6 +34,7 @@ sv:
   resources: Resurser
   publications: Publikationer
   people: Personer
+  collaborators: Partners
   news: Nyheter
   contact: Kontakt
   skip: Hoppa till innehållet
@@ -45,6 +48,7 @@ de:
   resources: Ressourcen
   publications: Publikationen
   people: Personen
+  collaborators: Partner
   news: Aktuelles
   contact: Kontakt
   skip: Zum Inhalt
@@ -58,6 +62,7 @@ zh:
   resources: 工具与资源
   publications: 论文
   people: 团队
+  collaborators: 合作伙伴
   news: 新闻
   contact: 联系
   skip: 跳转到正文

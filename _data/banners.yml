@@ -194,3 +194,11 @@ project-baps:
   height: 1012
   alt:
     en: Natural history archive illustration featuring a central circular cluster planisphere of complete lytic bacteriophage genomes flanked by museum specimen drawers, genomic folios, independent circular phage genomes and diverse free phage morphologies.
+
+project-phages-in-aquaculture:
+  file: aquaculture.jpg
+  width: 1800
+  height: 600
+  alt:
+    en: Panoramic Victorian natural history illustration of a Nordic fjord with aquaculture pens, Atlantic salmon, kelp, a bacteriophage interacting with a bacterium, magnified rod-shaped bacteria, DNA helix, molecular protein structure, culture dish, flask and leather-bound books.
+    da: Naturhistorisk panoramaillustration af en nordisk fjord med akvakulturanlæg, atlantisk laks, tang, en bakteriofag på en bakterie, forstørrede stavformede bakterier, DNA-spiral, proteinstruktur, petriskål, kolbe og indbundne bøger.

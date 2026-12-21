@@ -8,7 +8,6 @@ research_categories:
   - Applied phage research
 subtitle: Computational phage biodiscovery for sustainable aquaculture
 translation_key: project-phages-in-aquaculture
-banner: salmonphages
 ---
 
 ## Computational phage biodiscovery for sustainable aquaculture
