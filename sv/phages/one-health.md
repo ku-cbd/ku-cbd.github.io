@@ -32,7 +32,7 @@ Dessa globala skattningar kommer från Global Burden of Disease (*The Lancet*, 2
 
 - **Humanhälsa:** [Fagterapi]({{ '/sv/phages/therapy/' | relative_url }}) vid kroniska eller multiresistenta infektioner, såsom protes- och beninfektioner, urinvägsinfektioner och nekrotiserande mjukdelsinfektioner.
 - **Djurhälsa:** Minskning av sjukdomsframkallande och zoonotiska bakterier som *Salmonella* och *Campylobacter* i djurproduktion samt mikrobiologisk forskning kring hudsjukdomar hos hästar ([MUK MAP for Cure]({{ '/sv/projects/muk-map-for-cure/' | relative_url }})).
-- **Akvakultur:** Inom fiskodling är antibiotika starkt begränsade och vacciner saknas mot många bakterier. Fager och fagkodade enzymer undersöks för hållbar [akvakultur]({{ '/projects/phages-in-aquaculture/' | relative_url }}).
+- **Akvakultur:** Inom fiskodling är antibiotika starkt begränsade och vacciner saknas mot många bakterier. Fager och fagkodade enzymer undersöks för hållbar [akvakultur]({{ '/sv/projects/phages-in-aquaculture/' | relative_url }}).
 - **Livsmedel och miljö:** Kontroll av *Listeria*, *Salmonella* och *E. coli* i livsmedelsproduktion, ytdesinfektion och avloppsvatten.
 - **Växtodling:** Bekämpning av bakteriesjukdomar i grödor som tomat, paprika och potatis.
 

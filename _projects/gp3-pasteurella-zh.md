@@ -41,4 +41,4 @@ permalink: /zh/projects/gp3-pasteurella/
 - **项目状态：** 已结题
 - **资助机构与金额：** 挪威海产研究基金（FHF），项目编号 `901707`（950 万挪威克朗）
 - **官方项目记录：** [FHF 项目 901707](https://www.fhf.no/prosjekter/prosjektbasen/901707/)
-- **相关研究：** [水产养殖中的噬菌体（英文）]({{ '/projects/phages-in-aquaculture/' | relative_url }})
+- **相关研究：** [水产养殖中的噬菌体]({{ '/zh/projects/phages-in-aquaculture/' | relative_url }})

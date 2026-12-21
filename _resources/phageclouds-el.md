@@ -14,4 +14,4 @@ image: /assets/images/resources/phageclouds.jpg
 
 - **Διαδικτυακή πλατφόρμα:** [PhageClouds (phageclouds.dk)](https://phageclouds.dk/) και [PhageCompass](https://phagecompass.ku.dk/)
 - **Δημοσίευση:** Rangel-Pineros G et al. (2021), *PhageClouds: An Interactive Computational Resource for Exploring Phage Diversity*, *PHAGE: Therapy, Applications, and Research*, [DOI: 10.1089/phage.2021.0008](https://doi.org/10.1089/phage.2021.0008) ([PubMed: 36158716](https://pubmed.ncbi.nlm.nih.gov/36158716/))
-- **Ερευνητικό πλαίσιο:** [Επισκόπηση έργου PhageClouds (EN)]({{ '/projects/phageclouds/' | relative_url }})
+- **Ερευνητικό πλαίσιο:** [Επισκόπηση έργου PhageClouds]({{ '/el/projects/phageclouds/' | relative_url }})

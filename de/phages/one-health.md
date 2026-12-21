@@ -32,7 +32,7 @@ Diese globalen Schätzungen stammen aus der Global-Burden-of-Disease-Studie (*Th
 
 - **Humangesundheit:** [Phagentherapie]({{ '/de/phages/therapy/' | relative_url }}) bei chronischen oder multiresistenten Infektionen, einschließlich Gelenkprothesen-, Knochen-, Harnwegs- und nekrotisierenden Weichteilinfektionen.
 - **Nutztier- und Tiergesundheit:** Reduktion pathogener und zoonotischer Bakterien wie *Salmonella* und *Campylobacter* sowie Erforschung der mikrobiellen Ökologie bei Hauterkrankungen von Pferden ([MUK MAP for Cure]({{ '/de/projects/muk-map-for-cure/' | relative_url }})).
-- **Aquakultur:** In der Fischzucht ist der Antibiotikaeinsatz stark eingeschränkt und Impfstoffe fehlen für viele Erreger. Phagen und phagenkodierte Enzyme bieten Ansätze für nachhaltige [Aquakultur]({{ '/projects/phages-in-aquaculture/' | relative_url }}).
+- **Aquakultur:** In der Fischzucht ist der Antibiotikaeinsatz stark eingeschränkt und Impfstoffe fehlen für viele Erreger. Phagen und phagenkodierte Enzyme bieten Ansätze für nachhaltige [Aquakultur]({{ '/de/projects/phages-in-aquaculture/' | relative_url }}).
 - **Lebensmittel und Umwelt:** Kontrolle von *Listeria*, *Salmonella* und *E. coli* in der Lebensmittelverarbeitung, Oberflächendesinfektion und Abwasseraufbereitung.
 - **Pflanzenproduktion:** Bekämpfung bakterieller Pflanzenkrankheiten in Kulturen wie Tomaten, Paprika und Kartoffeln.
 

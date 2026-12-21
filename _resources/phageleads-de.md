@@ -14,4 +14,4 @@ PhageLeads ist ein computergestütztes Screening-Werkzeug zur Bewertung der ther
 
 - **Webplattform:** [PhageLeads (phageleads.dk)](https://phageleads.dk/) und [PhageCompass](https://phagecompass.ku.dk/)
 - **Publikation:** Yukgehnaish K et al. (2022), *PhageLeads: Rapid Assessment of Phage Therapeutic Suitability Using an Ensemble Machine Learning Approach*, *Viruses*, [DOI: 10.3390/v14020342](https://doi.org/10.3390/v14020342) ([PubMed: 35215935](https://pubmed.ncbi.nlm.nih.gov/35215935/))
-- **Forschungskontext:** [PhageLeads-Projektüberblick (EN)]({{ '/projects/phageleads/' | relative_url }})
+- **Forschungskontext:** [PhageLeads-Projektüberblick]({{ '/de/projects/phageleads/' | relative_url }})

@@ -41,4 +41,4 @@ Pasteurellose udgør en voksende bakteriel sygdomsudfordring i opdræt af atlant
 - **Status:** Afsluttet
 - **Finansiering:** Fiskeri- og Havbruksnæringens Forskningsfinansiering (FHF), projekt `901707` (9,5 mio. NOK)
 - **Officiel projektregistrering:** [FHF projekt 901707](https://www.fhf.no/prosjekter/prosjektbasen/901707/)
-- **Relateret forskning:** [Phages in Aquaculture (EN)]({{ '/projects/phages-in-aquaculture/' | relative_url }})
+- **Relateret forskning:** [Phages in Aquaculture]({{ '/da/projects/phages-in-aquaculture/' | relative_url }})

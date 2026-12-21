@@ -43,7 +43,7 @@ Danmark har overvåget forbrug af antibiotika og forekomst af resistens hos menn
 
 - **Mennesker.** Fagterapi til patienter med kroniske eller resistente infektioner, for eksempel protese- og knogleinfektioner, urinvejsinfektioner og nekrotiserende bløddelsinfektioner. [Læs om fagterapi]({{ '/da/phages/therapy/' | relative_url }}).
 - **Husdyr.** Fager kan reducere sygdomsfremkaldende bakterier i husdyrproduktionen og dermed behovet for antibiotika, herunder zoonotiske bakterier som *Salmonella* og *Campylobacter* samt hudlidelser hos heste ([MUK MAP for Cure]({{ '/da/projects/muk-map-for-cure/' | relative_url }})).
-- **Akvakultur.** I fiskeopdræt er antibiotikabehandling ofte uønsket, og vacciner findes ikke mod alle sygdomme. Fager og fagkodede enzymer undersøges som biologiske alternativer i [Fager i akvakultur]({{ '/projects/phages-in-aquaculture/' | relative_url }}).
+- **Akvakultur.** I fiskeopdræt er antibiotikabehandling ofte uønsket, og vacciner findes ikke mod alle sygdomme. Fager og fagkodede enzymer undersøges som biologiske alternativer i [Fager i akvakultur]({{ '/da/projects/phages-in-aquaculture/' | relative_url }}).
 - **Fødevarer og miljø.** Fager kan bruges til at fjerne *Listeria*, *Salmonella* og *E. coli* fra fødevarer og produktionsanlæg, forlænge holdbarheden af ferske skaldyr ([SIF-projektet om jomfruhummere]({{ '/da/projects/sif-langoustine-phages/' | relative_url }})) og desinficere overflader. Spildevand er samtidig en rig kilde til nye fager.
 - **Planter.** Fager kan bekæmpe bakterielle sygdomme i afgrøder som tomater, peber og kartofler.
 

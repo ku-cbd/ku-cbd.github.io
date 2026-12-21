@@ -13,4 +13,4 @@ Phager 是 PhageCompass 生态中的计算工具与在线服务，用于在细�
 
 - **在线服务：** [Phager 平台（phager.ku.dk）](https://phager.ku.dk/)
 - **源代码仓库：** [Phager GitHub（ku-cbd/phager）](https://github.com/ku-cbd/phager)
-- **研究背景：** [Phager 项目概览（英文）]({{ '/projects/phager/' | relative_url }})
+- **研究背景：** [Phager 项目概览]({{ '/zh/projects/phager/' | relative_url }})

@@ -22,7 +22,7 @@ Unsere Arbeit reicht von grundlegender Phagenbiologie über computergestützte E
 {% endif %}
 {% endfor %}
 
-{% assign research_projects = site.projects | where: "lang", "en" | where: "kind", "research" | sort: "order" %}
+{% assign research_projects = site.projects | where: "lang", "de" | where: "kind", "research" | sort: "order" %}
 {% if research_projects.size > 0 %}
 <div class="atlas-rule" aria-hidden="true"><span>◆</span></div>
 

@@ -14,4 +14,4 @@ PhageClouds er en interaktiv beregningsressource til at udforske bakteriofagers 
 
 - **Webplatform:** [PhageClouds (phageclouds.dk)](https://phageclouds.dk/) og [PhageCompass](https://phagecompass.ku.dk/)
 - **Publikation:** Rangel-Pineros G et al. (2021), *PhageClouds: An Interactive Computational Resource for Exploring Phage Diversity*, *PHAGE: Therapy, Applications, and Research*, [DOI: 10.1089/phage.2021.0008](https://doi.org/10.1089/phage.2021.0008) ([PubMed: 36158716](https://pubmed.ncbi.nlm.nih.gov/36158716/))
-- **Forskningskontekst:** [PhageClouds projektoversigt (EN)]({{ '/projects/phageclouds/' | relative_url }})
+- **Forskningskontekst:** [PhageClouds projektoversigt]({{ '/da/projects/phageclouds/' | relative_url }})

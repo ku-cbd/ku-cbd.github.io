@@ -14,4 +14,4 @@ PhageClouds 是一个交互式计算资源，利用基于网络的基因组相�
 
 - **在线平台：** [PhageClouds（phageclouds.dk）](https://phageclouds.dk/) 与 [PhageCompass](https://phagecompass.ku.dk/)
 - **代表论文：** Rangel-Pineros G et al. (2021), *PhageClouds: An Interactive Computational Resource for Exploring Phage Diversity*, *PHAGE: Therapy, Applications, and Research*, [DOI: 10.1089/phage.2021.0008](https://doi.org/10.1089/phage.2021.0008) ([PubMed: 36158716](https://pubmed.ncbi.nlm.nih.gov/36158716/))
-- **研究背景：** [PhageClouds 项目概览（英文）]({{ '/projects/phageclouds/' | relative_url }})
+- **研究背景：** [PhageClouds 项目概览]({{ '/zh/projects/phageclouds/' | relative_url }})

@@ -32,14 +32,14 @@ Många av de fager som studeras för terapi har en svans: en proteinkapsid rymme
 
 **Virulenta (lytiska) fager** följer den lytiska cykeln och dödar sin värd. Det är välkarakteriserade virulenta fager som används inom fagterapi.
 
-**Tempererade fager** kan i stället integrera sitt genom i bakteriens kromosom som en profag och ligga vilande under många generationer. Eftersom tempererade fager ibland kan överföra gener mellan bakterier används de normalt inte i fagterapi. Samtidigt har senare forskning visat att gränsen mellan livsformerna inte alltid är skarp och att över hundratusen kompletta lytiska faggenom döljer sig i offentliga bakteriegenom (se [BAPS]({{ '/projects/baps/' | relative_url }})).
+**Tempererade fager** kan i stället integrera sitt genom i bakteriens kromosom som en profag och ligga vilande under många generationer. Eftersom tempererade fager ibland kan överföra gener mellan bakterier används de normalt inte i fagterapi. Samtidigt har senare forskning visat att gränsen mellan livsformerna inte alltid är skarp och att över hundratusen kompletta lytiska faggenom döljer sig i offentliga bakteriegenom (se [BAPS]({{ '/sv/projects/baps/' | relative_url }})).
 
 ## Vad kan fager användas till?
 
 - **Humanmedicin:** behandling av infektioner orsakade av antibiotikaresistenta bakterier. [Läs om fagterapi]({{ '/sv/phages/therapy/' | relative_url }}).
-- **Djurhälsa och akvakultur:** förebyggande och biologisk kontroll av bakterieinfektioner hos husdjur och odlad fisk. [Se Phages in Aquaculture]({{ '/projects/phages-in-aquaculture/' | relative_url }}).
+- **Djurhälsa och akvakultur:** förebyggande och biologisk kontroll av bakterieinfektioner hos husdjur och odlad fisk. [Se Phages in Aquaculture]({{ '/sv/projects/phages-in-aquaculture/' | relative_url }}).
 - **Livsmedelssäkerhet:** bekämpning av sjukdomsframkallande och förskämmande bakterier såsom *Listeria* och *Salmonella* i livsmedelsproduktion.
-- **Bioteknik:** fagenzymer som [endolysiner]({{ '/projects/endolysins/' | relative_url }}) och [depolymeraser]({{ '/projects/depolymerases/' | relative_url }}), fagbaserad diagnostik och fagsatelliter.
+- **Bioteknik:** fagenzymer som [endolysiner]({{ '/sv/projects/endolysins/' | relative_url }}) och [depolymeraser]({{ '/sv/projects/depolymerases/' | relative_url }}), fagbaserad diagnostik och fagsatelliter.
 
 <div class="atlas-rule" aria-hidden="true"><span>◆</span></div>
 

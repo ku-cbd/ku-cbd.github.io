@@ -14,4 +14,4 @@ image: /assets/images/resources/phageleads.png
 
 - **Διαδικτυακή πλατφόρμα:** [PhageLeads (phageleads.dk)](https://phageleads.dk/) και [PhageCompass](https://phagecompass.ku.dk/)
 - **Δημοσίευση:** Yukgehnaish K et al. (2022), *PhageLeads: Rapid Assessment of Phage Therapeutic Suitability Using an Ensemble Machine Learning Approach*, *Viruses*, [DOI: 10.3390/v14020342](https://doi.org/10.3390/v14020342) ([PubMed: 35215935](https://pubmed.ncbi.nlm.nih.gov/35215935/))
-- **Ερευνητικό πλαίσιο:** [Επισκόπηση έργου PhageLeads (EN)]({{ '/projects/phageleads/' | relative_url }})
+- **Ερευνητικό πλαίσιο:** [Επισκόπηση έργου PhageLeads]({{ '/el/projects/phageleads/' | relative_url }})

@@ -41,4 +41,4 @@ permalink: /el/projects/gp3-pasteurella/
 - **Κατάσταση:** Ολοκληρωμένο
 - **Χρηματοδότηση:** Νορβηγικό Ταμείο Έρευνας Αλιείας και Υδατοκαλλιέργειας (FHF), έργο `901707` (9,5 εκατ. NOK)
 - **Επίσημη καταχώριση έργου:** [FHF έργο 901707](https://www.fhf.no/prosjekter/prosjektbasen/901707/)
-- **Σχετική έρευνα:** [Phages in Aquaculture (EN)]({{ '/projects/phages-in-aquaculture/' | relative_url }})
+- **Σχετική έρευνα:** [Phages in Aquaculture]({{ '/el/projects/phages-in-aquaculture/' | relative_url }})

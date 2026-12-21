@@ -13,4 +13,4 @@ Phager ist ein Analysewerkzeug und Webdienst im PhageCompass-Ökosystem zur Iden
 
 - **Webdienst:** [Phager-Plattform (phager.ku.dk)](https://phager.ku.dk/)
 - **Quellcode:** [Phager auf GitHub (ku-cbd/phager)](https://github.com/ku-cbd/phager)
-- **Forschungskontext:** [Phager-Projektüberblick (EN)]({{ '/projects/phager/' | relative_url }})
+- **Forschungskontext:** [Phager-Projektüberblick]({{ '/de/projects/phager/' | relative_url }})

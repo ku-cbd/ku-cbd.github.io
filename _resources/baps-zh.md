@@ -14,4 +14,4 @@ BAPS（Bacteriophages in Assemblies of Prokaryotic Sequences）是一个大规�
 
 - **在线目录：** [BAPS 在线资源（ku-cbd.github.io/BAPS）](https://ku-cbd.github.io/BAPS/)
 - **代表论文：** Perfilyev A et al. (2026), *Large-scale analysis of bacterial genomes reveals thousands of lytic phages*, *Nature Microbiology*, [DOI: 10.1038/s41564-025-02203-4](https://doi.org/10.1038/s41564-025-02203-4) ([PubMed: 41461920](https://pubmed.ncbi.nlm.nih.gov/41461920/))
-- **研究背景：** [BAPS 项目概览（英文）]({{ '/projects/baps/' | relative_url }})
+- **研究背景：** [BAPS 项目概览]({{ '/zh/projects/baps/' | relative_url }})

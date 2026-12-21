@@ -14,4 +14,4 @@ BAPS (Bacteriophages in Assemblies of Prokaryotic Sequences) ist ein groß angel
 
 - **Webkatalog:** [BAPS-Online-Ressource (ku-cbd.github.io/BAPS)](https://ku-cbd.github.io/BAPS/)
 - **Publikation:** Perfilyev A et al. (2026), *Large-scale analysis of bacterial genomes reveals thousands of lytic phages*, *Nature Microbiology*, [DOI: 10.1038/s41564-025-02203-4](https://doi.org/10.1038/s41564-025-02203-4) ([PubMed: 41461920](https://pubmed.ncbi.nlm.nih.gov/41461920/))
-- **Forschungskontext:** [BAPS-Projektüberblick (EN)]({{ '/projects/baps/' | relative_url }})
+- **Forschungskontext:** [BAPS-Projektüberblick]({{ '/de/projects/baps/' | relative_url }})

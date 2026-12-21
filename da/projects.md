@@ -22,13 +22,13 @@ Vores forskning omfatter grundlæggende fagbiologi, beregningsbaseret opdagelse 
 {% endif %}
 {% endfor %}
 
-{% assign research_projects = site.projects | where: "lang", "en" | where: "kind", "research" | sort: "order" %}
+{% assign research_projects = site.projects | where: "lang", "da" | where: "kind", "research" | sort: "order" %}
 {% if research_projects.size > 0 %}
 <div class="atlas-rule" aria-hidden="true"><span>◆</span></div>
 
 <section class="project-section">
   <h2 class="project-section-title">Løbende forskningsprojekter</h2>
-  <p class="project-section-intro">Centrale beregningsbaserede, molekylære og anvendte forskningsaktiviteter i gruppen (projektbeskrivelser på engelsk).</p>
+  <p class="project-section-intro">Centrale beregningsbaserede, molekylære og anvendte forskningsaktiviteter i gruppen.</p>
 
   {% assign portfolio_categories = "Computational biodiscovery,Molecular phage biology,Applied phage research" | split: "," %}
   {% for cat in portfolio_categories %}

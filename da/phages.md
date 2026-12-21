@@ -36,7 +36,7 @@ Mange af de fager, der undersøges til behandling, har hale: et kapsid af protei
 
 Tempererede fager kan bære gener, som ændrer bakteriens egenskaber, blandt andet gener for toksiner og andre virulensfaktorer. De fleste isolater af *Staphylococcus aureus* bærer eksempelvis flere tempererede fager, som kan påvirke bakteriens virulens og dens evne til at undgå immunforsvaret. Gener for antibiotikaresistens kan også findes i faggenomer, men forekommer meget sjældent. På grund af risikoen for at overføre gener anvendes tempererede fager normalt ikke til fagterapi.
 
-Grænsen mellem de to livsformer er ikke altid skarp. Forskning har vist, at virulente fager kan leve sammen med bakterier uden straks at dræbe dem, og at over hundrede tusinde komplette lytiske fager gemmer sig i offentligt tilgængelige bakteriegenomer (se [BAPS]({{ '/projects/baps/' | relative_url }})).
+Grænsen mellem de to livsformer er ikke altid skarp. Forskning har vist, at virulente fager kan leve sammen med bakterier uden straks at dræbe dem, og at over hundrede tusinde komplette lytiske fager gemmer sig i offentligt tilgængelige bakteriegenomer (se [BAPS]({{ '/da/projects/baps/' | relative_url }})).
 
 ## Ekstrem genetisk diversitet
 
@@ -45,9 +45,9 @@ Fager er genetisk meget forskellige. En stor del af fagproteinerne kan i dag ikk
 ## Hvad kan fager bruges til?
 
 - **Human medicin:** behandling af infektioner med antibiotikaresistente bakterier. [Læs om fagterapi]({{ '/da/phages/therapy/' | relative_url }}).
-- **Dyresundhed og akvakultur:** forebyggelse og biologisk kontrol af bakterielle infektioner hos husdyr og opdrætsfisk. [Se Fager i akvakultur]({{ '/projects/phages-in-aquaculture/' | relative_url }}).
+- **Dyresundhed og akvakultur:** forebyggelse og biologisk kontrol af bakterielle infektioner hos husdyr og opdrætsfisk. [Se Fager i akvakultur]({{ '/da/projects/phages-in-aquaculture/' | relative_url }}).
 - **Fødevaresikkerhed:** bekæmpelse af sygdomsfremkaldende og fordærvende bakterier som *Listeria* og *Salmonella* i fødevareproduktionen.
-- **Bioteknologi:** fagenzymer som [endolysiner]({{ '/projects/endolysins/' | relative_url }}) og [depolymeraser]({{ '/projects/depolymerases/' | relative_url }}), fagbaseret diagnostik og fagsatellitter, der kan levere gener til bestemte bakterier.
+- **Bioteknologi:** fagenzymer som [endolysiner]({{ '/da/projects/endolysins/' | relative_url }}) og [depolymeraser]({{ '/da/projects/depolymerases/' | relative_url }}), fagbaseret diagnostik og fagsatellitter, der kan levere gener til bestemte bakterier.
 
 <div class="atlas-rule" aria-hidden="true"><span>◆</span></div>
 

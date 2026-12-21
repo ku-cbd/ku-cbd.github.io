@@ -32,14 +32,14 @@ Viele der für therapeutische Zwecke untersuchten Phagen sind geschwänzte Viren
 
 **Virulente (lytische) Phagen** durchlaufen den lytischen Zyklus und töten ihre Wirtszelle ab. Gut charakterisierte virulente Phagen werden in der Phagentherapie eingesetzt.
 
-**Temperente Phagen** können ihr Genom stattdessen als Prophage in das bakterielle Chromosom integrieren und über viele Generationen inaktiv bleiben. Da temperente Phagen Gene zwischen Bakterien übertragen können, werden sie normalerweise nicht für die Phagentherapie verwendet. Neuere Forschungen zeigen jedoch, dass die Grenze zwischen beiden Lebensweisen nicht immer scharf ist und dass über hunderttausend vollständige lytische Phagengenome in öffentlichen Bakteriengenomen verborgen liegen (siehe [BAPS]({{ '/projects/baps/' | relative_url }})).
+**Temperente Phagen** können ihr Genom stattdessen als Prophage in das bakterielle Chromosom integrieren und über viele Generationen inaktiv bleiben. Da temperente Phagen Gene zwischen Bakterien übertragen können, werden sie normalerweise nicht für die Phagentherapie verwendet. Neuere Forschungen zeigen jedoch, dass die Grenze zwischen beiden Lebensweisen nicht immer scharf ist und dass über hunderttausend vollständige lytische Phagengenome in öffentlichen Bakteriengenomen verborgen liegen (siehe [BAPS]({{ '/de/projects/baps/' | relative_url }})).
 
 ## Wofür können Phagen genutzt werden?
 
 - **Humanmedizin:** Behandlung von Infektionen mit antibiotikaresistenten Bakterien. [Mehr über Phagentherapie]({{ '/de/phages/therapy/' | relative_url }}).
-- **Tiergesundheit und Aquakultur:** Prävention und biologische Kontrolle bakterieller Infektionen bei Nutztieren und Zuchtfischen. [Siehe Phages in Aquaculture]({{ '/projects/phages-in-aquaculture/' | relative_url }}).
+- **Tiergesundheit und Aquakultur:** Prävention und biologische Kontrolle bakterieller Infektionen bei Nutztieren und Zuchtfischen. [Siehe Phages in Aquaculture]({{ '/de/projects/phages-in-aquaculture/' | relative_url }}).
 - **Lebensmittelsicherheit:** Bekämpfung pathogener und verderbniserregender Bakterien wie *Listeria* und *Salmonella* in der Lebensmittelproduktion.
-- **Biotechnologie:** Phagenenzyme wie [Endolysine]({{ '/projects/endolysins/' | relative_url }}) und [Depolymerasen]({{ '/projects/depolymerases/' | relative_url }}), phagenbasierte Diagnostik und Phagensatelliten.
+- **Biotechnologie:** Phagenenzyme wie [Endolysine]({{ '/de/projects/endolysins/' | relative_url }}) und [Depolymerasen]({{ '/de/projects/depolymerases/' | relative_url }}), phagenbasierte Diagnostik und Phagensatelliten.
 
 <div class="atlas-rule" aria-hidden="true"><span>◆</span></div>
 

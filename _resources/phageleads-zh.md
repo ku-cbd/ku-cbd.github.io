@@ -14,4 +14,4 @@ PhageLeads 是一款计算筛查工具，通过检测温和生活史标记、抗
 
 - **在线平台：** [PhageLeads（phageleads.dk）](https://phageleads.dk/) 与 [PhageCompass](https://phagecompass.ku.dk/)
 - **代表论文：** Yukgehnaish K et al. (2022), *PhageLeads: Rapid Assessment of Phage Therapeutic Suitability Using an Ensemble Machine Learning Approach*, *Viruses*, [DOI: 10.3390/v14020342](https://doi.org/10.3390/v14020342) ([PubMed: 35215935](https://pubmed.ncbi.nlm.nih.gov/35215935/))
-- **研究背景：** [PhageLeads 项目概览（英文）]({{ '/projects/phageleads/' | relative_url }})
+- **研究背景：** [PhageLeads 项目概览]({{ '/zh/projects/phageleads/' | relative_url }})

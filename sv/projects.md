@@ -22,7 +22,7 @@ Vår forskning spänner över grundläggande fagbiologi, beräkningsbaserad uppt
 {% endif %}
 {% endfor %}
 
-{% assign research_projects = site.projects | where: "lang", "en" | where: "kind", "research" | sort: "order" %}
+{% assign research_projects = site.projects | where: "lang", "sv" | where: "kind", "research" | sort: "order" %}
 {% if research_projects.size > 0 %}
 <div class="atlas-rule" aria-hidden="true"><span>◆</span></div>
 

@@ -41,4 +41,4 @@ Pasteurellose stellt eine zunehmende bakterielle Krankheitsbelastung in der Zuch
 - **Status:** Abgeschlossen
 - **Förderung:** Norwegischer Forschungsfonds für Fischerei und Aquakultur (FHF), Projekt `901707` (9,5 Mio. NOK)
 - **Offizieller Projekteintrag:** [FHF Projekt 901707](https://www.fhf.no/prosjekter/prosjektbasen/901707/)
-- **Verwandte Forschung:** [Phages in Aquaculture (EN)]({{ '/projects/phages-in-aquaculture/' | relative_url }})
+- **Verwandte Forschung:** [Phages in Aquaculture]({{ '/de/projects/phages-in-aquaculture/' | relative_url }})

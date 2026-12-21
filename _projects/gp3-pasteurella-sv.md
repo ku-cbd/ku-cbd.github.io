@@ -41,4 +41,4 @@ Pasteurellos utgör en växande bakteriell sjukdomsutmaning i odling av atlantla
 - **Status:** Avslutat
 - **Finansiering:** Norska fiskeri- och vattenbruksnäringens forskningsfinansiering (FHF), projekt `901707` (9,5 miljoner NOK)
 - **Officiell projektpost:** [FHF projekt 901707](https://www.fhf.no/prosjekter/prosjektbasen/901707/)
-- **Relaterad forskning:** [Phages in Aquaculture (EN)]({{ '/projects/phages-in-aquaculture/' | relative_url }})
+- **Relaterad forskning:** [Phages in Aquaculture]({{ '/sv/projects/phages-in-aquaculture/' | relative_url }})

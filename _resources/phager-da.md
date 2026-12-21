@@ -13,4 +13,4 @@ Phager er et beregningsværktøj og en webtjeneste i PhageCompass-økosystemet t
 
 - **Webtjeneste:** [Phager-platformen (phager.ku.dk)](https://phager.ku.dk/)
 - **Kildekode:** [Phager på GitHub (ku-cbd/phager)](https://github.com/ku-cbd/phager)
-- **Forskningskontekst:** [Phager projektoversigt (EN)]({{ '/projects/phager/' | relative_url }})
+- **Forskningskontekst:** [Phager projektoversigt]({{ '/da/projects/phager/' | relative_url }})

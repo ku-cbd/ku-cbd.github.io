@@ -13,4 +13,4 @@ banner: project-phager
 
 - **Διαδικτυακή υπηρεσία:** [Πλατφόρμα Phager (phager.ku.dk)](https://phager.ku.dk/)
 - **Αποθετήριο κώδικα:** [Phager στο GitHub (ku-cbd/phager)](https://github.com/ku-cbd/phager)
-- **Ερευνητικό πλαίσιο:** [Επισκόπηση έργου Phager (EN)]({{ '/projects/phager/' | relative_url }})
+- **Ερευνητικό πλαίσιο:** [Επισκόπηση έργου Phager]({{ '/el/projects/phager/' | relative_url }})
