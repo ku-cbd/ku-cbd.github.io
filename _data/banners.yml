@@ -32,6 +32,32 @@ publications:
     en: Scientific illustration of open research notebooks and manuscripts showing bacteriophage morphologies, genome maps, phylogenetic trees and experimental plots.
     da: Videnskabelig illustration af åbne forskningsnotesbøger og manuskripter med bakteriofager, genomkort, fylogenetiske træer og datadiagrammer.
 
+news:
+  pencil:
+    file: news.jpg
+    width: 1800
+    height: 919
+  alt:
+    en: Graphite illustration of a researcher's desk with an open notebook sketching a bacteriophage, bacterium, DNA helix and icosahedral capsid alongside a globe, calendar, sealed letters, pocket watch, fountain pen and magnifying glass.
+    da: Blyantsillustration af et forskerskrivebord med en åben notesbog med skitser af en bakteriofag, bakterie, DNA-helix og kapsid sammen med globus, kalender, breve, lommeur, fyldepen og forstørrelsesglas.
+    sv: Blyertsillustration av ett forskarskrivbord med en öppen anteckningsbok med skisser av en bakteriofag, bakterie, DNA-helix och kapsid tillsammans med jordglob, kalender, brev, fickur, reservoarpenna och förstoringsglas.
+    de: Bleistiftillustration eines Forscherschreibtisches mit offenem Notizbuch mit Skizzen von Bakteriophage, Bakterium, DNA-Helix und Kapsid neben Globus, Kalender, Briefen, Taschenuhr, Füllfederhalter und Lupe.
+    el: Σχέδιο με μολύβι ενός ερευνητικού γραφείου με ανοιχτό σημειωματάριο που απεικονίζει βακτηριοφάγο, βακτήριο, έλικα DNA και καψίδιο, δίπλα σε υδρόγειο, ημερολόγιο, επιστολές, ρολόι τσέπης, πένα και μεγεθυντικό φακό.
+    zh: 铅笔科学插画：研究者书桌上摊开的笔记本绘有噬菌体、细菌、DNA 双螺旋与衣壳，旁有地球仪、台历、信笺、怀表、钢笔与放大镜。
+
+student-projects:
+  pencil:
+    file: students.jpg
+    width: 1800
+    height: 919
+  alt:
+    en: Graphite illustration of a student workbench with a graduation cap atop textbooks, an open notebook sketching a bacteriophage, DNA helix and bacterium, a DNA mug, test tubes, a plaque assay Petri dish and a laptop displaying a protein structure.
+    da: Blyantsillustration af en studerendes arbejdsbord med en studenterhue på bøger, en åben notesbog med skitser af en bakteriofag, DNA og bakterie, kaffekrus med DNA, reagensglas, petriskål med plakassays og en bærbar computer med en proteinstruktur.
+    sv: Blyertsillustration av ett studentbord med examenshatt på böcker, en öppen anteckningsbok med skisser av en bakteriofag, DNA och bakterie, DNA-mugg, provrör, petriskål med plack och en bärbar dator med en proteinstruktur.
+    de: Bleistiftillustration eines studentischen Arbeitsplatzes mit Doktorhut auf Fachbüchern, offenem Notizbuch mit Skizzen von Bakteriophage, DNA und Bakterium, DNA-Tasse, Reagenzgläsern, Petrischale mit Plaques und einem Laptop mit Proteinstruktur.
+    el: Σχέδιο με μολύβι ενός φοιτητικού γραφείου με τήβεννο-καπέλο αποφοίτησης πάνω σε βιβλία, ανοιχτό σημειωματάριο με βακτηριοφάγο, DNA και βακτήριο, δοκιμαστικούς σωλήνες, τρυβλίο με πλάκες και φορητό υπολογιστή με τρισδιάστατη δομή πρωτεΐνης.
+    zh: 铅笔科学插画：学生书桌上放有学位帽与专业书籍、绘有噬菌体与细菌的笔记本、DNA 图案水杯、试管架、噬菌斑培养皿以及展示蛋白质三维结构的笔记本电脑。
+
 phages:
   pencil:
     file: phageevolution.jpg
@@ -111,10 +137,14 @@ collaborators:
   pencil:
     file: collaborators.jpg
     width: 1800
-    height: 1013
+    height: 919
   alt:
-    en: Cartographic pencil and ink world map illustrating international research connections radiating from Copenhagen across Europe, the Americas, Africa, Asia and Oceania, flanked by a compass rose, bound books, dividers and an open network notebook.
-    da: Kartografisk blyants- og tuschillustration af et verdenskort med internationale forskningssamarbejder udgående fra København til Europa, Amerika, Afrika, Asien og Oceanien sammen med kompasrose, bøger, passer og en åben notesbog.
+    en: Graphite cartographic world map showing international research connections radiating from Copenhagen across Europe, South America and Asia, accompanied by a compass rose, drafting dividers and an open notebook sketching a bacteriophage and bacterium.
+    da: Blyantsillustration af et verdenskort med internationale forskningssamarbejder udgående fra København til Europa, Sydamerika og Asien sammen med kompasrose, passer og en åben notesbog med skitser af en bakteriofag og en bakterie.
+    sv: Blyertsillustration av en världskarta med internationella forskningssamarbeten från Köpenhamn till Europa, Sydamerika och Asien, tillsammans med kompassros, passare och en öppen anteckningsbok med skisser av en bakteriofag och en bakterie.
+    de: Bleistiftillustration einer Weltkarte mit internationalen Forschungskooperationen von Kopenhagen nach Europa, Südamerika und Asien, begleitet von einer Kompassrose, einem Stechzirkel und einem offenen Notizbuch mit Skizzen eines Bakteriophagen und eines Bakteriums.
+    el: Σχέδιο με μολύβι παγκόσμιου χάρτη με διεθνείς ερευνητικές συνεργασίες που ξεκινούν από την Κοπεγχάγη προς την Ευρώπη, τη Νότια Αμερική και την Ασία, συνοδευόμενο από ανεμολόγιο, διαβήτη και ανοιχτό σημειωματάριο με σκίτσα βακτηριοφάγου και βακτηρίου.
+    zh: 铅笔手绘世界地图插画，展示从哥本哈根延伸至欧洲、南美洲与亚洲的国际科研合作连线，配以罗盘玫瑰、分规以及绘有噬菌体与细菌草图的摊开笔记本。
 
 phage-engineering:
   file: phageengineering.jpg
