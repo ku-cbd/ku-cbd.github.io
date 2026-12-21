@@ -79,6 +79,15 @@ people:
     en: Natural history expedition illustration showing field researchers collecting water and equine samples alongside a field camp, fjord aquaculture pens, compass and open phage notebook.
     da: Naturhistorisk ekspeditionsillustration med feltforskere, der indsamler vand- og hesteprøver ved en nordisk fjord, sammen med teltlejr, akvakultur, kompas og åben fagnotesbog.
 
+collaborators:
+  pencil:
+    file: collaborators.jpg
+    width: 1800
+    height: 1013
+  alt:
+    en: Cartographic pencil and ink world map illustrating international research connections radiating from Copenhagen across Europe, the Americas, Africa, Asia and Oceania, flanked by a compass rose, bound books, dividers and an open network notebook.
+    da: Kartografisk blyants- og tuschillustration af et verdenskort med internationale forskningssamarbejder udgående fra København til Europa, Amerika, Afrika, Asien og Oceanien sammen med kompasrose, bøger, passer og en åben notesbog.
+
 phage-engineering:
   file: phageengineering.jpg
   width: 1800
