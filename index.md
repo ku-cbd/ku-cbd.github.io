@@ -17,10 +17,20 @@ translation_key: home
   </div>
 </section>
 
+{% assign default_style = site.illustration_style | default: 'victorian' %}
 <div class="grid">
   <article class="card card-illustrated">
     <a class="card-illustrated-media" href="{{ '/projects/' | relative_url }}" tabindex="-1" aria-hidden="true">
-      <img src="{{ '/assets/images/cards/projects.jpg' | relative_url }}" alt="" width="800" height="400" decoding="async">
+      <img
+        src="{% if default_style == 'pencil' %}{{ '/assets/images/cards_pencil/projects.jpg' | relative_url }}{% else %}{{ '/assets/images/cards/projects.jpg' | relative_url }}{% endif %}"
+        data-style-img="true"
+        data-victorian-src="{{ '/assets/images/cards/projects.jpg' | relative_url }}"
+        data-victorian-w="800"
+        data-victorian-h="400"
+        data-pencil-src="{{ '/assets/images/cards_pencil/projects.jpg' | relative_url }}"
+        data-pencil-w="800"
+        data-pencil-h="400"
+        alt="" width="800" height="400" decoding="async">
     </a>
     <div class="card-illustrated-body">
       <h2><a href="{{ '/projects/' | relative_url }}">Projects</a></h2>
@@ -30,7 +40,16 @@ translation_key: home
 
   <article class="card card-illustrated">
     <a class="card-illustrated-media" href="{{ '/resources/' | relative_url }}" tabindex="-1" aria-hidden="true">
-      <img src="{{ '/assets/images/cards/resources.jpg' | relative_url }}" alt="" width="800" height="400" decoding="async">
+      <img
+        src="{% if default_style == 'pencil' %}{{ '/assets/images/cards_pencil/resources.jpg' | relative_url }}{% else %}{{ '/assets/images/cards/resources.jpg' | relative_url }}{% endif %}"
+        data-style-img="true"
+        data-victorian-src="{{ '/assets/images/cards/resources.jpg' | relative_url }}"
+        data-victorian-w="800"
+        data-victorian-h="400"
+        data-pencil-src="{{ '/assets/images/cards_pencil/resources.jpg' | relative_url }}"
+        data-pencil-w="800"
+        data-pencil-h="400"
+        alt="" width="800" height="400" decoding="async">
     </a>
     <div class="card-illustrated-body">
       <h2><a href="{{ '/resources/' | relative_url }}">Resources</a></h2>
@@ -40,7 +59,16 @@ translation_key: home
 
   <article class="card card-illustrated">
     <a class="card-illustrated-media" href="{{ '/people/' | relative_url }}" tabindex="-1" aria-hidden="true">
-      <img src="{{ '/assets/images/cards/people.jpg' | relative_url }}" alt="" width="800" height="400" decoding="async">
+      <img
+        src="{% if default_style == 'pencil' %}{{ '/assets/images/cards_pencil/people.jpg' | relative_url }}{% else %}{{ '/assets/images/cards/people.jpg' | relative_url }}{% endif %}"
+        data-style-img="true"
+        data-victorian-src="{{ '/assets/images/cards/people.jpg' | relative_url }}"
+        data-victorian-w="800"
+        data-victorian-h="400"
+        data-pencil-src="{{ '/assets/images/cards_pencil/people.jpg' | relative_url }}"
+        data-pencil-w="800"
+        data-pencil-h="400"
+        alt="" width="800" height="400" decoding="async">
     </a>
     <div class="card-illustrated-body">
       <h2><a href="{{ '/people/' | relative_url }}">People</a></h2>

@@ -1,4 +1,6 @@
 # Shared illustration banners keyed by translation_key.
+# Each entry can provide a Victorian plate (`file` in /assets/images/banners/)
+# and/or a pencil drawing (`pencil.file` in /assets/images/banners_pencil/).
 # All language variants inherit the same artwork unless overridden in page front matter
 # using `banner: <key-or-filename>` (or `banner: false` to suppress).
 
@@ -6,124 +8,208 @@ home:
   file: home.jpg
   width: 1800
   height: 1012
+  pencil:
+    file: main.jpg
+    width: 1800
+    height: 920
   alt:
-    en: Natural history atlas plate depicting a Nordic coastal landscape, brass microscope, antique globe, four bacteriophage morphologies, phage-bacteria interactions and an open volume with circular genome maps, protein structures and a phylogenetic tree.
-    da: Naturhistorisk atlasillustration med et nordisk kystlandskab, messingmikroskop, globus, fire bakteriofag-morfologier, interaktioner mellem fager og bakterier samt en åben bog med cirkulære genomkort, proteinstrukturer og et fylogenetisk træ.
-    sv: Naturhistorisk atlasillustration med ett nordiskt kustlandskap, mässingsmikroskop, jordglob, fyra bakteriofagmorfologier samt cirkulära genomkartor, proteinstrukturer och ett fylogenetiskt träd.
-    de: Naturhistorische Atlasillustration mit nordischer Küstenlandschaft, Messingmikroskop, Globus, vier Bakteriophagen-Morphologien sowie zirkulären Genomkarten, Proteinstrukturen und einem phylogenetischen Baum.
-    zh: 维多利亚自然史图谱风格插画，描绘北欧海岸景观、黄铜显微镜、地球仪、四种形态各异的噬菌体、噬菌体与细菌相互作用，以及呈现环形基因组图、蛋白质结构和系统发育树的科学典籍。
+    en: Scientific illustration depicting diverse bacteriophage morphologies, bacterial interactions, DNA and evolutionary relationships.
+    da: Videnskabelig illustration med forskellige bakteriofag-morfologier, interaktioner med bakterier, DNA og evolutionære slægtskaber.
+    sv: Vetenskaplig illustration med olika bakteriofagmorfologier, interaktioner med bakterier, DNA och evolutionära samband.
+    de: Wissenschaftliche Illustration verschiedener Bakteriophagen-Morphologien, Bakterieninteraktionen, DNA und evolutionärer Beziehungen.
+    zh: 描绘多种形态噬菌体、噬菌体与细菌相互作用、DNA与进化关系的科学插画。
 
 publications:
   file: publications.jpg
   width: 1800
   height: 1012
+  pencil:
+    file: publications.jpg
+    width: 1800
+    height: 919
   alt:
-    en: Natural history plate of leather-bound scientific monographs and open illustrated volumes showing circular genome rings, phylogenetic trees, bacterial colonies and diverse bacteriophage morphologies alongside a magnifying glass, inkwell, quill and brass dividers.
-    da: Naturhistorisk illustration af indbundne videnskabelige værker og opslåede bøger med cirkulære genomkort, fylogenetiske træer, bakteriekolonier og forskellige bakteriofager sammen med forstørrelsesglas, blækhus, fjerpen og passer.
+    en: Scientific illustration of open research notebooks and manuscripts showing bacteriophage morphologies, genome maps, phylogenetic trees and experimental plots.
+    da: Videnskabelig illustration af åbne forskningsnotesbøger og manuskripter med bakteriofager, genomkort, fylogenetiske træer og datadiagrammer.
 
 research:
   file: research.jpg
   width: 1800
   height: 771
+  pencil:
+    file: research.jpg
+    width: 1800
+    height: 919
   alt:
-    en: Natural history illustration plate depicting bacteriophage morphology, aquatic and terrestrial microbial habitats, a brass microscope, globe and field notebooks.
-    da: Naturhistorisk illustration med bakteriofagers morfologi, mikrobielle levesteder i vand og på land, et messingmikroskop, en globus og feltnotesbøger.
+    en: Scientific illustration depicting bacteriophages interacting with bacterial cells and microbial diversity.
+    da: Videnskabelig illustration af bakteriofager i samspil med bakterieceller og mikrobiel diversitet.
 
 projects:
   file: projects.jpg
   width: 1800
   height: 771
+  pencil:
+    file: projects.jpg
+    width: 1800
+    height: 919
   alt:
-    en: Natural history field study illustration with an expedition tent by a river, a brass microscope, specimen bottles, an agar plate and an open notebook showing bacteriophages and bacteria.
-    da: Naturhistorisk feltstudieillustration med et telt ved en å, et messingmikroskop, prøveflasker, en agarplade og en åben notesbog med bakteriofager og bakterier.
+    en: Scientific illustration depicting phage microbiology experiments, plaque assays, culture vessels and field or laboratory notebooks.
+    da: Videnskabelig illustration af fagmikrobiologi, plakkforsøg, prøveglas og felt- eller laboratorienotesbøger.
 
 resources:
   file: resources.jpg
   width: 1800
   height: 771
+  pencil:
+    file: resources.jpg
+    width: 1800
+    height: 919
   alt:
-    en: Scientific study illustration combining a laboratory workbench, circular genome maps, protein structures, network diagrams, a microscope and bacteriophage morphology.
-    da: Videnskabelig illustration af et arbejdsbord med cirkulære genomkort, proteinstrukturer, netværksdiagrammer, et mikroskop og bakteriofager.
+    en: Scientific illustration combining genomic similarity networks, comparative phage genome maps and diverse bacteriophage morphologies.
+    da: Videnskabelig illustration af genomiske lighedsnetværk, sammenlignende faggenomkort og forskellige bakteriofag-morfologier.
 
 people:
   file: people.jpg
   width: 1800
   height: 771
+  pencil:
+    file: people.jpg
+    width: 1800
+    height: 600
   alt:
-    en: Natural history expedition illustration showing field researchers collecting water samples along a Nordic fjord alongside a field camp, microscope, specimen chest, compass, open notebook, marine microbes and bacteriophages.
-    da: Naturhistorisk ekspeditionsillustration med feltforskere, der indsamler vandprøver ved en nordisk fjord, sammen med teltlejr, mikroskop, prøvekasse, kompas, feltnotesbog, marine mikrober og bakteriofager.
+    en: Natural history expedition illustration showing field researchers collecting water and equine samples alongside a field camp, fjord aquaculture pens, compass and open phage notebook.
+    da: Naturhistorisk ekspeditionsillustration med feltforskere, der indsamler vand- og hesteprøver ved en nordisk fjord, sammen med teltlejr, akvakultur, kompas og åben fagnotesbog.
 
 phage-engineering:
   file: phageengineering.jpg
   width: 1800
   height: 771
+  pencil:
+    file: phageengineering.jpg
+    width: 1800
+    height: 919
   alt:
-    en: Exploded anatomical illustration plate of bacteriophage components including capsid, collar, tail sheath and baseplate, flanked by laboratory instruments and notebooks.
-    da: Anatomisk oversigtsillustration af en bakteriofags dele, herunder kapsid, krave, haleskede og bundplade, omgivet af laboratorieinstrumenter og notesbøger.
+    en: Exploded anatomical illustration of bacteriophage components including capsid, DNA, collar, tail sheath, baseplate and tail fibres alongside structural protein studies.
+    da: Anatomisk oversigtsillustration af en bakteriofags komponenter, herunder kapsid, DNA, krave, haleskede, bundplade og halefibre samt proteinstrukturstudier.
+
+computational-biodiscovery:
+  pencil:
+    file: computational.jpg
+    width: 1800
+    height: 900
+  alt:
+    en: Graphite scientific illustration combining a bacteriophage on a bacterial cell with DNA sequences, circular genome maps, similarity networks, heatmaps and phylogenetic trees.
+
+phage-biology:
+  pencil:
+    file: phageevolution.jpg
+    width: 1800
+    height: 900
+  alt:
+    en: Graphite scientific illustration showing a bacteriophage infection cycle, DNA mutation, capsid evolution, circular genomes, synteny alignments and a phylogenetic tree.
+
+one-health:
+  pencil:
+    file: phageecology.jpg
+    width: 1800
+    height: 900
+  alt:
+    en: Graphite scientific illustration of bacteriophages interacting with bacterial communities and biofilms across an aquatic microbial environment.
 
 muk-map-for-cure:
   file: ponyphages2.jpg
   width: 1800
   height: 771
+  pencil:
+    file: ponyphages.jpg
+    width: 1800
+    height: 900
   alt:
-    en: Natural history illustration depicting a horse in a wooden stable, rural pasture, brass microscope, sample bottles, agar plate with bacterial colonies, field notebook and bacteriophages.
-    da: Naturhistorisk illustration af en hest i en træstald, fold og landskab, messingmikroskop, prøveflasker, agarplade med bakteriekolonier, feltnotesbog og bakteriofager.
+    en: Scientific illustration depicting a horse alongside microbial communities, bacteriophages and comparative genomic studies.
+    da: Videnskabelig illustration af en hest sammen med mikrobielle samfund, bakteriofager og sammenlignende genomstudier.
 
 ponyphages:
   file: ponyphages.jpg
   width: 1800
   height: 600
+  pencil:
+    file: ponyphages.jpg
+    width: 1800
+    height: 900
   alt:
-    en: Natural history illustration of a horse in a stable alongside a microscope, sample bottles, agar plate, field notebook and bacteriophages.
-    da: Naturhistorisk illustration af en hest i en stald sammen med mikroskop, prøveflasker, agarplade, feltnotesbog og bakteriofager.
+    en: Scientific illustration of a horse alongside microbial communities and bacteriophages.
+    da: Videnskabelig illustration af en hest sammen med mikrobielle samfund og bakteriofager.
 
 salmonphages:
   file: salmonphages.jpg
   width: 1800
   height: 600
+  pencil:
+    file: aquaculture.jpg
+    width: 1800
+    height: 900
   alt:
-    en: Natural history illustration of a Nordic fjord with aquaculture pens, Atlantic salmon, marine bacteria, bacteriophages and phylogenetic genome charts.
-    da: Naturhistorisk illustration af en nordisk fjord med akvakultur, atlantisk laks, marine bakterier, bakteriofager og fylogenetiske genomdiagrammer.
+    en: Scientific illustration of a Nordic fjord with aquaculture pens, Atlantic salmon, marine bacteria and bacteriophages.
+    da: Videnskabelig illustration af en nordisk fjord med akvakultur, atlantisk laks, marine bakterier og bakteriofager.
 
 leo-nsti:
   file: nsti.jpg
   width: 1800
   height: 771
+  pencil:
+    file: nsti.jpg
+    width: 1800
+    height: 919
   alt:
-    en: Scientific plate illustrating a skin tissue cross-section, streptococcal chains viewed through a magnifying lens, bacteriophages and laboratory glassware.
-    da: Videnskabelig illustration af et hudtværsnit, streptokokkæder set gennem et forstørrelsesglas, bakteriofager og laboratorieglas.
+    en: Scientific plate illustrating a skin tissue cross-section, streptococcal chains and bacteriophages.
+    da: Videnskabelig illustration af et hudtværsnit, streptokokkæder og bakteriofager.
 
 leo-nsti-therapeutics:
   file: nsti.jpg
   width: 1800
   height: 771
+  pencil:
+    file: nsti.jpg
+    width: 1800
+    height: 919
   alt:
-    en: Scientific plate illustrating a skin tissue cross-section, streptococcal chains viewed through a magnifying lens, bacteriophages and laboratory glassware.
-    da: Videnskabelig illustration af et hudtværsnit, streptokokkæder set gennem et forstørrelsesglas, bakteriofager og laboratorieglas.
+    en: Scientific plate illustrating a skin tissue cross-section, streptococcal chains and bacteriophages.
+    da: Videnskabelig illustration af et hudtværsnit, streptokokkæder og bakteriofager.
 
 nsti:
   file: nsti.jpg
   width: 1800
   height: 771
+  pencil:
+    file: nsti.jpg
+    width: 1800
+    height: 919
   alt:
-    en: Scientific plate illustrating a skin tissue cross-section, streptococcal chains viewed through a magnifying lens, bacteriophages and laboratory glassware.
-    da: Videnskabelig illustration af et hudtværsnit, streptokokkæder set gennem et forstørrelsesglas, bakteriofager og laboratorieglas.
+    en: Scientific plate illustrating a skin tissue cross-section, streptococcal chains and bacteriophages.
+    da: Videnskabelig illustration af et hudtværsnit, streptokokkæder og bakteriofager.
 
 gp3-pasteurella:
   file: gp3.jpg
   width: 1800
   height: 771
+  pencil:
+    file: aquaculture.jpg
+    width: 1800
+    height: 900
   alt:
-    en: Natural history illustration of a Nordic fjord and marine aquaculture, Atlantic salmon, marine microbial diversity, bacteriophages and field sampling notes.
-    da: Naturhistorisk illustration af en nordisk fjord med akvakultur, atlantisk laks, marin mikrobiel diversitet, bakteriofager og feltnoter.
+    en: Scientific illustration of a Nordic fjord and marine aquaculture, Atlantic salmon, bacterial pathogens and bacteriophages.
+    da: Videnskabelig illustration af en nordisk fjord med akvakultur, atlantisk laks, bakterielle patogener og bakteriofager.
 
 gp3:
   file: gp3.jpg
   width: 1800
   height: 771
+  pencil:
+    file: aquaculture.jpg
+    width: 1800
+    height: 900
   alt:
-    en: Natural history illustration of a Nordic fjord and marine aquaculture, Atlantic salmon, marine microbial diversity, bacteriophages and field sampling notes.
-    da: Naturhistorisk illustration af en nordisk fjord med akvakultur, atlantisk laks, marin mikrobiel diversitet, bakteriofager og feltnoter.
+    en: Scientific illustration of a Nordic fjord and marine aquaculture, Atlantic salmon, bacterial pathogens and bacteriophages.
+    da: Videnskabelig illustration af en nordisk fjord med akvakultur, atlantisk laks, bakterielle patogener og bakteriofager.
 
 project-phageclouds:
   file: phageclouds.jpg
@@ -185,8 +271,12 @@ project-phage-ecology:
   file: phage-ecology.jpg
   width: 1800
   height: 1012
+  pencil:
+    file: phageecology.jpg
+    width: 1800
+    height: 900
   alt:
-    en: Natural history landscape connecting Nordic woodland, river, coastal waters and pasture with magnified microbial ecosystem medallions of diverse bacteriophages and a subtle unlabelled continuous ecological strategy triangle.
+    en: Scientific illustration depicting diverse bacteriophages interacting with bacterial communities across natural ecosystems.
 
 project-baps:
   file: baps.jpg
@@ -199,6 +289,10 @@ project-phages-in-aquaculture:
   file: aquaculture.jpg
   width: 1800
   height: 600
+  pencil:
+    file: aquaculture.jpg
+    width: 1800
+    height: 900
   alt:
-    en: Panoramic Victorian natural history illustration of a Nordic fjord with aquaculture pens, Atlantic salmon, kelp, a bacteriophage interacting with a bacterium, magnified rod-shaped bacteria, DNA helix, molecular protein structure, culture dish, flask and leather-bound books.
-    da: Naturhistorisk panoramaillustration af en nordisk fjord med akvakulturanlæg, atlantisk laks, tang, en bakteriofag på en bakterie, forstørrede stavformede bakterier, DNA-spiral, proteinstruktur, petriskål, kolbe og indbundne bøger.
+    en: Panoramic scientific illustration of a Nordic fjord with aquaculture pens, Atlantic salmon, kelp, bacterial pathogens and bacteriophages.
+    da: Panoramaillustration af en nordisk fjord med akvakulturanlæg, atlantisk laks, tang, bakterielle patogener og bakteriofager.

@@ -11,7 +11,8 @@
 {% endif %}
 {% assign page_description = page.summary | default: page.subtitle %}
 {% assign active_theme = site.visual_theme | default: 'scientific-atlas' %}
-<html lang="{{ html_lang }}">
+{% assign default_img_style = site.illustration_style | default: 'victorian' %}
+<html lang="{{ html_lang }}" data-illustration-style="{{ default_img_style }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -48,19 +49,28 @@
         </span>
       </a>
 
-      <nav class="languages" aria-label="Languages">
-        {% assign codes = 'en,da,sv,de,zh' | split: ',' %}
-        {% for code in codes %}
-          {% assign code_lang = code %}
-          {% if code == 'zh' %}{% assign code_lang = 'zh-Hans' %}{% endif %}
-          {% assign target = translations | where: 'lang', code | first %}
-          {% if target %}
-            <a lang="{{ code_lang }}" hreflang="{{ code_lang }}" href="{{ target.url | relative_url }}"{% if code == lang %} aria-current="page"{% endif %}>{{ site.data.languages[code].name }}</a>
-          {% else %}
-            <span class="lang-unavailable" aria-disabled="true" title="Translation unavailable">{{ site.data.languages[code].name }}</span>
-          {% endif %}
-        {% endfor %}
-      </nav>
+      <div class="mast-tools">
+        <nav class="languages" aria-label="Languages">
+          {% assign codes = 'en,da,sv,de,zh' | split: ',' %}
+          {% for code in codes %}
+            {% assign code_lang = code %}
+            {% if code == 'zh' %}{% assign code_lang = 'zh-Hans' %}{% endif %}
+            {% assign target = translations | where: 'lang', code | first %}
+            {% if target %}
+              <a lang="{{ code_lang }}" hreflang="{{ code_lang }}" href="{{ target.url | relative_url }}"{% if code == lang %} aria-current="page"{% endif %}>{{ site.data.languages[code].name }}</a>
+            {% else %}
+              <span class="lang-unavailable" aria-disabled="true" title="Translation unavailable">{{ site.data.languages[code].name }}</span>
+            {% endif %}
+          {% endfor %}
+        </nav>
+        {% if site.show_style_switcher %}
+          <div class="style-switcher" role="group" aria-label="Illustration style">
+            <span class="style-switcher-label">Artwork</span>
+            <button type="button" data-set-style="victorian" aria-pressed="{% if default_img_style == 'victorian' %}true{% else %}false{% endif %}">Victorian</button>
+            <button type="button" data-set-style="pencil" aria-pressed="{% if default_img_style == 'pencil' %}true{% else %}false{% endif %}">Pencil</button>
+          </div>
+        {% endif %}
+      </div>
     </div>
 
     <div class="nav-bar">
@@ -113,5 +123,52 @@
       </p>
     </div>
   </footer>
+  {% if site.show_style_switcher %}
+  <script>
+  (function () {
+    var key = 'ku-cbd-illustration-style';
+    var defaultStyle = document.documentElement.getAttribute('data-illustration-style') || 'victorian';
+    var params = new URLSearchParams(window.location.search);
+    var urlStyle = params.get('style');
+    var stored = null;
+    try { stored = window.localStorage.getItem(key); } catch (e) {}
+    var active = (urlStyle === 'victorian' || urlStyle === 'pencil') ? urlStyle
+      : (stored === 'victorian' || stored === 'pencil') ? stored
+      : defaultStyle;
+
+    function applyStyle(style, persist) {
+      document.documentElement.setAttribute('data-illustration-style', style);
+      var imgs = document.querySelectorAll('img[data-style-img="true"]');
+      for (var i = 0; i < imgs.length; i++) {
+        var img = imgs[i];
+        var nextSrc = img.getAttribute('data-' + style + '-src');
+        var nextW = img.getAttribute('data-' + style + '-w');
+        var nextH = img.getAttribute('data-' + style + '-h');
+        if (nextSrc && img.getAttribute('src') !== nextSrc) {
+          img.setAttribute('src', nextSrc);
+        }
+        if (nextW) img.setAttribute('width', nextW);
+        if (nextH) img.setAttribute('height', nextH);
+      }
+      var btns = document.querySelectorAll('[data-set-style]');
+      for (var j = 0; j < btns.length; j++) {
+        btns[j].setAttribute('aria-pressed', btns[j].getAttribute('data-set-style') === style ? 'true' : 'false');
+      }
+      if (persist) {
+        try { window.localStorage.setItem(key, style); } catch (e) {}
+      }
+    }
+
+    applyStyle(active, urlStyle === 'victorian' || urlStyle === 'pencil');
+
+    var buttons = document.querySelectorAll('[data-set-style]');
+    for (var k = 0; k < buttons.length; k++) {
+      buttons[k].addEventListener('click', function () {
+        applyStyle(this.getAttribute('data-set-style'), true);
+      });
+    }
+  })();
+  </script>
+  {% endif %}
 </body>
 </html>

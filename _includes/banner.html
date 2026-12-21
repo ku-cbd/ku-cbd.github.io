@@ -1,34 +1,71 @@
 {% unless page.banner == false %}
   {% assign banner_lang = page.lang | default: 'en' %}
+  {% assign default_style = site.illustration_style | default: 'victorian' %}
   {% assign banner_entry = nil %}
-  {% assign banner_filename = nil %}
+  {% assign vic_file = nil %}
+  {% assign pen_file = nil %}
+
   {% if page.banner %}
     {% if site.data.banners[page.banner] %}
       {% assign banner_entry = site.data.banners[page.banner] %}
     {% else %}
-      {% assign banner_filename = page.banner %}
+      {% assign vic_file = page.banner %}
     {% endif %}
   {% elsif page.translation_key and site.data.banners[page.translation_key] %}
     {% assign banner_entry = site.data.banners[page.translation_key] %}
   {% endif %}
+
   {% if banner_entry %}
-    {% assign banner_filename = banner_entry.file %}
+    {% if banner_entry.file %}{% assign vic_file = banner_entry.file %}{% endif %}
+    {% if banner_entry.pencil and banner_entry.pencil.file %}{% assign pen_file = banner_entry.pencil.file %}{% endif %}
   {% endif %}
-  {% if banner_filename %}
-    {% assign banner_path = banner_filename | prepend: '/assets/images/banners/' %}
-    {% assign banner_file = site.static_files | where: 'path', banner_path | first %}
-    {% if banner_file %}
-      {% assign banner_alt = page.banner_alt %}
-      {% unless banner_alt %}
-        {% if banner_entry and banner_entry.alt %}
-          {% assign banner_alt = banner_entry.alt[banner_lang] | default: banner_entry.alt.en | default: '' %}
-        {% else %}
-          {% assign banner_alt = '' %}
-        {% endif %}
-      {% endunless %}
-      <figure class="page-banner">
-        <img src="{{ banner_path | relative_url }}" alt="{{ banner_alt | escape }}"{% if banner_entry.width and banner_entry.height %} width="{{ banner_entry.width }}" height="{{ banner_entry.height }}"{% endif %} decoding="async">
-      </figure>
+
+  {% assign vic_path = nil %}
+  {% if vic_file %}
+    {% assign candidate = vic_file | prepend: '/assets/images/banners/' %}
+    {% assign found = site.static_files | where: 'path', candidate | first %}
+    {% if found %}{% assign vic_path = candidate %}{% endif %}
+  {% endif %}
+
+  {% assign pen_path = nil %}
+  {% if pen_file %}
+    {% assign candidate = pen_file | prepend: '/assets/images/banners_pencil/' %}
+    {% assign found = site.static_files | where: 'path', candidate | first %}
+    {% if found %}{% assign pen_path = candidate %}{% endif %}
+  {% endif %}
+
+  {% if vic_path or pen_path %}
+    {% assign active_path = vic_path %}
+    {% assign active_w = banner_entry.width %}
+    {% assign active_h = banner_entry.height %}
+    {% if default_style == 'pencil' and pen_path %}
+      {% assign active_path = pen_path %}
+      {% assign active_w = banner_entry.pencil.width %}
+      {% assign active_h = banner_entry.pencil.height %}
+    {% elsif active_path == nil and pen_path %}
+      {% assign active_path = pen_path %}
+      {% assign active_w = banner_entry.pencil.width %}
+      {% assign active_h = banner_entry.pencil.height %}
     {% endif %}
+
+    {% assign banner_alt = page.banner_alt %}
+    {% unless banner_alt %}
+      {% if banner_entry and banner_entry.alt %}
+        {% assign banner_alt = banner_entry.alt[banner_lang] | default: banner_entry.alt.en | default: '' %}
+      {% else %}
+        {% assign banner_alt = '' %}
+      {% endif %}
+    {% endunless %}
+
+    <figure class="page-banner">
+      <img
+        src="{{ active_path | relative_url }}"
+        alt="{{ banner_alt | escape }}"
+        {% if active_w and active_h %}width="{{ active_w }}" height="{{ active_h }}"{% endif %}
+        {% if vic_path %}data-victorian-src="{{ vic_path | relative_url }}"{% if banner_entry.width and banner_entry.height %} data-victorian-w="{{ banner_entry.width }}" data-victorian-h="{{ banner_entry.height }}"{% endif %}{% endif %}
+        {% if pen_path %}data-pencil-src="{{ pen_path | relative_url }}"{% if banner_entry.pencil.width and banner_entry.pencil.height %} data-pencil-w="{{ banner_entry.pencil.width }}" data-pencil-h="{{ banner_entry.pencil.height }}"{% endif %}{% endif %}
+        {% if vic_path and pen_path %}data-style-img="true"{% endif %}
+        decoding="async">
+    </figure>
   {% endif %}
 {% endunless %}

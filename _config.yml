@@ -2,6 +2,8 @@ title: Computational Phage Biodiscovery Group
 url: https://phagediscovery.org
 baseurl: ''
 visual_theme: scientific-atlas
+illustration_style: pencil
+show_style_switcher: false
 markdown: kramdown
 collections:
   projects:
