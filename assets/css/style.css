@@ -983,6 +983,169 @@ hr {
   margin: 0;
 }
 
+/* Publications bibliography */
+.pub-item {
+  grid-template-columns: 1fr auto;
+  gap: 8px 24px;
+}
+
+.pub-item h4 {
+  font-family: var(--font-serif);
+  font-size: 15.5px;
+  font-weight: 700;
+  line-height: 1.38;
+  color: var(--heading);
+  margin: 0 0 4px;
+}
+
+.pub-authors {
+  font-size: 13.5px;
+  line-height: 1.48;
+  color: var(--text);
+  margin: 0 0 3px;
+  max-width: 74ch;
+}
+
+.pub-venue {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0;
+}
+
+.pub-venue em {
+  color: #3A6F8F;
+  font-weight: 500;
+}
+
+.pub-links {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+.pub-link {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--primary);
+  text-decoration: none;
+  padding: 3px 9px;
+  border-radius: 3px;
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+  white-space: nowrap;
+}
+
+.pub-link:hover {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: #FFFDF7;
+}
+
+.pub-perspectives {
+  border-top: 1px solid var(--border);
+}
+
+/* Phages educational section sub-navigation & history figures */
+.subnav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  padding: 0 0 12px;
+  margin: 0 0 22px;
+  border-bottom: 1px solid var(--border);
+}
+
+.subnav a {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--muted);
+  text-decoration: none;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+}
+
+.subnav a:hover {
+  color: var(--heading);
+}
+
+.subnav a[aria-current="page"] {
+  color: var(--heading);
+  font-weight: 600;
+  border-bottom-color: var(--accent);
+}
+
+.history-author {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: var(--hero-bg);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 14px 18px;
+  margin: 18px 0;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.history-author img {
+  width: 72px;
+  height: 72px;
+  flex-shrink: 0;
+  object-fit: cover;
+  border-radius: 5px;
+  border: 1px solid var(--border);
+}
+
+.history-toc {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 20px;
+  margin: 16px 0 8px;
+}
+
+.history-toc ol {
+  margin: 0;
+  padding-left: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 4px 24px;
+}
+
+.history-toc li {
+  margin: 2px 0;
+  font-size: 14px;
+}
+
+.history-toc a {
+  text-decoration: none;
+}
+
+.history-toc a:hover {
+  text-decoration: underline;
+}
+
+.history-figure {
+  margin: 14px 0 18px;
+  max-width: 560px;
+}
+
+.history-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+.history-figure figcaption {
+  font-size: 12.5px;
+  color: var(--muted);
+  margin-top: 6px;
+}
+
 /* Asymmetric featured project spotlight */
 .spotlight-heading {
   margin-top: 0;

@@ -26,9 +26,17 @@ This basic research Serendipity project investigates why phages carry paired end
 - **Biochemical characterisation:** Clone, express and purify prioritised endolysin pairs, starting with a *Staphylococcus hominis* phage system, to compare individual and combined enzymatic activity, substrate range and physical interaction.
 - **Functional assessment:** Evaluate validated enzyme pairs under skin-relevant conditions and against clinically relevant and biofilm-forming bacterial strains to understand their biological role and future non-antibiotic potential.
 
+### Status and expected outputs
+
+**Status:** Ongoing (1 July 2026 to 30 June 2028).
+
+Computational cataloguing of paired endolysin architectures and structural complex modelling are in progress alongside experimental expression and biochemical characterisation with collaborators at the University of Leicester. Resulting catalogues and experimental findings will be released via peer-reviewed publications and open repositories.
+
 ### Project details
 
-- **Principal investigator:** Professor Thomas Sicheritz-Pontén, Computational Phage Biodiscovery Group, University of Copenhagen
+- **Principal investigator and contact:** Professor Thomas Sicheritz-Pontén ([thomassp@sund.ku.dk](mailto:thomassp@sund.ku.dk)), Computational Phage Biodiscovery Group, University of Copenhagen
 - **Collaborating institution:** Becky Mayer Centre for Phage Research, University of Leicester (Professor Martha Clokie and Associate Professor Ed Galyov)
 - **Project period:** 1 July 2026 to 30 June 2028
-- **Funder:** LEO Foundation, Serendipity Grant (grant `LF-SE-25-800082`)
+- **Status:** Ongoing
+- **Funder and award:** LEO Foundation, Serendipity Grant `LF-SE-25-800082` (DKK 3,999,597)
+- **Primary funder record:** [LEO Foundation Grants and Awards](https://leo-foundation.org/en/grants-and-awards/)

@@ -27,7 +27,7 @@ Our research interests include:
 - Molecular mechanisms of phage recognition and host specificity.
 - Computational selection and engineering of phages for biological control.
 
-Particular attention is given to bacterial pathogens affecting salmonid aquaculture, including *Pasteurella*, *Vibrio* and *Flavobacterium* species.
+Particular attention is given to bacterial pathogens affecting salmonid aquaculture, including salmon-associated *Pasteurella* (recently reclassified as *Phocoenobacter*), *Vibrio* and *Flavobacterium* species.
 
 An important aspect of our research is understanding why certain bacterial pathogens appear particularly resistant to bacteriophage infection and exploring alternative approaches based on phage encoded enzymes and other molecular components.
 

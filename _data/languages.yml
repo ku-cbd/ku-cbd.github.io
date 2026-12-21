@@ -1,6 +1,8 @@
 en:
   name: English
+  affiliation: Globe Institute · University of Copenhagen
   home: Home
+  phages: Phages
   research: Research
   projects: Projects
   resources: Resources
@@ -15,7 +17,9 @@ en:
   fallback: English version
 da:
   name: Dansk
+  affiliation: Globe Institute · Københavns Universitet
   home: Forside
+  phages: Fager
   research: Forskning
   projects: Projekter
   resources: Ressourcer
@@ -30,7 +34,9 @@ da:
   fallback: Engelsk version
 sv:
   name: Svenska
+  affiliation: Globe Institute · Köpenhamns universitet
   home: Hem
+  phages: Fager
   research: Forskning
   projects: Projekt
   resources: Resurser
@@ -45,7 +51,9 @@ sv:
   fallback: Engelsk version
 de:
   name: Deutsch
+  affiliation: Globe Institute · Universität Kopenhagen
   home: Startseite
+  phages: Phagen
   research: Forschung
   projects: Projekte
   resources: Ressourcen
@@ -60,7 +68,9 @@ de:
   fallback: Englische Version
 zh:
   name: 简体中文
+  affiliation: Globe Institute · 哥本哈根大学
   home: 首页
+  phages: 噬菌体
   research: 研究
   projects: 项目
   resources: 工具与资源

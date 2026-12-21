@@ -27,6 +27,7 @@ exclude:
 - images
 - images_pencil
 - project_docs
+- DAPHI
 - ku-cbd.github.io
 - ku-cbd.github.io_v1
 - Gemfile

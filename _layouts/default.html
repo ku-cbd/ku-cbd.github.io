@@ -45,7 +45,7 @@
         <span class="mark" aria-hidden="true">CBD</span>
         <span class="brand-text">
           <span class="brand-title">Computational Phage Biodiscovery Group</span>
-          <small class="brand-affiliation">Globe Institute · University of Copenhagen</small>
+          <small class="brand-affiliation">{{ ui.affiliation | default: 'Globe Institute · University of Copenhagen' }}</small>
         </span>
       </a>
 
@@ -75,7 +75,7 @@
 
     <div class="nav-bar">
       <nav class="wrap mainnav" aria-label="Primary navigation">
-        {% assign keys = 'home,research,projects,resources,publications,people,collaborators,student-projects,news,contact' | split: ',' %}
+        {% assign keys = 'home,phages,research,projects,resources,publications,people,collaborators,student-projects,news,contact' | split: ',' %}
         {% for key in keys %}
           {% assign candidates = allpages | where: 'translation_key', key %}
           {% assign target = candidates | where: 'lang', lang | first %}
@@ -83,6 +83,8 @@
           {% if target %}
             {% assign is_current = false %}
             {% if page.url == target.url or page.collection == key %}
+              {% assign is_current = true %}
+            {% elsif key == 'phages' and page.url contains '/phages/' %}
               {% assign is_current = true %}
             {% endif %}
             <a href="{{ target.url | relative_url }}"{% if is_current %} aria-current="page"{% endif %}{% if target.lang != lang %} hreflang="{{ target.lang | default: 'en' }}"{% endif %}>{{ ui[key] }}{% if target.lang != lang %} <span class="lang-fallback" title="{{ ui.fallback }}">EN</span>{% endif %}</a>
@@ -115,7 +117,7 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <p class="footer-org">Computational Phage Biodiscovery Group · Globe Institute · University of Copenhagen</p>
+      <p class="footer-org">Computational Phage Biodiscovery Group · {{ ui.affiliation | default: 'Globe Institute · University of Copenhagen' }}</p>
     </div>
   </footer>
   {% if site.show_style_switcher %}

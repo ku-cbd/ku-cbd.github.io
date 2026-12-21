@@ -1,4 +1,217 @@
-- doi: 10.1038/s41564-025-02203-4
-  journal: Nature Microbiology
-  title: BAPS study
+# Selected bacteriophage publications and preprints of the Computational Phage Biodiscovery Group.
+# Types: `preprint`, `article`, `perspective`.
+# Only verified DOIs and PubMed IDs from the group's publication record are included.
+
+# --- Preprints ---
+- type: preprint
   year: 2026
+  title: "Bacteriophage genomics: What has five years of INPHARED taught us?"
+  authors: "Cook R, Rihtman B, Ponsero AJ, Michniewski S, Telatin A, Sicheritz-Pontén T, Adriaenssens EM, Millard AD"
+  journal: "bioRxiv"
+  doi: "10.64898/2026.05.06.722914"
+
+- type: preprint
+  year: 2026
+  title: "Large scale phage-antibiotic combination studies reveal key combinations for urinary tract infection and urosepsis treatments"
+  authors: "Adler KD, Michniewski S, Wildsmith C, Jameson E, Brown N, Daum AM, Akter M, Attwood M, Mahony J, Gazioglu O, Sutton JM, Textor M, Sicheritz-Pontén T, Millard AD, Haines MEK, Clokie MRJ"
+  journal: "bioRxiv"
+  doi: "10.64898/2026.03.10.709588"
+
+- type: preprint
+  year: 2026
+  title: "Antimicrobial-resistance plasmids encode Evangelion, a widespread DUF4062 anti-phage defence family"
+  authors: "Ibarra-Chavez R, Azam AH, Chihara K, Djurhuus AM, Gottlieb KA, Tamura A, Sicheritz-Pontén T, Madsen JS, Kiga K"
+  journal: "bioRxiv"
+  doi: "10.64898/2026.06.25.731849"
+
+- type: preprint
+  year: 2021
+  title: "The structurome of a Clostridium difficile phage and the remarkable accurate prediction of its novel phage receptor-binding protein"
+  authors: "Dowah ASA, Xia G, Ali AAK, Thanki AM, Shan J, Millard A, Petersen B, Sicheritz-Pontén T, Wallis R, Clokie MRJ"
+  journal: "bioRxiv"
+  doi: "10.1101/2021.07.05.451159"
+
+# --- Peer-reviewed articles and reviews ---
+- type: article
+  year: 2026
+  title: "Large-scale analysis of bacterial genomes reveals thousands of lytic phages"
+  authors: "Perfilyev A, Gaede A, Hooton S, Zahran SA, Kalatzis PG, Winther-Have CS, Ibarra Chavez R, Wilkinson RC, Thanki AM, Liu Z, Zhang Q, Lv Q, Liu Y, Gigante AM, Atterbury RJ, Petersen B, Millard AD, Clokie MRJ, Sicheritz-Pontén T"
+  journal: "Nature Microbiology"
+  doi: "10.1038/s41564-025-02203-4"
+  pmid: "41461920"
+
+- type: article
+  year: 2026
+  title: "On the Low Abundance of Antibiotic Resistance Genes in Bacteriophage Genomes and Their Random Acquisition via Specialized Transduction"
+  authors: "Kant P, Petersen B, Sicheritz-Pontén T, Kondabagil K"
+  journal: "Genome Biology and Evolution"
+  pmid: "42171474"
+
+- type: article
+  year: 2026
+  title: "Genome characterization of Salmonella enterica serovar Enteritidis phage SESL from a Malaysian hot spring salt lick"
+  authors: "Tan YF, Mutusamy P, Sicheritz-Pontén T, Petersen B, Thevan K, Rajandas H, Parimannan S"
+  journal: "Microbiology Resource Announcements"
+  pmid: "42003628"
+
+- type: article
+  year: 2026
+  title: "Microbial succession and spoilage dynamics revealed by multi-omics in Norway lobster (Nephrops norvegicus) during ice storage"
+  authors: "Elsheshtawy A, Clokie BGJ, Saugh S, Adler KD, Michniewski SM, MacKenzie S, Clokie MRJ, Sicheritz-Pontén T, Albalat A"
+  journal: "Food Microbiology"
+  pmid: "42425637"
+
+- type: article
+  year: 2025
+  title: "ABCD-type phage cocktail targeting distinct LPS receptor sites demonstrates superior efficacy against multidrug-resistant Salmonella"
+  authors: "Chen Y, Wang X, Zhang Q, Zhang Z, Liu Z, Zhao X, Li L, Hu M, Lv Q, Luo Y, Xu X, Petersen B, Cai Y, Sicheritz-Pontén T, Clokie MRJ, Liu Y"
+  journal: "Journal of Hazardous Materials"
+  pmid: "41240830"
+
+- type: article
+  year: 2025
+  title: "Optimizing phage therapy for Salmonella Pullorum: dosage, timing, and pharmacokinetics define treatment efficacy in SPF chickens"
+  authors: "Li L, Zhang M, Cai Y, Liu Z, Tang Z, Zhang Z, Liu Y, Zhao C, Yu X, Petersen B, Sicheritz-Pontén T, Clokie MRJ, Liu Y"
+  journal: "Poultry Science"
+  pmid: "40848485"
+
+- type: article
+  year: 2025
+  title: "Design of Lytic Phage Cocktails Targeting Salmonella: Synergistic Effects Based on In Vitro Lysis, In Vivo Protection, and Biofilm Intervention"
+  authors: "Zhang M, Song Q, Liu Z, Clokie MRJ, Sicheritz-Pontén T, Petersen B, Wang X, Zhang Q, Xu X, Luo Y, Lv P, Liu Y, Li L"
+  journal: "Viruses"
+  pmid: "41157634"
+
+- type: article
+  year: 2025
+  title: "taxMyPhage: Automated Taxonomy of dsDNA Phage Genomes at the Genus and Species Level"
+  authors: "Millard A, Denise R, Lestido M, Thomas MT, Webster D, Turner D, Sicheritz-Pontén T"
+  journal: "PHAGE: Therapy, Applications, and Research"
+  pmid: "40351403"
+
+- type: article
+  year: 2025
+  title: "Ecological strategies of bacteria shape inherent phage diversity in Atlantic salmon gut microbiomes"
+  authors: "Winther-Have CS, Rasmussen JA, Zhai X, Nielsen DS, Sicheritz-Pontén T, Gopalakrishnan S, Clokie MRJ, Middelboe M, Limborg MT"
+  journal: "The ISME Journal"
+  pmid: "41358850"
+
+- type: article
+  year: 2024
+  title: "Comprehensive blueprint of Salmonella genomic plasticity identifies hotspots for pathogenicity genes"
+  authors: "Krishnakant Kushwaha S, Wu Y, Leonardo Avila H, Anand A, Sicheritz-Pontén T, Millard A, Amol Marathe S, Nobrega FL"
+  journal: "PLoS Biology"
+  pmid: "39110680"
+
+- type: article
+  year: 2024
+  title: "Diverse Prophage Elements of Salmonella enterica Serovars Show Potential Roles in Bacterial Pathogenicity"
+  authors: "Andrews K, Landeryou T, Sicheritz-Pontén T, Nale JY"
+  journal: "Cells"
+  pmid: "38534358"
+
+- type: article
+  year: 2023
+  title: "Phenotypic Characterization and Comparative Genomic Analysis of Novel Salmonella Bacteriophages Isolated from a Tropical Rainforest"
+  authors: "Mutusamy P, Banga Singh KK, Su Yin L, Petersen B, Sicheritz-Pontén T, Clokie MRJ, Loke S, Millard A, Parimannan S, Rajandas H"
+  journal: "International Journal of Molecular Sciences"
+  pmid: "36835084"
+
+- type: article
+  year: 2022
+  title: "Diversity, Dynamics and Therapeutic Application of Clostridioides difficile Bacteriophages"
+  authors: "Nale JY, Thanki AM, Rashid SJ, Shan J, Vinner GK, Dowah ASA, Cheng JKJ, Sicheritz-Pontén T, Clokie MRJ"
+  journal: "Viruses"
+  pmid: "36560776"
+
+- type: article
+  year: 2022
+  title: "PhageLeads: Rapid Assessment of Phage Therapeutic Suitability Using an Ensemble Machine Learning Approach"
+  authors: "Yukgehnaish K, Rajandas H, Parimannan S, Manickam R, Marimuthu K, Petersen B, Clokie MRJ, Millard A, Sicheritz-Pontén T"
+  journal: "Viruses"
+  pmid: "35215934"
+
+- type: article
+  year: 2022
+  title: "Development of a Phage Cocktail to Target Salmonella Strains Associated with Swine"
+  authors: "Thanki AM, Clavijo V, Healy K, Wilkinson RC, Sicheritz-Pontén T, Millard AD, Clokie MRJ"
+  journal: "Pharmaceuticals"
+  pmid: "35056115"
+
+- type: article
+  year: 2021
+  title: "From Trees to Clouds: PhageClouds for Fast Comparison of approximately 640,000 Phage Genomic Sequences and Host-Centric Visualization Using Genomic Network Graphs"
+  authors: "Rangel-Pineros G, Millard A, Michniewski S, Scanlan D, Siren K, Reyes A, Petersen B, Clokie MRJ, Sicheritz-Pontén T"
+  journal: "PHAGE: Therapy, Applications, and Research"
+  pmid: "36147515"
+
+- type: article
+  year: 2021
+  title: "Complete Genome Sequence of Salmonella enterica Bacteriophage PRF-SP1"
+  authors: "Mutusamy P, Jaya Jothi S, Lee SY, Petersen B, Sicheritz-Pontén T, Clokie MRJ, Loke S, Millard A, Parimannan S, Rajandas H"
+  journal: "Microbiology Resource Announcements"
+  pmid: "34817216"
+
+- type: article
+  year: 2021
+  title: "Analysis of Selection Methods to Develop Novel Phage Therapy Cocktails Against Antimicrobial Resistant Clinical Isolates of Bacteria"
+  authors: "Haines MEK, Hodges FE, Nale JY, Mahony J, van Sinderen D, Kaczorowska J, Alrashid B, Akter M, Brown N, Sauvageau D, Sicheritz-Pontén T, Thanki AM, Millard AD, Galyov EE, Clokie MRJ"
+  journal: "Frontiers in Microbiology"
+  pmid: "33868187"
+
+- type: article
+  year: 2021
+  title: "The Effect of Oxygen Availability on Bacteriophage Infection: A Review"
+  authors: "Hodges FE, Sicheritz-Pontén T, Clokie MRJ"
+  journal: "PHAGE: Therapy, Applications, and Research"
+  pmid: "36148442"
+
+- type: article
+  year: 2021
+  title: "Rapid discovery of novel prophages using biological feature engineering and machine learning"
+  authors: "Siren K, Millard A, Petersen B, Gilbert MTP, Clokie MRJ, Sicheritz-Pontén T"
+  journal: "NAR Genomics and Bioinformatics"
+  pmid: "33575651"
+
+- type: article
+  year: 2020
+  title: "Rethinking Phage Ecology by Rooting it Within an Established Plant Framework"
+  authors: "Clokie MRJ, Blasdel BG, Demars BOL, Sicheritz-Pontén T"
+  journal: "PHAGE: Therapy, Applications, and Research"
+  pmid: "36147824"
+
+# --- International perspectives (inPhocus) ---
+- type: perspective
+  year: 2022
+  title: "inPhocus: Current State and Challenges of Phage Research in Singapore"
+  authors: "Verma NK, Tan SJ, Chen J, Chen H, Ismail MH, Rice SA, Bifani P, Hariharan S, Paul VD, Sriram B, Dam LC, Chan CC, Ho P, Goh BC, Chung SJ, Goh KCM, Thong SH, Kwa AL, Ostrowski A, Aung TT, Razali H, Low SWY, Bhattacharyya MS, Gautam HK, Lakshminarayanan R, Sicheritz-Pontén T, Clokie MRJ, Moreira W, van Steensel MAM"
+  journal: "PHAGE: Therapy, Applications, and Research"
+  pmid: "36161195"
+
+- type: perspective
+  year: 2021
+  title: "inPhocus: The Diverse Landscape of Phage Studies in the Association of Southeast Asian Nations Region"
+  authors: "Rajandas H, Parimannan S, Sicheritz-Pontén T, Clokie MRJ"
+  journal: "PHAGE: Therapy, Applications, and Research"
+  pmid: "36161246"
+
+- type: perspective
+  year: 2021
+  title: "inPhocus: Perspectives of the Application of Bacteriophages in Poultry and Aquaculture Industries Based on Farms in China"
+  authors: "Zhao X, Zhang Q, Sicheritz-Pontén T, Liu Y, Clokie MRJ"
+  journal: "PHAGE: Therapy, Applications, and Research"
+  pmid: "36148039"
+
+- type: perspective
+  year: 2021
+  title: "inPhocus: \"Virus Amigos?\" The Journey of the Development of Phage-Based Biocontrol in the Latin American Poultry and Aquaculture Industries"
+  authors: "Rangel-Pineros G, Sicheritz-Pontén T, Clokie MRJ"
+  journal: "PHAGE: Therapy, Applications, and Research"
+  pmid: "36148440"
+
+- type: perspective
+  year: 2020
+  title: "inPhocus: A Local Perspective on Phage-Based Biocontrol in Agriculture and Aquaculture in India"
+  authors: "Kondabagil K, Sicheritz-Pontén T, Clokie MRJ"
+  journal: "PHAGE: Therapy, Applications, and Research"
+  pmid: "36147282"

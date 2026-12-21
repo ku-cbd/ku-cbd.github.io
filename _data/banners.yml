@@ -31,6 +31,33 @@ publications:
     en: Scientific illustration of open research notebooks and manuscripts showing bacteriophage morphologies, genome maps, phylogenetic trees and experimental plots.
     da: Videnskabelig illustration af åbne forskningsnotesbøger og manuskripter med bakteriofager, genomkort, fylogenetiske træer og datadiagrammer.
 
+phages:
+  pencil:
+    file: phageevolution.jpg
+    width: 1800
+    height: 900
+  alt:
+    en: Graphite scientific illustration showing a bacteriophage infection cycle, bacterial lysis, genome rings and evolutionary diversity.
+    da: Blyantsillustration af en bakteriofags infektionscyklus, bakteriel lysis, genomkort og evolutionær diversitet.
+
+phages-therapy:
+  pencil:
+    file: research.jpg
+    width: 1800
+    height: 919
+  alt:
+    en: Graphite scientific illustration depicting bacteriophages attaching to a bacterial cell surface.
+    da: Blyantsillustration af bakteriofager, der binder sig til overfladen af en bakteriecelle.
+
+phages-one-health:
+  pencil:
+    file: phageecology.jpg
+    width: 1800
+    height: 900
+  alt:
+    en: Graphite scientific illustration of bacteriophages interacting with bacterial communities across an aquatic microbial environment.
+    da: Blyantsillustration af bakteriofager i samspil med bakteriesamfund i et akvatisk mikrobielt miljø.
+
 research:
   file: research.jpg
   width: 1800
@@ -53,7 +80,7 @@ projects:
     height: 919
   alt:
     en: Scientific illustration depicting phage microbiology experiments, plaque assays, culture vessels and field or laboratory notebooks.
-    da: Videnskabelig illustration af fagmikrobiologi, plakkforsøg, prøveglas og felt- eller laboratorienotesbøger.
+    da: Videnskabelig illustration af fagmikrobiologi, plakassays, prøveglas og felt- eller laboratorienotesbøger.
 
 resources:
   file: resources.jpg

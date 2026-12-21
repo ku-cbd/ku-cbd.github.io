@@ -1,5 +1,7 @@
 - label: Home
   url: /
+- label: Phages
+  url: /phages/
 - label: Research
   url: /research/
 - label: Projects

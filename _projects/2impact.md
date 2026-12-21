@@ -31,11 +31,19 @@ The project develops and tests a shared interdisciplinary assessment framework a
 - **Pilot stakeholder evidence:** Conduct interviews with Danish producers, technology developers, food businesses and regulatory or consumer-facing experts alongside a synthesis of consumer acceptance and trust evidence.
 - **Joint synthesis:** Integrate technical, biological, regulatory and consumer findings to refine the assessment framework and establish priorities for larger-scale validation.
 
+### Status and expected outputs
+
+**Status:** Upcoming (1 January to 30 June 2027).
+
+The project will produce an interdisciplinary implementation-assessment framework, pilot stakeholder synthesis and biological-validation roadmap for larger-scale follow-on proposals and open-access dissemination.
+
 ### Project details
 
 - **Lead applicant (PI):** Associate Professor Marija Banovic, MAPP Centre, Department of Management, Aarhus University
 - **Co-lead applicant (Co-PI):** Simon Bahrndorff, Department of Chemistry and Bioscience, Aalborg University
-- **University of Copenhagen (KU-CBD):** Professor Thomas Sicheritz-Pontén and Dr. Panos G. Kalatzis, Globe Institute
+- **University of Copenhagen contacts:** Professor Thomas Sicheritz-Pontén ([thomassp@sund.ku.dk](mailto:thomassp@sund.ku.dk)) and Dr. Panos G. Kalatzis ([panos.kalatzis@sund.ku.dk](mailto:panos.kalatzis@sund.ku.dk)), Globe Institute
 - **Collaborating institutions:** Aarhus University, Aalborg University, University of Copenhagen (Globe Institute and Department of Food Science), DTU National Food Institute and Novonesis
 - **Project period:** 1 January to 30 June 2027 (6 months)
-- **Funder:** START AgFood Connect (Proof of Concept Grant 2026, HUB 2GETHER)
+- **Status:** Upcoming
+- **Funder and award:** START AgFood Connect (Proof of Concept Grant 2026, HUB 2GETHER; DKK 110,000)
+- **Primary programme record:** [START Centre for Sustainable Agrifood Systems](https://start.uni.dk/)

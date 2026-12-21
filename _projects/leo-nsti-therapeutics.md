@@ -27,9 +27,17 @@ Building directly on our earlier [LEO Foundation discovery grant]({{ '/projects/
 - **Formulation and delivery:** Characterise physical and biological constraints affecting localised phage penetration and stability in skin tissue.
 - **Preclinical validation:** Evaluate phage penetration and antibacterial efficacy in advanced human living-skin infection models.
 
+### Status and expected outputs
+
+**Status:** Ongoing (1 October 2026 to 30 September 2029).
+
+Work is underway on expanding the therapeutic GAS phage panel, profiling phage–antibiotic interactions and evaluating skin-applicable delivery formulations. Peer-reviewed findings and computational outputs will be published in open-access journals and shared via [PhageCompass]({{ '/resources/phagecompass/' | relative_url }}).
+
 ### Project details
 
-- **Principal investigator:** Professor Thomas Sicheritz-Pontén, Computational Phage Biodiscovery Group, University of Copenhagen
+- **Principal investigator and contact:** Professor Thomas Sicheritz-Pontén ([thomassp@sund.ku.dk](mailto:thomassp@sund.ku.dk)), Computational Phage Biodiscovery Group, University of Copenhagen
 - **Collaborating institutions:** Becky Mayer Centre for Phage Research (University of Leicester), Hvidovre Hospital, Bispebjerg Hospital and Rigshospitalet
 - **Project period:** 1 October 2026 to 30 September 2029
-- **Funder:** LEO Foundation (grant `LF-OC-26-002987`)
+- **Status:** Ongoing
+- **Funder and award:** LEO Foundation, grant `LF-OC-26-002987` (DKK 3,999,634)
+- **Primary funder record:** [LEO Foundation Grants and Awards](https://leo-foundation.org/en/grants-and-awards/)

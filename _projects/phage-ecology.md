@@ -21,3 +21,7 @@ We are extending this framework by investigating the relationships between trans
 Beyond individual phages, our research investigates how bacteriophages influence bacterial population dynamics, microbial evolution, community composition and genetic exchange across human, animal and environmental microbiomes. Using metagenomics, comparative genomics and computational modelling, we explore relationships between environmental conditions, bacterial diversity, phage diversity and functional potential.
 
 Within a One Health framework, we aim to connect ecological principles with microbial community stability, bacterial pathogenicity and antimicrobial resistance. We also investigate whether ecological strategies can inform phage selection, cocktail design and microbiome management.
+
+### Foundational publication
+
+- Clokie MRJ, Blasdel BG, Demars BOL and Sicheritz-Pontén T (2020). Rethinking Phage Ecology by Rooting it Within an Established Plant Framework. *PHAGE: Therapy, Applications, and Research*. [PubMed (PMID: 36147824)](https://pubmed.ncbi.nlm.nih.gov/36147824/)
