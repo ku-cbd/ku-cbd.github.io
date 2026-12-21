@@ -37,9 +37,8 @@ Through collaborations with aquaculture researchers, microbiologists and industr
 
 | Project | Research focus |
 |---|---|
-| SalmonPhages | Discovery and characterisation of phages targeting bacterial salmon pathogens. |
-| [GP3]({{ '/projects/gp3-pasteurella/' | relative_url }}) | Investigation of *Pasteurella* pathogens, bacterial defence systems and alternative approaches using phage encoded enzymes. |
+| [GP3 (SalmonPhages)]({{ '/projects/gp3-pasteurella/' | relative_url }}) | Investigation of salmon-associated *Pasteurella* pathogens, bacterial defence systems, phage discovery and alternative approaches using phage encoded enzymes. |
 | [Endolysins]({{ '/projects/endolysins/' | relative_url }}) | Discovery of antibacterial enzymes targeting fish pathogens. |
 | [Depolymerases]({{ '/projects/depolymerases/' | relative_url }}) | Recognition and degradation of bacterial surface polysaccharides. |
 | [Phage Ecology]({{ '/projects/phage-ecology/' | relative_url }}) | Ecological strategies of bacteriophages in aquatic microbial communities. |
-| [Phage Engineering]({{ '/projects/phage-engineering/' | relative_url }}) | Molecular adaptation of phages and their components for biological control. |
+| [Computational Phage Engineering]({{ '/projects/phage-engineering/' | relative_url }}) | Molecular adaptation of phages and their components for biological control. |

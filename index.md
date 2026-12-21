@@ -53,7 +53,7 @@ translation_key: home
 
 <section class="editorial-band">
   <h2>Our scientific focus</h2>
-  <p class="focus-lead">Phage biology and evolution, computational biodiscovery, phage and host interactions, phage engineering and translational research.</p>
+  <p class="focus-lead">Phage biology and evolution, computational biodiscovery, phage and host interactions, computational phage engineering and translational research.</p>
   <ul class="theme-list">
     {% for item in site.research %}
       <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>

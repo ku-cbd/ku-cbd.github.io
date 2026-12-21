@@ -16,7 +16,7 @@ translation_key: gp3-pasteurella
 
 ### Overview
 
-*Pasteurella* species causing pasteurellosis represent an emerging bacterial disease challenge in farmed Atlantic salmon, with limited treatment options and a strong industry commitment to maintaining antibiotic-free aquaculture production. GP3 investigated the genomic diversity, epidemiology and bacterial defence systems of salmon-associated *Pasteurella* across Norway and Scotland, while exploring bacteriophages and phage-encoded enzymes as potential targeted biocontrol and biosecurity strategies.
+*Pasteurella* species causing pasteurellosis represent an emerging bacterial disease challenge in farmed Atlantic salmon, with limited treatment options and a strong industry commitment to maintaining antibiotic-free aquaculture production. GP3 (SalmonPhages) investigated the genomic diversity, epidemiology and bacterial defence systems of salmon-associated *Pasteurella* across Norway and Scotland, while exploring bacteriophages and phage-encoded enzymes as potential targeted biocontrol and biosecurity strategies.
 
 ### Research focus
 
