@@ -1,0 +1,129 @@
+{% assign meta_title = site.title %}
+{% unless page.home %}
+  {% assign meta_title = page.title | append: ' | ' | append: site.title %}
+{% endunless %}
+{% assign default_desc = 'Computational Phage Biodiscovery Group at the Globe Institute, University of Copenhagen. Combining artificial intelligence, genomics, structural bioinformatics and microbiology to study bacteriophages across One Health.' %}
+{% assign meta_desc = page.summary | default: page.subtitle | default: default_desc | strip_html | normalize_whitespace %}
+
+{% assign og_locale = 'en_GB' %}
+{% if lang == 'da' %}{% assign og_locale = 'da_DK' %}
+{% elsif lang == 'sv' %}{% assign og_locale = 'sv_SE' %}
+{% elsif lang == 'de' %}{% assign og_locale = 'de_DE' %}
+{% elsif lang == 'el' %}{% assign og_locale = 'el_GR' %}
+{% elsif lang == 'zh' %}{% assign og_locale = 'zh_CN' %}
+{% endif %}
+
+{% assign meta_img_path = nil %}
+{% assign meta_img_alt = site.title %}
+{% assign b_entry = nil %}
+{% if page.banner and site.data.banners[page.banner] %}
+  {% assign b_entry = site.data.banners[page.banner] %}
+{% elsif page.translation_key and site.data.banners[page.translation_key] %}
+  {% assign b_entry = site.data.banners[page.translation_key] %}
+{% endif %}
+{% if b_entry %}
+  {% if default_img_style == 'pencil' and b_entry.pencil and b_entry.pencil.file %}
+    {% assign meta_img_path = b_entry.pencil.file | prepend: '/assets/images/banners_pencil/' %}
+  {% elsif b_entry.file %}
+    {% assign meta_img_path = b_entry.file | prepend: '/assets/images/banners/' %}
+  {% elsif b_entry.pencil and b_entry.pencil.file %}
+    {% assign meta_img_path = b_entry.pencil.file | prepend: '/assets/images/banners_pencil/' %}
+  {% endif %}
+  {% if b_entry.alt %}
+    {% assign meta_img_alt = b_entry.alt[lang] | default: b_entry.alt.en | default: site.title %}
+  {% endif %}
+{% endif %}
+{% unless meta_img_path %}
+  {% if page.image %}
+    {% assign meta_img_path = page.image %}
+    {% assign meta_img_alt = page.title | default: site.title %}
+  {% else %}
+    {% assign meta_img_path = '/assets/images/banners_pencil/main.jpg' %}
+    {% assign meta_img_alt = site.data.banners.home.alt[lang] | default: site.data.banners.home.alt.en | default: site.title %}
+  {% endif %}
+{% endunless %}
+{% assign meta_img_url = meta_img_path | absolute_url %}
+
+  <meta name="description" content="{{ meta_desc | escape }}">
+  <meta name="theme-color" content="#183747">
+
+  <link rel="icon" href="{{ '/assets/images/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="icon" href="{{ '/assets/images/favicon-32x32.png' | relative_url }}" sizes="32x32" type="image/png">
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
+  <link rel="apple-touch-icon" href="{{ '/assets/images/apple-touch-icon.png' | relative_url }}">
+
+  <meta property="og:type" content="{% if page.home %}website{% else %}article{% endif %}">
+  <meta property="og:site_name" content="{{ site.title | escape }}">
+  <meta property="og:title" content="{{ meta_title | escape }}">
+  <meta property="og:description" content="{{ meta_desc | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:locale" content="{{ og_locale }}">
+  <meta property="og:image" content="{{ meta_img_url }}">
+  <meta property="og:image:alt" content="{{ meta_img_alt | escape }}">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ meta_title | escape }}">
+  <meta name="twitter:description" content="{{ meta_desc | escape }}">
+  <meta name="twitter:image" content="{{ meta_img_url }}">
+  <meta name="twitter:image:alt" content="{{ meta_img_alt | escape }}">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ResearchOrganization",
+        "@id": "https://phagediscovery.org/#organization",
+        "name": "Computational Phage Biodiscovery Group",
+        "url": "https://phagediscovery.org/",
+        "email": "thomassp@sund.ku.dk",
+        "logo": "https://phagediscovery.org/assets/images/apple-touch-icon.png",
+        "sameAs": [
+          "https://globe.ku.dk/research/hologenomics/sicheritz-group/",
+          "https://github.com/ku-cbd"
+        ],
+        "parentOrganization": {
+          "@type": "CollegeOrUniversity",
+          "name": "Globe Institute, University of Copenhagen",
+          "url": "https://globe.ku.dk/"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Øster Farimagsgade 5, Building 7",
+          "postalCode": "DK-1353",
+          "addressLocality": "Copenhagen K",
+          "addressCountry": "DK"
+        },
+        "member": {
+          "@type": "Person",
+          "name": "Thomas Sicheritz-Pontén",
+          "jobTitle": "Professor",
+          "email": "thomassp@sund.ku.dk",
+          "url": "https://phagediscovery.org/people/thomas/"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://phagediscovery.org/#website",
+        "url": "https://phagediscovery.org/",
+        "name": {{ site.title | jsonify }},
+        "publisher": { "@id": "https://phagediscovery.org/#organization" },
+        "inLanguage": ["en", "da", "sv", "de", "el", "zh-Hans"]
+      },
+      {
+        "@type": "WebPage",
+        "@id": {{ page.url | absolute_url | append: '#webpage' | jsonify }},
+        "url": {{ page.url | absolute_url | jsonify }},
+        "name": {{ meta_title | jsonify }},
+        "description": {{ meta_desc | jsonify }},
+        "inLanguage": {{ html_lang | jsonify }},
+        "isPartOf": { "@id": "https://phagediscovery.org/#website" },
+        "about": { "@id": "https://phagediscovery.org/#organization" },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": {{ meta_img_url | jsonify }}
+        }
+      }
+    ]
+  }
+  </script>

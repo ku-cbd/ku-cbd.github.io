@@ -1,0 +1,35 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{% assign all_items = site.pages | concat: site.documents %}
+{% for item in all_items %}
+  {% if item.layout and item.url != '/404.html' and item.url != '/sitemap.xml' %}
+    {% assign item_ext = item.url | slice: -4, 4 %}
+    {% assign item_slash = item.url | slice: -1, 1 %}
+    {% if item_slash == '/' or item_ext == 'html' %}
+  <url>
+    <loc>{{ item.url | absolute_url }}</loc>
+    <lastmod>{{ site.time | date: '%Y-%m-%d' }}</lastmod>
+      {% if item.translation_key %}
+        {% assign alts = all_items | where: 'translation_key', item.translation_key %}
+        {% if alts.size > 1 %}
+          {% for alt in alts %}
+            {% assign alt_lang = alt.lang | default: 'en' %}
+            {% assign alt_hl = alt_lang %}
+            {% if alt_lang == 'zh' %}{% assign alt_hl = 'zh-Hans' %}{% endif %}
+    <xhtml:link rel="alternate" hreflang="{{ alt_hl }}" href="{{ alt.url | absolute_url }}"/>
+            {% if alt_lang == 'en' %}
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ alt.url | absolute_url }}"/>
+            {% endif %}
+          {% endfor %}
+        {% endif %}
+      {% endif %}
+  </url>
+    {% endif %}
+  {% endif %}
+{% endfor %}
+</urlset>

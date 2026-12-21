@@ -12,7 +12,7 @@ translation_key: home
     <div class="eyebrow">Forskargrupp · Köpenhamn</div>
     <h1>Att förstå, upptäcka och använda bakteriofager</h1>
     <div class="home-intro-row">
-      <p>Vi kombinerar artificiell intelligens, genomik, strukturbiologi och mikrobiologi för att upptäcka bakteriofager, förstå deras biologi och utforska deras användning inom One Health.</p>
+      <p>Vi kombinerar artificiell intelligens, genomik, strukturell bioinformatik och mikrobiologi för att upptäcka bakteriofager, förstå deras biologi och utforska deras användning inom One Health.</p>
       <a class="button" href="{{ '/sv/research/' | relative_url }}">Utforska vår forskning →</a>
     </div>
   </div>

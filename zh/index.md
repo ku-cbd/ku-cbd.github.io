@@ -12,7 +12,7 @@ translation_key: home
     <div class="eyebrow">研究团队 · 哥本哈根</div>
     <h1>理解、发现并利用噬菌体</h1>
     <div class="home-intro-row">
-      <p>我们结合人工智能、基因组学、结构生物学和微生物学，发现噬菌体，理解其生物学特性，并探索其在同一健康（One Health）领域的应用。</p>
+      <p>我们结合人工智能、基因组学、结构生物信息学和微生物学，发现噬菌体，理解其生物学特性，并探索其在同一健康（One Health）领域的应用。</p>
       <a class="button" href="{{ '/zh/research/' | relative_url }}">探索我们的研究 →</a>
     </div>
   </div>

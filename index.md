@@ -11,7 +11,7 @@ translation_key: home
     <div class="eyebrow">Research group · Copenhagen</div>
     <h1>Understanding, discovering and harnessing bacteriophages</h1>
     <div class="home-intro-row">
-      <p>We combine artificial intelligence, genomics, structural biology and microbiology to discover bacteriophages, understand their biology and explore their applications across One Health.</p>
+      <p>We combine artificial intelligence, genomics, structural bioinformatics and microbiology to discover bacteriophages, understand their biology and explore their applications across One Health.</p>
       <a class="button" href="{{ '/research/' | relative_url }}">Explore our research →</a>
     </div>
   </div>

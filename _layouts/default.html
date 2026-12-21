@@ -17,8 +17,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.home %}{{ site.title }}{% else %}{{ page.title | escape }} | {{ site.title }}{% endif %}</title>
-  {% if page_description %}<meta name="description" content="{{ page_description | strip_html | normalize_whitespace | escape }}">{% endif %}
   <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% include head-meta.html %}
   {% if translations.size > 1 %}
     {% for t in translations %}
       {% assign t_lang = t.lang | default: 'en' %}

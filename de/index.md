@@ -12,7 +12,7 @@ translation_key: home
     <div class="eyebrow">Forschungsgruppe · Kopenhagen</div>
     <h1>Bakteriophagen verstehen, entdecken und nutzen</h1>
     <div class="home-intro-row">
-      <p>Wir verbinden künstliche Intelligenz, Genomik, Strukturbiologie und Mikrobiologie, um Bakteriophagen zu entdecken, ihre Biologie zu verstehen und ihre Anwendungen im Rahmen von One Health zu erforschen.</p>
+      <p>Wir verbinden künstliche Intelligenz, Genomik, strukturelle Bioinformatik und Mikrobiologie, um Bakteriophagen zu entdecken, ihre Biologie zu verstehen und ihre Anwendungen im Rahmen von One Health zu erforschen.</p>
       <a class="button" href="{{ '/de/research/' | relative_url }}">Unsere Forschung →</a>
     </div>
   </div>
