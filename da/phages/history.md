@@ -15,7 +15,7 @@ summary: En fortælling i seks dele af Peder Worning, fra Ganges' helbredende va
 
 Fager blev opdaget for over hundrede år siden og blev brugt til at behandle patienter længe før antibiotika. Hvorfor forsvandt de fra den vestlige medicin, og hvorfor er de ved at vende tilbage? I seks korte dele fortæller [Peder Worning]({{ '/people/peder-worning/' | relative_url }}) historien om de mennesker, steder og patienter, der står bag fagterapien.
 
-*Serien blev først bragt på LinkedIn som en del af [PhageCompass]({{ '/resources/phagecompass/' | relative_url }}).*
+*Serien blev først bragt på LinkedIn som en del af [PhageCompass]({{ '/da/resources/phagecompass/' | relative_url }}).*
 
 <div class="history-author">
   <img src="{{ '/assets/images/history/worning.jpg' | relative_url }}" alt="Peder Worning" width="84" height="84" decoding="async">

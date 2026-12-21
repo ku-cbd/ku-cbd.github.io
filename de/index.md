@@ -84,7 +84,8 @@ translation_key: home
   <h2>Unser wissenschaftlicher Schwerpunkt</h2>
   <p class="focus-lead">Phagenbiologie und Evolution, computergestützte Biodiscovery, Phagen-Wirt-Interaktionen, computergestütztes Phagen-Engineering und translationale Forschung.</p>
   <ul class="theme-list">
-    {% for item in site.research %}
+    {% assign research_items = site.research | where: "lang", "de" %}
+    {% for item in research_items %}
       <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
     {% endfor %}
   </ul>

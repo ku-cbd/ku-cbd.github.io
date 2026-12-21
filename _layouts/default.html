@@ -51,7 +51,7 @@
 
       <div class="mast-tools">
         <nav class="languages" aria-label="Languages">
-          {% assign codes = 'en,da,sv,de,zh' | split: ',' %}
+          {% assign codes = 'en,da,sv,de,el,zh' | split: ',' %}
           {% for code in codes %}
             {% assign code_lang = code %}
             {% if code == 'zh' %}{% assign code_lang = 'zh-Hans' %}{% endif %}

@@ -84,7 +84,8 @@ translation_key: home
   <h2>Vores videnskabelige fokus</h2>
   <p class="focus-lead">Fagbiologi og evolution, beregningsbaseret biodiscovery, fag–vært-interaktioner, beregningsbaseret fag-engineering og translationel forskning.</p>
   <ul class="theme-list">
-    {% for item in site.research %}
+    {% assign research_items = site.research | where: "lang", "da" %}
+    {% for item in research_items %}
       <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
     {% endfor %}
   </ul>

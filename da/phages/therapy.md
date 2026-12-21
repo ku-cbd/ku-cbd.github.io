@@ -31,7 +31,7 @@ Metoderne er beskrevet i en oversigt i *Nature Reviews Methods Primers* (2025), 
 
 1. **Isolering af bakterien.** Den bakterie, der giver infektionen, dyrkes fra patienten.
 2. **Udvælgelse af fager.** Bakterien testes mod en samling af fager (et fagogram) for at finde fager, der dræber den effektivt.
-3. **Genomisk kontrol.** Fagernes genomer sekventeres og analyseres for at sikre, at de er virulente og ikke bærer gener for toksiner eller antibiotikaresistens. Værktøjer som [PhageLeads]({{ '/resources/phageleads/' | relative_url }}) og [taxMyPhage]({{ '/resources/taxmyphage/' | relative_url }}) på [PhageCompass]({{ '/resources/phagecompass/' | relative_url }}) er udviklet til netop dette trin.
+3. **Genomisk kontrol.** Fagernes genomer sekventeres og analyseres for at sikre, at de er virulente og ikke bærer gener for toksiner eller antibiotikaresistens. Værktøjer som [PhageLeads]({{ '/da/resources/phageleads/' | relative_url }}) og [taxMyPhage]({{ '/da/resources/taxmyphage/' | relative_url }}) på [PhageCompass]({{ '/da/resources/phagecompass/' | relative_url }}) er udviklet til netop dette trin.
 4. **Produktion og rensning.** Fagerne opformeres og renses, så præparatet opfylder krav til kvalitet og sikkerhed.
 5. **Behandling.** Fagerne gives lokalt, for eksempel i sår, knogler eller urinveje, gennem inhalation eller i blodbanen, oftest i kombination med antibiotika.
 

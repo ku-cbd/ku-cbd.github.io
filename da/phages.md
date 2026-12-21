@@ -40,7 +40,7 @@ Grænsen mellem de to livsformer er ikke altid skarp. Forskning har vist, at vir
 
 ## Ekstrem genetisk diversitet
 
-Fager er genetisk meget forskellige. En stor del af fagproteinerne kan i dag ikke tildeles en funktion, og fager, der inficerer den samme bakterieart, kan være meget forskellige. Et dansk studie af spildevand fandt 136 nye *Escherichia coli*-fager, hvoraf 92 afveg med mere end 5 % fra alle kendte fager. Den diversitet er en ressource for nye behandlinger, men gør det samtidig svært at sammenligne fager med traditionelle bioinformatiske værktøjer (se vores arbejde inden for [beregningsbaseret fag-biodiscovery]({{ '/research/computational-biodiscovery/' | relative_url }})).
+Fager er genetisk meget forskellige. En stor del af fagproteinerne kan i dag ikke tildeles en funktion, og fager, der inficerer den samme bakterieart, kan være meget forskellige. Et dansk studie af spildevand fandt 136 nye *Escherichia coli*-fager, hvoraf 92 afveg med mere end 5 % fra alle kendte fager. Den diversitet er en ressource for nye behandlinger, men gør det samtidig svært at sammenligne fager med traditionelle bioinformatiske værktøjer (se vores arbejde inden for [beregningsbaseret fag-biodiscovery]({{ '/da/research/computational-biodiscovery/' | relative_url }})).
 
 ## Hvad kan fager bruges til?
 

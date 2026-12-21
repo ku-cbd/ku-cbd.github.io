@@ -66,6 +66,23 @@ de:
   skip: Zum Inhalt
   official: Offizielle KU-Website
   fallback: Englische Version
+el:
+  name: Ελληνικά
+  affiliation: Globe Institute · Πανεπιστήμιο Κοπεγχάγης
+  home: Αρχική
+  phages: Φάγοι
+  research: Έρευνα
+  projects: Έργα
+  resources: Εργαλεία
+  publications: Δημοσιεύσεις
+  people: Ομάδα
+  collaborators: Συνεργάτες
+  student-projects: Φοιτητές
+  news: Νέα
+  contact: Επικοινωνία
+  skip: Μετάβαση στο περιεχόμενο
+  official: Επίσημη ιστοσελίδα KU
+  fallback: Αγγλική έκδοση
 zh:
   name: 简体中文
   affiliation: Globe Institute · 哥本哈根大学

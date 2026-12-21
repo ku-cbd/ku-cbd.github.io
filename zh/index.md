@@ -84,7 +84,8 @@ translation_key: home
   <h2>研究重点</h2>
   <p class="focus-lead">噬菌体生物学与进化、计算生物发现、噬菌体与宿主相互作用、计算噬菌体工程及转化研究。</p>
   <ul class="theme-list">
-    {% for item in site.research %}
+    {% assign research_items = site.research | where: "lang", "zh" %}
+    {% for item in research_items %}
       <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
     {% endfor %}
   </ul>

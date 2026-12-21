@@ -83,7 +83,8 @@ translation_key: home
   <h2>Our scientific focus</h2>
   <p class="focus-lead">Phage biology and evolution, computational biodiscovery, phage and host interactions, computational phage engineering and translational research.</p>
   <ul class="theme-list">
-    {% for item in site.research %}
+    {% assign research_items = site.research | where: "lang", "en" %}
+    {% for item in research_items %}
       <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
     {% endfor %}
   </ul>
