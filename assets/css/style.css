@@ -906,6 +906,54 @@ hr {
   min-width: 0;
 }
 
+.person-row {
+  grid-template-columns: 1fr auto;
+  align-items: center;
+}
+
+.person-row-main {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.person-row-portrait {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  object-fit: cover;
+  border-radius: 5px;
+  border: 1px solid var(--border);
+  background: var(--hero-bg);
+}
+
+.guest-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 0 28px;
+  border-top: 1px solid var(--border);
+}
+
+.guest-item {
+  margin: 0;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--border-subtle);
+  max-width: none;
+}
+
+.guest-item a {
+  font-family: var(--font-serif);
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--heading);
+  text-decoration: none;
+}
+
+.guest-item a:hover {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
 .detail-image {
   max-width: min(100%, 300px);
   max-height: 220px;

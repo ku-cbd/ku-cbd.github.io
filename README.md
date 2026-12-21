@@ -2,7 +2,7 @@
 
 Public research website of the Computational Phage Biodiscovery Group, Section for Hologenomics, Globe Institute, University of Copenhagen, led by Professor Thomas Sicheritz-Pontén.
 
-- **Public site:** https://ku-cbd.github.io/
+- **Public site:** https://phagediscovery.org/ (also reachable via `www.phagediscovery.org`, `phagediscovery.dk`, and `www.phagediscovery.dk`)
 - **Official KU group page:** https://globe.ku.dk/research/hologenomics/sicheritz-group/
 
 ## Stack
