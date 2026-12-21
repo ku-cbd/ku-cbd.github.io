@@ -1,10 +1,14 @@
 ---
-title: Siva Parimannan
+title: Associate Professor Siva Parimannan
 layout: default
 group: guest
 order: 3
-summary: Guest member
+summary: Associate Professor · Guest member
 lang: en
 translation_key: person-siva-parimannan
 ---
-Guest member of the Computational Phage Biodiscovery Group, Globe Institute, University of Copenhagen (COMBio, AIMST University).
+Associate Professor (COMBio, AIMST University) and guest member of the Computational Phage Biodiscovery Group, Globe Institute, University of Copenhagen.
+
+### Projects
+
+- [PhageLeads]({{ '/projects/phageleads/' | relative_url }})

@@ -22,7 +22,7 @@ The project develops and tests a shared interdisciplinary assessment framework a
 
 ### Role of the Computational Phage Biodiscovery Group
 
-- **Phage innovation and microbial risk control:** Professor Thomas Sicheritz-Pontén and [Dr. Panos Kalatzis]({{ '/people/panos-kalatzis/' | relative_url }}) contribute computational phage discovery and phage-based biological control expertise to challenge and refine the assessment criteria, identify microbial-control questions and define implementation constraints.
+- **Phage innovation and microbial risk control:** Professor Thomas Sicheritz-Pontén and [Assistant Professor Panos Kalatzis]({{ '/people/panos-kalatzis/' | relative_url }}) contribute computational phage discovery and phage-based biological control expertise to challenge and refine the assessment criteria, identify microbial-control questions and define implementation constraints.
 - **Interdisciplinary synthesis:** Contribute to joint workshops, comparative assessment of case priorities, manuscript preparation and biological-validation plans.
 
 ### Research activities
@@ -41,7 +41,7 @@ The project will produce an interdisciplinary implementation-assessment framewor
 
 - **Lead applicant (PI):** Associate Professor Marija Banovic, MAPP Centre, Department of Management, Aarhus University
 - **Co-lead applicant (Co-PI):** Simon Bahrndorff, Department of Chemistry and Bioscience, Aalborg University
-- **University of Copenhagen contacts:** Professor Thomas Sicheritz-Pontén ([thomassp@sund.ku.dk](mailto:thomassp@sund.ku.dk)) and Dr. Panos G. Kalatzis ([panos.kalatzis@sund.ku.dk](mailto:panos.kalatzis@sund.ku.dk)), Globe Institute
+- **University of Copenhagen contacts:** Professor Thomas Sicheritz-Pontén ([thomassp@sund.ku.dk](mailto:thomassp@sund.ku.dk)) and Assistant Professor Panos G. Kalatzis ([panos.kalatzis@sund.ku.dk](mailto:panos.kalatzis@sund.ku.dk)), Globe Institute
 - **Collaborating institutions:** Aarhus University, Aalborg University, University of Copenhagen (Globe Institute and Department of Food Science), DTU National Food Institute and Novonesis
 - **Project period:** 1 January to 30 June 2027 (6 months)
 - **Status:** Upcoming

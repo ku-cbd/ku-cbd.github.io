@@ -15,6 +15,11 @@ en:
   skip: Skip to content
   official: Official KU website
   fallback: English version
+  funded_projects: Funded projects
+  research_projects: Ongoing research projects
+  overview_link: Overview →
+  all_projects_link: Browse all projects →
+  group_team: Group members involved
 da:
   name: Dansk
   affiliation: Globe Institute · Københavns Universitet
@@ -32,6 +37,11 @@ da:
   skip: Gå til indhold
   official: KU’s officielle hjemmeside
   fallback: Engelsk version
+  funded_projects: Finansierede projekter
+  research_projects: Løbende forskningsprojekter
+  overview_link: Oversigt →
+  all_projects_link: Se alle projekter →
+  group_team: Involverede gruppemedlemmer
 sv:
   name: Svenska
   affiliation: Globe Institute · Köpenhamns universitet
@@ -49,6 +59,11 @@ sv:
   skip: Hoppa till innehållet
   official: KU:s officiella webbplats
   fallback: Engelsk version
+  funded_projects: Finansierade projekt
+  research_projects: Löpande forskningsprojekt
+  overview_link: Översikt →
+  all_projects_link: Visa alla projekt →
+  group_team: Involverade gruppmedlemmar
 de:
   name: Deutsch
   affiliation: Globe Institute · Universität Kopenhagen
@@ -66,6 +81,11 @@ de:
   skip: Zum Inhalt
   official: Offizielle KU-Website
   fallback: Englische Version
+  funded_projects: Geförderte Projekte
+  research_projects: Laufende Forschungsprojekte
+  overview_link: Überblick →
+  all_projects_link: Alle Projekte ansehen →
+  group_team: Beteiligte Gruppenmitglieder
 el:
   name: Ελληνικά
   affiliation: Globe Institute · Πανεπιστήμιο Κοπεγχάγης
@@ -83,6 +103,11 @@ el:
   skip: Μετάβαση στο περιεχόμενο
   official: Επίσημη ιστοσελίδα KU
   fallback: Αγγλική έκδοση
+  funded_projects: Χρηματοδοτούμενα έργα
+  research_projects: Συνεχιζόμενα ερευνητικά έργα
+  overview_link: Επισκόπηση →
+  all_projects_link: Δείτε όλα τα έργα →
+  group_team: Μέλη της ομάδας στο έργο
 zh:
   name: 简体中文
   affiliation: Globe Institute · 哥本哈根大学
@@ -100,3 +125,8 @@ zh:
   skip: 跳转到正文
   official: 哥本哈根大学官方网站
   fallback: 英文版
+  funded_projects: 资助项目
+  research_projects: 持续研究项目
+  overview_link: 概览 →
+  all_projects_link: 查看所有项目 →
+  group_team: 参与团队成员

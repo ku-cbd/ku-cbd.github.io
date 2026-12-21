@@ -112,6 +112,11 @@
 
     <div class="prose">
       {{ content }}
+      {% if page.collection == 'research' %}
+        {% include theme-projects.html %}
+      {% elsif page.collection == 'projects' %}
+        {% include project-people.html %}
+      {% endif %}
     </div>
   </main>
 

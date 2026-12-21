@@ -1,0 +1,47 @@
+# Mapping from project `translation_key` to participating `_people/` `translation_key`s.
+# Rendered automatically at the bottom of matching project pages across all languages.
+
+project-baps:
+  - person-alexander-perfilyev
+  - person-nastya-gade
+  - person-bent-petersen
+
+leo-twin-endolysins:
+  - person-panos-kalatzis
+
+project-phager:
+  - person-nastya-gade
+
+project-phageleads:
+  - person-heraa-rajandas
+  - person-siva-parimannan
+  - person-yukgehnaish-kumarasan
+
+project-phageclouds:
+  - person-bent-petersen
+
+gp3-pasteurella:
+  - person-bent-petersen
+  - person-nastya-gade
+
+project-klebreach:
+  - person-bent-petersen
+  - person-alexander-perfilyev
+
+project-flavokg:
+  - person-panos-kalatzis
+  - person-alexander-perfilyev
+
+diversea:
+  - person-alexander-perfilyev
+  - person-sladja-stancul
+
+project-phages-in-aquaculture:
+  - person-panos-kalatzis
+  - person-nastya-gade
+
+leo-nsti-therapeutics:
+  - person-panos-kalatzis
+
+2impact:
+  - person-panos-kalatzis

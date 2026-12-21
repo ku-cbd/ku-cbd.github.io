@@ -22,6 +22,7 @@ Vi kombinerar bakteriegenomik, metagenomik, strukturell bioinformatik och AI fö
 | Projekt | Forskningsfokus |
 |---|---|
 | [GP3 (SalmonPhages)]({{ '/sv/projects/gp3-pasteurella/' | relative_url }}) | Laxassocierade patogener, bakteriella försvarssystem och fagkodade enzymer. |
+| [FlavoKG]({{ '/sv/projects/flavokg/' | relative_url }}) | Kunskapsgrafer och maskininlärning för prediktion av fagkänslighet hos *Flavobacterium psychrophilum*. |
 | [Endolysiner]({{ '/sv/projects/endolysins/' | relative_url }}) | Upptäckt av antibakteriella enzymer mot fiskpatogener. |
 | [Depolymeraser]({{ '/sv/projects/depolymerases/' | relative_url }}) | Igenkänning och nedbrytning av bakteriella ytpolysackarider. |
 | [Fagekologi]({{ '/sv/projects/phage-ecology/' | relative_url }}) | Bakteriofagers ekologiska strategier i akvatiska mikrobiella samhällen. |

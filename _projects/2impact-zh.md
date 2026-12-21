@@ -21,7 +21,7 @@ permalink: /zh/projects/2impact/
 
 ### 计算噬菌体生物发现团队的贡献
 
-- **噬菌体创新与微生物风险控制：** Thomas Sicheritz-Pontén 教授与 [Panos Kalatzis 博士]({{ '/people/panos-kalatzis/' | relative_url }}) 结合计算噬菌体发现与生物防控专长，完善评估标准并界定微生物控制与落地约束。
+- **噬菌体创新与微生物风险控制：** Thomas Sicheritz-Pontén 教授与 [Panos Kalatzis 助理教授]({{ '/people/panos-kalatzis/' | relative_url }}) 结合计算噬菌体发现与生物防控专长，完善评估标准并界定微生物控制与落地约束。
 - **跨学科整合：** 参与联合研讨会、案例对比评估、论文撰写与生物验证路线规划。
 
 ### 进展与预期产出
@@ -34,7 +34,7 @@ permalink: /zh/projects/2impact/
 
 - **项目负责人（PI）：** Marija Banovic 副教授，奥胡斯大学 MAPP 中心
 - **共同负责人（Co-PI）：** Simon Bahrndorff，奥尔堡大学
-- **哥本哈根大学联系人：** Thomas Sicheritz-Pontén 教授（[thomassp@sund.ku.dk](mailto:thomassp@sund.ku.dk)）与 Panos G. Kalatzis 博士（[panos.kalatzis@sund.ku.dk](mailto:panos.kalatzis@sund.ku.dk)），Globe Institute
+- **哥本哈根大学联系人：** Thomas Sicheritz-Pontén 教授（[thomassp@sund.ku.dk](mailto:thomassp@sund.ku.dk)）与 Panos G. Kalatzis 助理教授（[panos.kalatzis@sund.ku.dk](mailto:panos.kalatzis@sund.ku.dk)），Globe Institute
 - **合作机构：** 奥胡斯大学、奥尔堡大学、哥本哈根大学、丹麦技术大学国家食品研究所及 Novonesis
 - **执行期限：** 2027 年 1 月 1 日至 6 月 30 日（6 个月）
 - **项目状态：** 即将启动

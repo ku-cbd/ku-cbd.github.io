@@ -369,3 +369,15 @@ project-phages-in-aquaculture:
   alt:
     en: Panoramic scientific illustration of a Nordic fjord with aquaculture pens, Atlantic salmon, kelp, bacterial pathogens and bacteriophages.
     da: Panoramaillustration af en nordisk fjord med akvakulturanlæg, atlantisk laks, tang, bakterielle patogener og bakteriofager.
+
+project-flavokg:
+  file: phage-knowledge-graphs.jpg
+  width: 1800
+  height: 1012
+  pencil:
+    file: phage-knowledge-graphs.jpg
+    width: 1800
+    height: 1013
+  alt:
+    en: Illustrated scientific knowledge graph connecting bacteriophages, bacterial hosts, protein structures, genomes and experimental interaction data.
+    da: Illustreret videnskabelig vidensgraf, der forbinder bakteriofager, bakterielle værter, proteinstrukturer, genomer og eksperimentelle interaktionsdata.

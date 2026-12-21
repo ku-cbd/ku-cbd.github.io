@@ -22,6 +22,7 @@ permalink: /el/projects/phages-in-aquaculture/
 | Έργο | Ερευνητική εστίαση |
 |---|---|
 | [GP3 (SalmonPhages)]({{ '/el/projects/gp3-pasteurella/' | relative_url }}) | Παθογόνα σολομού, βακτηριακά αμυντικά συστήματα και φαγοκωδικοποιημένα ένζυμα. |
+| [FlavoKG]({{ '/el/projects/flavokg/' | relative_url }}) | Γράφοι γνώσης και μηχανική μάθηση για πρόβλεψη ευαισθησίας σε φάγους στο *Flavobacterium psychrophilum*. |
 | [Ενδολυσίνες]({{ '/el/projects/endolysins/' | relative_url }}) | Ανακάλυψη αντιβακτηριακών ενζύμων κατά ιχθυοπαθογόνων. |
 | [Αποπολυμεράσες]({{ '/el/projects/depolymerases/' | relative_url }}) | Αναγνώριση και αποδόμηση βακτηριακών επιφανειακών πολυσακχαριτών. |
 | [Οικολογία φάγων]({{ '/el/projects/phage-ecology/' | relative_url }}) | Οικολογικές στρατηγικές φάγων σε υδάτινες μικροβιακές κοινότητες. |

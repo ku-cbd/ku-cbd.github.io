@@ -22,6 +22,7 @@ permalink: /zh/projects/phages-in-aquaculture/
 | 项目 | 研究重点 |
 |---|---|
 | [GP3 (SalmonPhages)]({{ '/zh/projects/gp3-pasteurella/' | relative_url }}) | 鲑鱼相关病原菌、细菌防御系统与噬菌体编码酶。 |
+| [FlavoKG]({{ '/zh/projects/flavokg/' | relative_url }}) | 基于知识图谱与机器学习的*嗜冷黄杆菌*噬菌体敏感性预测。 |
 | [内溶素（Endolysins）]({{ '/zh/projects/endolysins/' | relative_url }}) | 面向鱼类病原菌的抗菌裂解酶发现。 |
 | [解聚酶（Depolymerases）]({{ '/zh/projects/depolymerases/' | relative_url }}) | 细菌表面多糖的识别与降解机制。 |
 | [噬菌体生态学]({{ '/zh/projects/phage-ecology/' | relative_url }}) | 水生微生物群落中的噬菌体生态策略。 |

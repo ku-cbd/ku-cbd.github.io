@@ -1,0 +1,14 @@
+{% assign people_keys = site.data.project_people[page.translation_key] %}
+{% if people_keys and people_keys.size > 0 %}
+  <section class="project-team">
+    <h3>{{ ui.group_team | default: 'Group members involved' }}</h3>
+    <ul>
+      {% for pkey in people_keys %}
+        {% assign member = site.people | where: 'translation_key', pkey | first %}
+        {% if member %}
+          <li><a href="{{ member.url | relative_url }}">{{ member.title }}</a></li>
+        {% endif %}
+      {% endfor %}
+    </ul>
+  </section>
+{% endif %}

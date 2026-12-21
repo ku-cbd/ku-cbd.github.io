@@ -23,7 +23,7 @@ Projektet udvikler og afprøver en fælles tværfaglig vurderingsramme på to da
 
 ### Computational Phage Biodiscovery Groups rolle
 
-- **Faginnovation og mikrobiel risikokontrol:** Professor Thomas Sicheritz-Pontén og [dr. Panos Kalatzis]({{ '/people/panos-kalatzis/' | relative_url }}) bidrager med ekspertise inden for beregningsbaseret fagopdagelse og fagbaseret biologisk kontrol til at kvalificere vurderingskriterier, mikrobielle sikkerhedsspørgsmål og implementeringsvilkår.
+- **Faginnovation og mikrobiel risikokontrol:** Professor Thomas Sicheritz-Pontén og [adjunkt Panos Kalatzis]({{ '/people/panos-kalatzis/' | relative_url }}) bidrager med ekspertise inden for beregningsbaseret fagopdagelse og fagbaseret biologisk kontrol til at kvalificere vurderingskriterier, mikrobielle sikkerhedsspørgsmål og implementeringsvilkår.
 - **Tværfaglig syntese:** Bidrag til fælles workshops, sammenlignende casevurdering, manuskriptudarbejdelse og biologiske valideringsplaner.
 
 ### Status og forventede resultater
@@ -36,7 +36,7 @@ Projektet vil levere en tværfaglig implementeringsramme, en pilotsyntese af int
 
 - **Hovedansøger (PI):** Lektor Marija Banovic, MAPP Centre, Institut for Virksomhedsledelse, Aarhus Universitet
 - **Medansøger (Co-PI):** Simon Bahrndorff, Institut for Kemi og Biovidenskab, Aalborg Universitet
-- **Kontakter ved Københavns Universitet (KU-CBD):** Professor Thomas Sicheritz-Pontén ([thomassp@sund.ku.dk](mailto:thomassp@sund.ku.dk)) og dr. Panos G. Kalatzis ([panos.kalatzis@sund.ku.dk](mailto:panos.kalatzis@sund.ku.dk)), Globe Institute
+- **Kontakter ved Københavns Universitet (KU-CBD):** Professor Thomas Sicheritz-Pontén ([thomassp@sund.ku.dk](mailto:thomassp@sund.ku.dk)) og adjunkt Panos G. Kalatzis ([panos.kalatzis@sund.ku.dk](mailto:panos.kalatzis@sund.ku.dk)), Globe Institute
 - **Samarbejdsinstitutioner:** Aarhus Universitet, Aalborg Universitet, Københavns Universitet (Globe Institute og Institut for Fødevarevidenskab), DTU Fødevareinstituttet og Novonesis
 - **Projektperiode:** 1. januar til 30. juni 2027 (6 måneder)
 - **Status:** Kommende

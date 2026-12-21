@@ -1,0 +1,73 @@
+# Mapping from each Research theme (`translation_key` in _research/)
+# to matching funded and ongoing projects (`translation_key` in _projects/).
+# Projects may belong to multiple research themes.
+
+computational-biodiscovery:
+  funded:
+    - leo-nsti
+    - leo-twin-endolysins
+    - diversea
+  research:
+    - project-phageclouds
+    - project-phageleads
+    - project-phage-knowledge-graphs
+    - project-flavokg
+    - project-phager
+    - project-baps
+    - project-endolysins
+    - project-depolymerases
+
+phage-biology:
+  funded:
+    - leo-twin-endolysins
+    - gp3-pasteurella
+  research:
+    - project-phage-ecology
+    - project-baps
+    - project-phageclouds
+    - project-endolysins
+    - project-depolymerases
+
+phage-host-interactions:
+  funded:
+    - gp3-pasteurella
+    - leo-nsti-therapeutics
+  research:
+    - project-klebreach
+    - project-flavokg
+    - project-depolymerases
+    - project-phage-knowledge-graphs
+    - project-phage-ecology
+
+phage-engineering:
+  funded:
+    - leo-twin-endolysins
+  research:
+    - project-phage-engineering
+    - project-endolysins
+    - project-depolymerases
+    - project-klebreach
+
+therapeutics:
+  funded:
+    - leo-nsti-therapeutics
+    - leo-nsti
+    - leo-twin-endolysins
+  research:
+    - project-phageleads
+    - project-klebreach
+    - project-endolysins
+    - project-depolymerases
+    - project-baps
+
+one-health:
+  funded:
+    - muk-map-for-cure
+    - gp3-pasteurella
+    - sif-langoustine-phages
+    - diversea
+    - 2impact
+  research:
+    - project-phages-in-aquaculture
+    - project-flavokg
+    - project-phage-ecology

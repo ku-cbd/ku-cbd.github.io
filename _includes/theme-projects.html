@@ -1,0 +1,60 @@
+{% assign theme_map = site.data.theme_projects[page.translation_key] %}
+{% if theme_map %}
+  {% assign lang_projects = site.projects | where: 'lang', lang %}
+  {% assign en_projects = site.projects | where: 'lang', 'en' %}
+  {% assign projects_index = allpages | where: 'translation_key', 'projects' | where: 'lang', lang | first %}
+  {% unless projects_index %}{% assign projects_index = allpages | where: 'translation_key', 'projects' | where: 'lang', 'en' | first %}{% endunless %}
+
+  <div class="atlas-rule" aria-hidden="true"><span>◆</span></div>
+
+  <section class="project-section">
+    <h2 class="project-section-title">{{ ui.projects | default: 'Projects' }}</h2>
+
+    {% if theme_map.funded and theme_map.funded.size > 0 %}
+      <h3 class="project-category-title">{{ ui.funded_projects | default: 'Funded projects' }}</h3>
+      <ul class="project-list">
+        {% for key in theme_map.funded %}
+          {% assign item = lang_projects | where: 'translation_key', key | first %}
+          {% unless item %}{% assign item = en_projects | where: 'translation_key', key | first %}{% endunless %}
+          {% if item %}
+            <li class="project-item">
+              <div class="project-main">
+                <h4><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h4>
+                {% if item.subtitle %}<p class="project-subtitle">{{ item.subtitle }}</p>{% endif %}
+              </div>
+              <div class="project-meta">
+                {% if item.period %}<span class="project-period">{{ item.period }}</span>{% endif %}
+                {% if item.funder %}<span class="project-funder">{{ item.funder }}</span>{% endif %}
+              </div>
+            </li>
+          {% endif %}
+        {% endfor %}
+      </ul>
+    {% endif %}
+
+    {% if theme_map.research and theme_map.research.size > 0 %}
+      <h3 class="project-category-title">{{ ui.research_projects | default: 'Ongoing research projects' }}</h3>
+      <ul class="project-list">
+        {% for key in theme_map.research %}
+          {% assign item = lang_projects | where: 'translation_key', key | first %}
+          {% unless item %}{% assign item = en_projects | where: 'translation_key', key | first %}{% endunless %}
+          {% if item %}
+            <li class="project-item project-item-research">
+              <div class="project-main">
+                <h4><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h4>
+                {% if item.subtitle %}<p class="project-subtitle">{{ item.subtitle }}</p>{% endif %}
+              </div>
+              <div class="project-meta">
+                <a class="project-arrow" href="{{ item.url | relative_url }}" aria-label="{{ item.title | escape }}">{{ ui.overview_link | default: 'Overview →' }}</a>
+              </div>
+            </li>
+          {% endif %}
+        {% endfor %}
+      </ul>
+    {% endif %}
+
+    {% if projects_index %}
+      <p><a href="{{ projects_index.url | relative_url }}">{{ ui.all_projects_link | default: 'Browse all projects →' }}</a></p>
+    {% endif %}
+  </section>
+{% endif %}

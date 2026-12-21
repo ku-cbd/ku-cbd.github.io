@@ -21,7 +21,7 @@ permalink: /el/projects/2impact/
 
 ### Ρόλος της ομάδας Computational Phage Biodiscovery Group
 
-- **Καινοτομία φάγων και έλεγχος μικροβιακού κινδύνου:** Ο Καθηγητής Thomas Sicheritz-Pontén και ο [Δρ. Panos Kalatzis]({{ '/people/panos-kalatzis/' | relative_url }}) συνεισφέρουν τεχνογνωσία υπολογιστικής ανακάλυψης φάγων και βιολογικού ελέγχου για τη βελτίωση των κριτηρίων αξιολόγησης.
+- **Καινοτομία φάγων και έλεγχος μικροβιακού κινδύνου:** Ο Καθηγητής Thomas Sicheritz-Pontén και ο [Επίκουρος Καθηγητής Panos Kalatzis]({{ '/people/panos-kalatzis/' | relative_url }}) συνεισφέρουν τεχνογνωσία υπολογιστικής ανακάλυψης φάγων και βιολογικού ελέγχου για τη βελτίωση των κριτηρίων αξιολόγησης.
 - **Διεπιστημονική σύνθεση:** Συμμετοχή σε κοινά εργαστήρια, συγκριτική αξιολόγηση, συγγραφή δημοσιεύσεων και σχεδιασμό βιολογικής επικύρωσης.
 
 ### Κατάσταση και αναμενόμενα αποτελέσματα
@@ -34,7 +34,7 @@ permalink: /el/projects/2impact/
 
 - **Επιστημονική υπεύθυνη (PI):** Αναπληρώτρια Καθηγήτρια Marija Banovic, MAPP Centre, Aarhus University
 - **Συν-υπεύθυνος (Co-PI):** Simon Bahrndorff, Aalborg University
-- **Επικοινωνία (Πανεπιστήμιο Κοπεγχάγης):** Καθηγητής Thomas Sicheritz-Pontén ([thomassp@sund.ku.dk](mailto:thomassp@sund.ku.dk)) και Δρ. Panos G. Kalatzis ([panos.kalatzis@sund.ku.dk](mailto:panos.kalatzis@sund.ku.dk)), Globe Institute
+- **Επικοινωνία (Πανεπιστήμιο Κοπεγχάγης):** Καθηγητής Thomas Sicheritz-Pontén ([thomassp@sund.ku.dk](mailto:thomassp@sund.ku.dk)) και Επίκουρος Καθηγητής Panos G. Kalatzis ([panos.kalatzis@sund.ku.dk](mailto:panos.kalatzis@sund.ku.dk)), Globe Institute
 - **Συνεργαζόμενοι φορείς:** Aarhus University, Aalborg University, Πανεπιστήμιο Κοπεγχάγης, DTU National Food Institute και Novonesis
 - **Διάρκεια έργου:** 1 Ιανουαρίου έως 30 Ιουνίου 2027 (6 μήνες)
 - **Κατάσταση:** Επερχόμενο

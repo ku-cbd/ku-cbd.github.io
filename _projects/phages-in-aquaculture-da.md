@@ -24,6 +24,7 @@ Særlig opmærksomhed rettes mod patogener i lakseopdræt, herunder lakseassocie
 | Projekt | Forskningsfokus |
 |---|---|
 | [GP3 (SalmonPhages)]({{ '/da/projects/gp3-pasteurella/' | relative_url }}) | Lakseassocierede patogener, bakterielle forsvarssystemer og fagkodede enzymer. |
+| [FlavoKG]({{ '/da/projects/flavokg/' | relative_url }}) | Vidensgrafer og maskinlæring til forudsigelse af fagfølsomhed hos *Flavobacterium psychrophilum*. |
 | [Endolysiner]({{ '/da/projects/endolysins/' | relative_url }}) | Opdagelse af antibakterielle enzymer mod fiskepatogener. |
 | [Depolymeraser]({{ '/da/projects/depolymerases/' | relative_url }}) | Genkendelse og nedbrydning af bakterielle overfladepolysakkarider. |
 | [Fagøkologi]({{ '/da/projects/phage-ecology/' | relative_url }}) | Bakteriofagers økologiske strategier i akvatiske mikrobielle samfund. |

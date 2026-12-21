@@ -1,13 +1,13 @@
 ---
-title: Tine Rikke Jørgensen
+title: Senior Strategic Advisor Tine Rikke Jørgensen
 layout: default
 group: member
 order: 5
-summary: Phage therapy, MUK MAP for Cure
+summary: Senior Strategic Advisor · Phage therapy, MUK MAP for Cure
 lang: en
 translation_key: person-tine-rikke-jorgensen
 ---
-Research member in the Computational Phage Biodiscovery Group, Globe Institute, University of Copenhagen.
+Senior Strategic Advisor in the Computational Phage Biodiscovery Group, Globe Institute, University of Copenhagen.
 
 ### Research areas and projects
 

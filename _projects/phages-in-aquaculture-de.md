@@ -22,6 +22,7 @@ Wir kombinieren Bakteriengenomik, Metagenomik, strukturelle Bioinformatik und k�
 | Projekt | Forschungsschwerpunkt |
 |---|---|
 | [GP3 (SalmonPhages)]({{ '/de/projects/gp3-pasteurella/' | relative_url }}) | Lachsassoziierte Pathogene, bakterielle Abwehrsysteme und phagenkodierte Enzyme. |
+| [FlavoKG]({{ '/de/projects/flavokg/' | relative_url }}) | Wissensgraphen und maschinelles Lernen zur Vorhersage der Phagenempfindlichkeit bei *Flavobacterium psychrophilum*. |
 | [Endolysine]({{ '/de/projects/endolysins/' | relative_url }}) | Entdeckung antibakterieller Enzyme gegen Fischpathogene. |
 | [Depolymerasen]({{ '/de/projects/depolymerases/' | relative_url }}) | Erkennung und Abbau bakterieller Oberflächenpolysaccharide. |
 | [Phagenökologie]({{ '/de/projects/phage-ecology/' | relative_url }}) | Ökologische Strategien von Phagen in aquatischen Gemeinschaften. |
