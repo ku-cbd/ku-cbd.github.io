@@ -13,3 +13,4 @@ Research member in the Computational Phage Biodiscovery Group, Globe Institute, 
 
 - [Phages in Aquaculture]({{ '/projects/phages-in-aquaculture/' | relative_url }})
 - [Developing a phage therapeutic for Group A Streptococcus NSTI]({{ '/projects/leo-nsti-therapeutics/' | relative_url }})
+- [2IMPACT – Disruptive agrifood technologies]({{ '/projects/2impact/' | relative_url }})

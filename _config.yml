@@ -23,6 +23,7 @@ exclude:
 - HANDOFF.md
 - add-website-illustrations.py
 - images
+- images_pencil
 - project_docs
 - ku-cbd.github.io
 - ku-cbd.github.io_v1
