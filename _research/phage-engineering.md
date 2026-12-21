@@ -1,5 +1,5 @@
 ---
-title: Computational Phage engineering
+title: Computational phage engineering
 layout: default
 summary: We explore how computational analysis of phage proteins, modular genome architecture
   and host specificity can inform the design of phages and their molecular components.

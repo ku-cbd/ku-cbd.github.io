@@ -12,10 +12,14 @@ Our research is embedded within an international network of academic, clinical a
 
 These collaborations connect computational discovery with experimental validation and practical applications within a One Health framework.
 
+<div class="collab-accordion">
 {% for group in site.data.collaborators %}
-<section class="project-section">
-  <h2 class="project-section-title">{{ group.country }}</h2>
-  <ul class="project-list">
+<details class="collab-country">
+  <summary class="collab-summary">
+    <span class="collab-country-name">{{ group.country }}</span>
+    <span class="collab-count">{{ group.entries.size }} {% if group.entries.size == 1 %}partner{% else %}partners{% endif %}</span>
+  </summary>
+  <ul class="project-list collab-list">
     {% for c in group.entries %}
       <li class="project-item collab-item">
         <div class="project-main">
@@ -31,5 +35,6 @@ These collaborations connect computational discovery with experimental validatio
       </li>
     {% endfor %}
   </ul>
-</section>
+</details>
 {% endfor %}
+</div>

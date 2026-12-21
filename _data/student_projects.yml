@@ -1,0 +1,49 @@
+# High-level BSc and MSc student research directions organised by theme.
+# Specific research questions, methods and scope are defined with each student.
+
+- category: Computational Phage Discovery
+  projects:
+    - title: Phage discovery
+      description: Exploring the hidden diversity of bacteriophages in genomic and metagenomic datasets.
+    - title: Phage protein discovery
+      description: Investigating uncharacterised phage proteins and their potential biological functions.
+    - title: Comparative phage genomics
+      description: Developing approaches to understand relationships between diverse bacteriophages.
+
+- category: Phage and Host Interactions
+  projects:
+    - title: Phage host range
+      description: Understanding and predicting interactions between bacteriophages and their bacterial hosts.
+    - title: Phage host recognition
+      description: Exploring the molecular mechanisms underlying bacterial recognition and infection.
+    - title: Bacterial defence systems
+      description: Investigating the evolutionary interactions between bacterial defence and phage counter-defence mechanisms.
+
+- category: Computational Phage Engineering
+  projects:
+    - title: Phage genome architecture
+      description: Exploring the organisation and functional diversity of phage genomes.
+    - title: Phage gene regulation
+      description: Investigating how bacteriophages regulate gene expression during infection.
+    - title: Phage derived enzymes
+      description: Discovering and characterising proteins with potential antibacterial and biotechnological applications.
+    - title: Computational phage design
+      description: Exploring computational approaches to phage and protein engineering.
+
+- category: Phage Ecology and Evolution
+  projects:
+    - title: Phage evolution
+      description: Investigating the evolutionary relationships between phages and their hosts.
+    - title: Phage lifestyles and ecological strategies
+      description: Exploring the diversity of phage life strategies and their ecological significance.
+    - title: Phage diversity and distribution
+      description: Investigating bacteriophage diversity across different hosts and environments.
+
+- category: Artificial Intelligence and Biological Data Science
+  projects:
+    - title: Machine learning in phage biology
+      description: Applying artificial intelligence to biological discovery and prediction.
+    - title: Biological networks and knowledge graphs
+      description: Exploring computational representations of complex biological relationships.
+    - title: Biological language models
+      description: Investigating applications of language models to genomic and protein data.

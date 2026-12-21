@@ -51,3 +51,11 @@ Our research spans fundamental phage biology, computational discovery and transl
   {% endfor %}
 </section>
 {% endif %}
+
+<div class="atlas-rule" aria-hidden="true"><span>◆</span></div>
+
+<section class="editorial-band">
+  <h2>Student projects</h2>
+  <p>We offer Bachelor’s and Master’s projects embedded in our ongoing research across computational phage discovery, phage–host interactions, engineering, ecology and AI.</p>
+  <p><a href="{{ '/student-projects/' | relative_url }}">Browse BSc and MSc student project topics →</a></p>
+</section>

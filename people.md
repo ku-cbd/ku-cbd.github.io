@@ -66,6 +66,7 @@ Our research brings together computational, experimental, clinical and veterinar
 
 <section class="editorial-band">
   <ul>
+    <li><a href="{{ '/student-projects/' | relative_url }}">Student Projects (BSc and MSc)</a></li>
     <li><a href="{{ '/collaborators/' | relative_url }}">Collaborators and Partners</a></li>
     <li><a href="https://globe.ku.dk/research/hologenomics/sicheritz-group/">Official KU group and staff information</a></li>
   </ul>

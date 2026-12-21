@@ -7,6 +7,7 @@ en:
   publications: Publications
   people: People
   collaborators: Collaborators
+  student-projects: Students
   news: News
   contact: Contact
   skip: Skip to content
@@ -21,6 +22,7 @@ da:
   publications: Publikationer
   people: Personer
   collaborators: Partnere
+  student-projects: Studerende
   news: Nyheder
   contact: Kontakt
   skip: Gå til indhold
@@ -35,6 +37,7 @@ sv:
   publications: Publikationer
   people: Personer
   collaborators: Partners
+  student-projects: Studenter
   news: Nyheter
   contact: Kontakt
   skip: Hoppa till innehållet
@@ -49,6 +52,7 @@ de:
   publications: Publikationen
   people: Personen
   collaborators: Partner
+  student-projects: Studierende
   news: Aktuelles
   contact: Kontakt
   skip: Zum Inhalt
@@ -63,6 +67,7 @@ zh:
   publications: 论文
   people: 团队
   collaborators: 合作伙伴
+  student-projects: 学生项目
   news: 新闻
   contact: 联系
   skip: 跳转到正文
