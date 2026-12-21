@@ -20,6 +20,10 @@ en:
   overview_link: Overview →
   all_projects_link: Browse all projects →
   group_team: Group members involved
+  news_cat_research: Research
+  news_cat_events: Events
+  news_cat_funding: Funding
+  news_cat_publications: Publications
 da:
   name: Dansk
   affiliation: Globe Institute · Københavns Universitet
@@ -42,6 +46,10 @@ da:
   overview_link: Oversigt →
   all_projects_link: Se alle projekter →
   group_team: Involverede gruppemedlemmer
+  news_cat_research: Forskning
+  news_cat_events: Arrangementer
+  news_cat_funding: Finansiering
+  news_cat_publications: Publikationer
 sv:
   name: Svenska
   affiliation: Globe Institute · Köpenhamns universitet
@@ -64,6 +72,10 @@ sv:
   overview_link: Översikt →
   all_projects_link: Visa alla projekt →
   group_team: Involverade gruppmedlemmar
+  news_cat_research: Forskning
+  news_cat_events: Evenemang
+  news_cat_funding: Finansiering
+  news_cat_publications: Publikationer
 de:
   name: Deutsch
   affiliation: Globe Institute · Universität Kopenhagen
@@ -86,6 +98,10 @@ de:
   overview_link: Überblick →
   all_projects_link: Alle Projekte ansehen →
   group_team: Beteiligte Gruppenmitglieder
+  news_cat_research: Forschung
+  news_cat_events: Veranstaltungen
+  news_cat_funding: Förderung
+  news_cat_publications: Publikationen
 el:
   name: Ελληνικά
   affiliation: Globe Institute · Πανεπιστήμιο Κοπεγχάγης
@@ -108,6 +124,10 @@ el:
   overview_link: Επισκόπηση →
   all_projects_link: Δείτε όλα τα έργα →
   group_team: Μέλη της ομάδας στο έργο
+  news_cat_research: Έρευνα
+  news_cat_events: Εκδηλώσεις
+  news_cat_funding: Χρηματοδότηση
+  news_cat_publications: Δημοσιεύσεις
 zh:
   name: 简体中文
   affiliation: Globe Institute · 哥本哈根大学
@@ -130,3 +150,7 @@ zh:
   overview_link: 概览 →
   all_projects_link: 查看所有项目 →
   group_team: 参与团队成员
+  news_cat_research: 研究动态
+  news_cat_events: 学术活动
+  news_cat_funding: 项目资助
+  news_cat_publications: 论文发表

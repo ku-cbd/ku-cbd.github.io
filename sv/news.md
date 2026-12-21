@@ -4,5 +4,6 @@ layout: default
 permalink: /sv/news/
 lang: sv
 translation_key: news
+summary: Forskningsnyheter, anslag, publikationer och konferenser från Computational Phage Biodiscovery Group.
 ---
-{% for post in site.posts %}<article class="card"><h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>{{ post.excerpt }}</article>{% else %}<p>Forskningsnyheter och uppdateringar publiceras här.</p>{% endfor %}
+{% include news-list.html %}

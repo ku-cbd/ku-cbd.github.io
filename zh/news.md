@@ -4,5 +4,6 @@ layout: default
 permalink: /zh/news/
 lang: zh
 translation_key: news
+summary: 计算噬菌体生物发现团队的最新研究进展、项目资助、论文发表与学术会议动态。
 ---
-{% for post in site.posts %}<article class="card"><h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>{{ post.excerpt }}</article>{% else %}<p>研究动态与团队公告将在此发布。</p>{% endfor %}
+{% include news-list.html %}

@@ -1,0 +1,246 @@
+# Group news entries in reverse chronological order.
+# Categories: research, events, funding, publications.
+
+- id: ponyphages-muk-map-for-cure
+  category: research
+  project_key: muk-map-for-cure
+  date:
+    en: 4 December 2026
+    da: 4. december 2026
+    sv: 4 december 2026
+    de: 4. Dezember 2026
+    el: 4 Δεκεμβρίου 2026
+    zh: 2026 年 12 月 4 日
+  title:
+    en: "PonyPhages: Exploring the Equine Phageome"
+    da: "PonyPhages: Udforskning af hestens fagom"
+    sv: "PonyPhages: Utforskning av hästens fagom"
+    de: "PonyPhages: Erforschung des equinen Phagoms"
+    el: "PonyPhages: Εξερεύνηση του φαγώματος των ίππων"
+    zh: "PonyPhages：探索马匹噬菌体组"
+  paragraphs:
+    en:
+      - "Tine Rikke Jørgensen was awarded the MUK MAP for Cure grant from Hesteafgiftsfonden. The project is a national baseline study that aims to establish the first systematic nationwide characterisation of the bacterial ecology associated with equine pastern dermatitis in Danish horses."
+      - "The project will establish a scientific reference framework for future research into disease aetiology, epidemiology and targeted treatment strategies."
+    da:
+      - "Tine Rikke Jørgensen har modtaget bevillingen MUK MAP for Cure fra Hesteafgiftsfonden. Projektet er et nationalt baseline-studie, som skal etablere den første systematiske, landsdækkende kortlægning af den bakterielle økologi forbundet med muk hos danske heste."
+      - "Projektet skaber et videnskabeligt referencegrundlag for fremtidig forskning i sygdommens ætiologi, epidemiologi og målrettede behandlingsstrategier."
+    sv:
+      - "Tine Rikke Jørgensen har tilldelats anslaget MUK MAP for Cure från Hesteafgiftsfonden. Projektet är en nationell baslinjestudie för att genomföra den första systematiska, rikstäckande kartläggningen av den bakteriella ekologin vid mugg hos danska hästar."
+      - "Studien ska skapa en vetenskaplig referensram för framtida forskning om sjukdomens orsaker, epidemiologi och riktade behandlingsstrategier."
+    de:
+      - "Tine Rikke Jørgensen hat die Förderung MUK MAP for Cure von Hesteafgiftsfonden erhalten. Die nationale Basisstudie soll die erste systematische landesweite Charakterisierung der bakteriellen Ökologie bei Mauke dänischer Pferde erstellen."
+      - "Das Projekt schafft eine wissenschaftliche Referenzgrundlage für zukünftige Forschung zu Ätiologie, Epidemiologie und gezielten Behandlungsstrategien."
+    el:
+      - "Η Tine Rikke Jørgensen έλαβε τη χρηματοδότηση MUK MAP for Cure από το Hesteafgiftsfonden. Το έργο αποτελεί εθνική μελέτη αναφοράς για την πρώτη συστηματική πανεθνική χαρτογράφηση της βακτηριακής οικολογίας της δερματίτιδας μεσοκυνίου σε άλογα της Δανίας."
+      - "Το έργο θα δημιουργήσει ένα επιστημονικό πλαίσιο αναφοράς για μελλοντική έρευνα σχετικά με την αιτιολογία, την επιδημιολογία και τις στοχευμένες θεραπευτικές στρατηγικές."
+    zh:
+      - "Tine Rikke Jørgensen 获得 Hesteafgiftsfonden 资助的 MUK MAP for Cure 项目。这项全国性基线研究旨在首次系统绘制丹麦马匹系部皮炎相关的细菌生态学图谱。"
+      - "该项目将为未来病因学、流行病学及靶向治疗策略研究建立科学参考框架。"
+  link_label:
+    en: "Read about MUK MAP for Cure →"
+    da: "Læs om MUK MAP for Cure →"
+    sv: "Läs om MUK MAP for Cure →"
+    de: "Mehr über MUK MAP for Cure →"
+    el: "Διαβάστε για το MUK MAP for Cure →"
+    zh: "了解 MUK MAP for Cure 项目 →"
+
+- id: qilu-phage-forum-2026
+  category: events
+  date:
+    en: 13–15 November 2026
+    da: 13.–15. november 2026
+    sv: 13–15 november 2026
+    de: 13.–15. November 2026
+    el: 13–15 Νοεμβρίου 2026
+    zh: 2026 年 11 月 13–15 日
+  title:
+    en: "11th Qilu Phage Forum in China"
+    da: "11. Qilu Phage Forum i Kina"
+    sv: "11:e Qilu Phage Forum i Kina"
+    de: "11. Qilu Phage Forum in China"
+    el: "11ο Qilu Phage Forum στην Κίνα"
+    zh: "第十一届齐鲁噬菌体论坛在中国济南举行"
+  paragraphs:
+    en:
+      - "Thomas Sicheritz-Pontén and Martha Clokie, together with Professor Yuqing Liu, co-organised the 11th Qilu Phage Forum in Jinan, China. The forum brought together international researchers to discuss recent advances in bacteriophage biology, phage therapy, computational phage discovery and biotechnology, strengthening scientific collaborations between China and Europe."
+    da:
+      - "Thomas Sicheritz-Pontén og Martha Clokie var sammen med professor Yuqing Liu medarrangører af det 11. Qilu Phage Forum i Jinan, Kina. Forummet samlede internationale forskere om nye fremskridt inden for bakteriofagbiologi, fagterapi, beregningsbaseret fagopdagelse og bioteknologi og styrkede forskningssamarbejdet mellem Kina og Europa."
+    sv:
+      - "Thomas Sicheritz-Pontén och Martha Clokie var tillsammans med professor Yuqing Liu medarrangörer av det 11:e Qilu Phage Forum i Jinan, Kina. Mötet samlade internationella forskare kring nya framsteg inom fagbiologi, fagterapi, beräkningsbaserad fagupptäckt och bioteknik samt stärkte samarbetet mellan Kina och Europa."
+    de:
+      - "Thomas Sicheritz-Pontén und Martha Clokie organisierten gemeinsam mit Professor Yuqing Liu das 11. Qilu Phage Forum in Jinan, China. Internationale Forschende diskutierten aktuelle Fortschritte in Phagenbiologie, Phagentherapie, computergestützter Phagenentdeckung und Biotechnologie und vertieften die Zusammenarbeit zwischen China und Europa."
+    el:
+      - "Ο Thomas Sicheritz-Pontén και η Martha Clokie, μαζί με τον Καθηγητή Yuqing Liu, συνδιοργάνωσαν το 11ο Qilu Phage Forum στο Jinan της Κίνας. Το συνέδριο συγκέντρωσε διεθνείς ερευνητές γύρω από τις εξελίξεις στη βιολογία φάγων, τη φαγοθεραπεία, την υπολογιστική ανακάλυψη φάγων και τη βιοτεχνολογία, ενισχύοντας τη συνεργασία Κίνας και Ευρώπης."
+    zh:
+      - "Thomas Sicheritz-Pontén 教授与 Martha Clokie 教授携手刘玉庆教授，在中国济南共同组织召开了第十一届齐鲁噬菌体论坛。论坛汇聚国际学者，围绕噬菌体生物学、噬菌体治疗、计算噬菌体发现与生物技术前沿进展展开交流，进一步深化了中欧科研合作。"
+
+- id: isfev-athens-2026
+  category: events
+  date:
+    en: 6–10 September 2026
+    da: 6.–10. september 2026
+    sv: 6–10 september 2026
+    de: 6.–10. September 2026
+    el: 6–10 Σεπτεμβρίου 2026
+    zh: 2026 年 9 月 6–10 日
+  title:
+    en: "International Society for Food and Environmental Virology Conference"
+    da: "International Society for Food and Environmental Virology Conference"
+    sv: "International Society for Food and Environmental Virology Conference"
+    de: "Konferenz der International Society for Food and Environmental Virology"
+    el: "Συνέδριο International Society for Food and Environmental Virology"
+    zh: "国际食品与环境病毒学学会（ISFEV）第九届学术会议"
+  paragraphs:
+    en:
+      - "Panos Kalatzis co-organised the 9th International Society for Food and Environmental Virology (ISFEV) Conference, held at the Hellenic Pasteur Institute in Athens, Greece. The conference brought together researchers working on viral diversity, ecology, food safety, environmental virology and emerging applications of virus research."
+    da:
+      - "Panos Kalatzis var medarrangør af den 9. International Society for Food and Environmental Virology (ISFEV)-konference ved Hellenic Pasteur Institute i Athen, Grækenland. Konferencen samlede forskere inden for viral diversitet, økologi, fødevaresikkerhed, miljøvirologi og nye anvendelser af virusforskning."
+    sv:
+      - "Panos Kalatzis var medarrangör av den 9:e International Society for Food and Environmental Virology (ISFEV)-konferensen vid Hellenic Pasteur Institute i Aten, Grekland. Konferensen samlade forskare inom viral mångfald, ekologi, livsmedelssäkerhet, miljövirologi och nya tillämpningar av virusforskning."
+    de:
+      - "Panos Kalatzis war Mitorganisator der 9. Konferenz der International Society for Food and Environmental Virology (ISFEV) am Hellenic Pasteur Institute in Athen, Griechenland. Die Tagung brachte Forschende aus den Bereichen virale Vielfalt, Ökologie, Lebensmittelsicherheit, Umweltvirologie und neue Anwendungen der Virusforschung zusammen."
+    el:
+      - "Ο Πάνος Καλατζής συνδιοργάνωσε το 9ο Συνέδριο της International Society for Food and Environmental Virology (ISFEV) στο Ελληνικό Ινστιτούτο Παστέρ στην Αθήνα. Το συνέδριο συγκέντρωσε ερευνητές στους τομείς της ιικής ποικιλότητας, της οικολογίας, της ασφάλειας τροφίμων, της περιβαλλοντικής ιολογίας και των νέων εφαρμογών της ιολογικής έρευνας."
+    zh:
+      - "Panos Kalatzis 助理教授在希腊雅典希腊巴斯德研究所共同组织了第九届国际食品与环境病毒学学会（ISFEV）大会。会议汇聚全球学者，探讨病毒多样性、生态学、食品安全、环境病毒学及病毒研究的新兴应用。"
+
+- id: third-leo-grant-nsti-2026
+  category: funding
+  project_key: leo-nsti-therapeutics
+  date:
+    en: July 2026
+    da: Juli 2026
+    sv: Juli 2026
+    de: Juli 2026
+    el: Ιούλιος 2026
+    zh: 2026 年 7 月
+  title:
+    en: "Third LEO Foundation Grant for Phage Therapeutics"
+    da: "Tredje LEO Fondet-bevilling til fagterapi"
+    sv: "Tredje anslaget från LEO Foundation för fagterapi"
+    de: "Dritte Förderung der LEO Foundation für Phagentherapeutika"
+    el: "Τρίτη χρηματοδότηση από το LEO Foundation για φαγοθεραπευτικά"
+    zh: "获利奥基金会第三项噬菌体疗法研究资助"
+  paragraphs:
+    en:
+      - "Thomas Sicheritz-Pontén and Martha Clokie have been awarded their third LEO Foundation grant for research targeting Group A Streptococcus."
+      - "The project, Building on discovery to develop a phage therapeutic for Group A Streptococcus necrotising soft tissue infection, builds upon previous discoveries and aims to translate fundamental phage research into therapeutic approaches against this severe bacterial infection."
+    da:
+      - "Thomas Sicheritz-Pontén og Martha Clokie har modtaget deres tredje bevilling fra LEO Fondet til forskning rettet mod gruppe A-streptokokker."
+      - "Projektet bygger videre på gruppens tidligere opdagelser med målet om at omsætte grundlæggende fagforskning til terapeutiske løsninger mod nekrotiserende bløddelsinfektion."
+    sv:
+      - "Thomas Sicheritz-Pontén och Martha Clokie har beviljats sitt tredje anslag från LEO Foundation för forskning riktad mot grupp A-streptokocker."
+      - "Projektet bygger vidare på tidigare upptäckter för att omsätta grundläggande fagforskning till terapeutiska strategier mot nekrotiserande mjukdelsinfektion."
+    de:
+      - "Thomas Sicheritz-Pontén und Martha Clokie haben ihre dritte Förderung der LEO Foundation für die Forschung gegen Gruppe-A-Streptokokken erhalten."
+      - "Das Projekt knüpft an frühere Entdeckungen an und zielt darauf ab, grundlegende Phagenforschung in therapeutische Ansätze gegen nekrotisierende Weichteilinfektionen zu überführen."
+    el:
+      - "Ο Thomas Sicheritz-Pontén και η Martha Clokie έλαβαν την τρίτη τους χρηματοδότηση από το LEO Foundation για έρευνα κατά του στρεπτόκοκκου ομάδας Α."
+      - "Το έργο αξιοποιεί προηγούμενες ανακαλύψεις με στόχο τη μετάφραση της βασικής έρευνας σε θεραπευτικές προσεγγίσεις κατά των νεκρωτικών λοιμώξεων μαλακών μορίων."
+    zh:
+      - "Thomas Sicheritz-Pontén 教授与 Martha Clokie 教授围绕 A 群链球菌研究获得利奥基金会（LEO Foundation）第三项资助。"
+      - "该项目基于前期发现，致力于将基础噬菌体研究成果转化为针对坏死性软组织感染的治疗方案。"
+  link_label:
+    en: "View project details →"
+    da: "Se projektoplysninger →"
+    sv: "Se projektuppgifter →"
+    de: "Projektdetails ansehen →"
+    el: "Δείτε στοιχεία έργου →"
+    zh: "查看项目详情 →"
+
+- id: baps-nature-microbiology-2026
+  category: publications
+  project_key: project-baps
+  external_url: https://doi.org/10.1038/s41564-025-02203-4
+  external_label:
+    en: "Nature Microbiology DOI"
+    da: "Nature Microbiology DOI"
+    sv: "Nature Microbiology DOI"
+    de: "Nature Microbiology DOI"
+    el: "Nature Microbiology DOI"
+    zh: "Nature Microbiology DOI"
+  date:
+    en: January 2026
+    da: Januar 2026
+    sv: Januari 2026
+    de: Januar 2026
+    el: Ιανουάριος 2026
+    zh: 2026 年 1 月
+  title:
+    en: "Hidden Phage Diversity Revealed in Nature Microbiology"
+    da: "Skjult fagdiversitet afdækket i Nature Microbiology"
+    sv: "Dold fagdiversitet avslöjad i Nature Microbiology"
+    de: "Verborgene Phagenvielfalt in Nature Microbiology entdeckt"
+    el: "Κρυμμένη ποικιλότητα φάγων αποκαλύπτεται στο Nature Microbiology"
+    zh: "BAPS 研究于 Nature Microbiology 揭示隐藏的噬菌体多样性"
+  paragraphs:
+    en:
+      - "Our BAPS study, published in Nature Microbiology, reveals an extensive reservoir of previously overlooked bacteriophages within publicly available bacterial genome assemblies."
+      - "Through the computational analysis of more than 3.6 million bacterial genome assemblies, we identified 119,510 complete lytic phage genomes associated with 1,226 bacterial species. The study demonstrates the potential of large-scale computational biodiscovery to expand our understanding of phage diversity and identify candidates for therapeutic and biotechnological applications."
+    da:
+      - "Vores BAPS-studie i Nature Microbiology afslører et omfattende reservoir af hidtil oversete bakteriofager i offentligt tilgængelige bakterielle genomsamlinger."
+      - "Gennem beregningsanalyse af over 3,6 millioner bakteriegenomer identificerede vi 119.510 komplette lytiske faggenomer forbundet med 1.226 bakteriearter, hvilket viser potentialet i storskala beregningsbaseret biodiscovery."
+    sv:
+      - "Vår BAPS-studie i Nature Microbiology avslöjar en omfattande reservoar av tidigare förbisedda bakteriofager i offentliga bakteriegenom."
+      - "Genom beräkningsanalys av över 3,6 miljoner bakteriegenom identifierade vi 119 510 kompletta lytiska faggenom kopplade till 1 226 bakteriearter, vilket visar kraften i storskalig beräkningsbaserad biodiscovery."
+    de:
+      - "Unsere in Nature Microbiology veröffentlichte BAPS-Studie deckt ein umfangreiches Reservoir bisher übersehener Bakteriophagen in öffentlichen Bakteriengenomen auf."
+      - "Durch die computergestützte Analyse von über 3,6 Millionen Bakteriengenomen identifizierten wir 119.510 vollständige lytische Phagengenome aus 1.226 Bakterienarten."
+    el:
+      - "Η μελέτη μας BAPS, δημοσιευμένη στο Nature Microbiology, αποκαλύπτει μια εκτεταμένη δεξαμενή παραβλεπόμενων βακτηριοφάγων σε δημόσιες συναρμολογήσεις βακτηριακών γονιδιωμάτων."
+      - "Μέσω υπολογιστικής ανάλυσης άνω των 3,6 εκατομμυρίων βακτηριακών γονιδιωμάτων εντοπίσαμε 119.510 πλήρη λυτικά γονιδιώματα φάγων σε 1.226 βακτηριακά είδη."
+    zh:
+      - "我们发表于 Nature Microbiology 的 BAPS 研究在公共细菌基因组组装序列中揭示了庞大的、此前被忽视的噬菌体宝库。"
+      - "通过对超过 360 万个细菌基因组组装序列的计算挖掘，我们鉴定出与 1,226 种细菌相关的 119,510 个完整裂解性噬菌体基因组，展现了大规模计算生物发现的潜力。"
+  link_label:
+    en: "Explore the BAPS project →"
+    da: "Udforsk BAPS-projektet →"
+    sv: "Utforska BAPS-projektet →"
+    de: "Mehr zum BAPS-Projekt →"
+    el: "Εξερευνήστε το έργο BAPS →"
+    zh: "了解 BAPS 项目 →"
+
+- id: leo-twin-endolysins-2025
+  category: funding
+  project_key: leo-twin-endolysins
+  date:
+    en: December 2025
+    da: December 2025
+    sv: December 2025
+    de: Dezember 2025
+    el: Δεκέμβριος 2025
+    zh: 2025 年 12 月
+  title:
+    en: "LEO Foundation Awards DKK 4 Million for Twin Endolysin Research"
+    da: "LEO Fondet bevilger 4 mio. kr. til forskning i tvillinge-endolysiner"
+    sv: "LEO Foundation beviljar 4 miljoner DKK till forskning om tvilling-endolysiner"
+    de: "LEO Foundation vergibt 4 Millionen DKK für Zwillings-Endolysin-Forschung"
+    el: "Το LEO Foundation απονέμει 4 εκατ. DKK για έρευνα στις δίδυμες ενδολυσίνες"
+    zh: "利奥基金会资助 400 万丹麦克朗支持双生内溶素研究"
+  paragraphs:
+    en:
+      - "The LEO Foundation has awarded DKK 4 million to a research project investigating phage-encoded twin endolysins, a previously unrecognised arrangement of paired bacterial cell wall degrading enzymes encoded by bacteriophages."
+      - "Led by Thomas Sicheritz-Pontén, with Ed Galyov and Martha Clokie as co-principal investigators, the project aims to uncover the biological mechanisms underlying these enzyme systems and explore their potential as novel antibacterial therapeutics."
+    da:
+      - "LEO Fondet har bevilget 4 millioner kroner til et forskningsprojekt om fagkodede tvillinge-endolysiner, en tidligere uopdaget ordning af parvise cellevægsnedbrydende enzymer i bakteriofager."
+      - "Under ledelse af Thomas Sicheritz-Pontén med Ed Galyov og Martha Clokie som medansvarlige skal projektet afdække de biologiske mekanismer bag disse enzymsystemer og deres antibakterielle potentiale."
+    sv:
+      - "LEO Foundation har beviljat 4 miljoner DKK till ett forskningsprojekt om fagkodade tvilling-endolysiner, ett tidigare oupptäckt arrangemang av parade cellväggsnedbrytande enzymer hos bakteriofager."
+      - "Under ledning av Thomas Sicheritz-Pontén, med Ed Galyov och Martha Clokie som medansvariga, ska projektet klarlägga mekanismerna bakom enzymsystemen och deras antibakteriella potential."
+    de:
+      - "Die LEO Foundation hat 4 Millionen DKK für ein Forschungsprojekt zu phagenkodierten Zwillings-Endolysinen vergeben, einer bislang unerkannten Anordnung gepaarter zellwandabbauender Enzyme."
+      - "Unter der Leitung von Thomas Sicheritz-Pontén mit Ed Galyov und Martha Clokie als Co-PIs untersucht das Projekt die biologischen Mechanismen dieser Enzymsysteme und ihr antibakterielles Potenzial."
+    el:
+      - "Το LEO Foundation ενέκρινε χρηματοδότηση 4 εκατομμυρίων DKK για έργο που μελετά τις φαγοκωδικοποιημένες δίδυμες ενδολυσίνες, μια έως πρόσφατα άγνωστη διάταξη ζευγών ενζύμων αποδόμησης του βακτηριακού κυτταρικού τοιχώματος."
+      - "Υπό την καθοδήγηση του Thomas Sicheritz-Pontén, με συν-υπεύθυνους τους Ed Galyov και Martha Clokie, το έργο διερευνά τους βιολογικούς μηχανισμούς και το αντιβακτηριακό τους δυναμικό."
+    zh:
+      - "利奥基金会（LEO Foundation）向噬菌体编码的双生内溶素研究项目资助 400 万丹麦克朗，探索噬菌体中此前未被认识的成对细胞壁裂解酶系统。"
+      - "项目由 Thomas Sicheritz-Pontén 教授牵头，Ed Galyov 副教授与 Martha Clokie 教授担任共同负责人，致力于揭示其生物学机制并探索作为新型抗菌药物的潜力。"
+  link_label:
+    en: "View project details →"
+    da: "Se projektoplysninger →"
+    sv: "Se projektuppgifter →"
+    de: "Projektdetails ansehen →"
+    el: "Δείτε στοιχεία έργου →"
+    zh: "查看项目详情 →"

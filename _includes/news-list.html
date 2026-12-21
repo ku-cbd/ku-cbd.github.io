@@ -1,0 +1,38 @@
+{% assign lang_projects = site.projects | where: 'lang', lang %}
+{% assign en_projects = site.projects | where: 'lang', 'en' %}
+<ol class="news-list">
+  {% for item in site.data.news %}
+    {% assign item_date = item.date[lang] | default: item.date.en %}
+    {% assign item_title = item.title[lang] | default: item.title.en %}
+    {% assign item_paras = item.paragraphs[lang] | default: item.paragraphs.en %}
+    {% assign cat_key = 'news_cat_' | append: item.category %}
+    {% assign cat_label = ui[cat_key] | default: item.category %}
+    {% assign proj = nil %}
+    {% if item.project_key %}
+      {% assign proj = lang_projects | where: 'translation_key', item.project_key | first %}
+      {% unless proj %}{% assign proj = en_projects | where: 'translation_key', item.project_key | first %}{% endunless %}
+    {% endif %}
+    <li class="news-item" id="{{ item.id }}">
+      <div class="news-meta">
+        <span class="news-date">{{ item_date }}</span>
+        <span class="news-tag news-cat-{{ item.category }}">{{ cat_label }}</span>
+      </div>
+      <h2 class="news-title">{{ item_title }}</h2>
+      <div class="news-body">
+        {% for para in item_paras %}
+          <p>{{ para }}</p>
+        {% endfor %}
+      </div>
+      {% if proj or item.external_url %}
+        <div class="news-links">
+          {% if proj %}
+            <a class="news-link" href="{{ proj.url | relative_url }}">{{ item.link_label[lang] | default: item.link_label.en | default: ui.overview_link }}</a>
+          {% endif %}
+          {% if item.external_url %}
+            <a class="pub-link" href="{{ item.external_url }}">{{ item.external_label[lang] | default: item.external_label.en | default: 'DOI' }}</a>
+          {% endif %}
+        </div>
+      {% endif %}
+    </li>
+  {% endfor %}
+</ol>

@@ -4,5 +4,6 @@ layout: default
 permalink: /news/
 lang: en
 translation_key: news
+summary: Research announcements, funding awards, publications and conference updates from the Computational Phage Biodiscovery Group.
 ---
-{% for post in site.posts %}<article class="card"><h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>{{ post.excerpt }}</article>{% else %}<p>Research announcements and updates will appear here.</p>{% endfor %}
+{% include news-list.html %}
