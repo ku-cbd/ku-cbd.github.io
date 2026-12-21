@@ -3,11 +3,11 @@ title: Nastya Gade
 layout: default
 group: member
 order: 3
-summary: BAPS, Phager, GP3, Aquaculture
+summary: PhD student · BAPS, Phager, GP3, Aquaculture
 lang: en
 translation_key: person-nastya-gade
 ---
-Research member in the Computational Phage Biodiscovery Group, Globe Institute, University of Copenhagen.
+PhD student in the Computational Phage Biodiscovery Group, Globe Institute, University of Copenhagen.
 
 ### Research areas and projects
 

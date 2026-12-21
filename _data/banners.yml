@@ -381,3 +381,12 @@ project-flavokg:
   alt:
     en: Illustrated scientific knowledge graph connecting bacteriophages, bacterial hosts, protein structures, genomes and experimental interaction data.
     da: Illustreret videnskabelig vidensgraf, der forbinder bakteriofager, bakterielle værter, proteinstrukturer, genomer og eksperimentelle interaktionsdata.
+
+project-non-tailed-viruses:
+  pencil:
+    file: phageevolution.jpg
+    width: 1800
+    height: 900
+  alt:
+    en: Graphite scientific illustration showing capsid architecture, genome rings, comparative alignments and evolutionary relationships of bacterial viruses.
+    da: Blyantsillustration af kapsidarkitektur, genomkort, sammenlignende sekvensanalyser og evolutionære slægtskaber hos bakterievira.

@@ -14,6 +14,7 @@ computational-biodiscovery:
     - project-flavokg
     - project-phager
     - project-baps
+    - project-non-tailed-viruses
     - project-endolysins
     - project-depolymerases
 
@@ -25,6 +26,7 @@ phage-biology:
     - project-phage-ecology
     - project-baps
     - project-phageclouds
+    - project-non-tailed-viruses
     - project-endolysins
     - project-depolymerases
 

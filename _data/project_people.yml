@@ -4,6 +4,7 @@
 project-baps:
   - person-alexander-perfilyev
   - person-nastya-gade
+  - person-caroline-winther-have
   - person-bent-petersen
 
 leo-twin-endolysins:
@@ -31,6 +32,10 @@ project-klebreach:
 project-flavokg:
   - person-panos-kalatzis
   - person-alexander-perfilyev
+
+project-non-tailed-viruses:
+  - person-panos-kalatzis
+  - person-zhuotong-huang
 
 diversea:
   - person-alexander-perfilyev
