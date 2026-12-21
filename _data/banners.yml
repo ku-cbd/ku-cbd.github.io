@@ -1,0 +1,196 @@
+# Shared illustration banners keyed by translation_key.
+# All language variants inherit the same artwork unless overridden in page front matter
+# using `banner: <key-or-filename>` (or `banner: false` to suppress).
+
+home:
+  file: home.jpg
+  width: 1800
+  height: 1012
+  alt:
+    en: Natural history atlas plate depicting a Nordic coastal landscape, brass microscope, antique globe, four bacteriophage morphologies, phage-bacteria interactions and an open volume with circular genome maps, protein structures and a phylogenetic tree.
+    da: Naturhistorisk atlasillustration med et nordisk kystlandskab, messingmikroskop, globus, fire bakteriofag-morfologier, interaktioner mellem fager og bakterier samt en åben bog med cirkulære genomkort, proteinstrukturer og et fylogenetisk træ.
+    sv: Naturhistorisk atlasillustration med ett nordiskt kustlandskap, mässingsmikroskop, jordglob, fyra bakteriofagmorfologier samt cirkulära genomkartor, proteinstrukturer och ett fylogenetiskt träd.
+    de: Naturhistorische Atlasillustration mit nordischer Küstenlandschaft, Messingmikroskop, Globus, vier Bakteriophagen-Morphologien sowie zirkulären Genomkarten, Proteinstrukturen und einem phylogenetischen Baum.
+    zh: 维多利亚自然史图谱风格插画，描绘北欧海岸景观、黄铜显微镜、地球仪、四种形态各异的噬菌体、噬菌体与细菌相互作用，以及呈现环形基因组图、蛋白质结构和系统发育树的科学典籍。
+
+publications:
+  file: publications.jpg
+  width: 1800
+  height: 1012
+  alt:
+    en: Natural history plate of leather-bound scientific monographs and open illustrated volumes showing circular genome rings, phylogenetic trees, bacterial colonies and diverse bacteriophage morphologies alongside a magnifying glass, inkwell, quill and brass dividers.
+    da: Naturhistorisk illustration af indbundne videnskabelige værker og opslåede bøger med cirkulære genomkort, fylogenetiske træer, bakteriekolonier og forskellige bakteriofager sammen med forstørrelsesglas, blækhus, fjerpen og passer.
+
+research:
+  file: research.jpg
+  width: 1800
+  height: 771
+  alt:
+    en: Natural history illustration plate depicting bacteriophage morphology, aquatic and terrestrial microbial habitats, a brass microscope, globe and field notebooks.
+    da: Naturhistorisk illustration med bakteriofagers morfologi, mikrobielle levesteder i vand og på land, et messingmikroskop, en globus og feltnotesbøger.
+
+projects:
+  file: projects.jpg
+  width: 1800
+  height: 771
+  alt:
+    en: Natural history field study illustration with an expedition tent by a river, a brass microscope, specimen bottles, an agar plate and an open notebook showing bacteriophages and bacteria.
+    da: Naturhistorisk feltstudieillustration med et telt ved en å, et messingmikroskop, prøveflasker, en agarplade og en åben notesbog med bakteriofager og bakterier.
+
+resources:
+  file: resources.jpg
+  width: 1800
+  height: 771
+  alt:
+    en: Scientific study illustration combining a laboratory workbench, circular genome maps, protein structures, network diagrams, a microscope and bacteriophage morphology.
+    da: Videnskabelig illustration af et arbejdsbord med cirkulære genomkort, proteinstrukturer, netværksdiagrammer, et mikroskop og bakteriofager.
+
+people:
+  file: people.jpg
+  width: 1800
+  height: 771
+  alt:
+    en: Natural history expedition illustration showing field researchers collecting water samples along a Nordic fjord alongside a field camp, microscope, specimen chest, compass, open notebook, marine microbes and bacteriophages.
+    da: Naturhistorisk ekspeditionsillustration med feltforskere, der indsamler vandprøver ved en nordisk fjord, sammen med teltlejr, mikroskop, prøvekasse, kompas, feltnotesbog, marine mikrober og bakteriofager.
+
+phage-engineering:
+  file: phageengineering.jpg
+  width: 1800
+  height: 771
+  alt:
+    en: Exploded anatomical illustration plate of bacteriophage components including capsid, collar, tail sheath and baseplate, flanked by laboratory instruments and notebooks.
+    da: Anatomisk oversigtsillustration af en bakteriofags dele, herunder kapsid, krave, haleskede og bundplade, omgivet af laboratorieinstrumenter og notesbøger.
+
+muk-map-for-cure:
+  file: ponyphages2.jpg
+  width: 1800
+  height: 771
+  alt:
+    en: Natural history illustration depicting a horse in a wooden stable, rural pasture, brass microscope, sample bottles, agar plate with bacterial colonies, field notebook and bacteriophages.
+    da: Naturhistorisk illustration af en hest i en træstald, fold og landskab, messingmikroskop, prøveflasker, agarplade med bakteriekolonier, feltnotesbog og bakteriofager.
+
+ponyphages:
+  file: ponyphages.jpg
+  width: 1800
+  height: 600
+  alt:
+    en: Natural history illustration of a horse in a stable alongside a microscope, sample bottles, agar plate, field notebook and bacteriophages.
+    da: Naturhistorisk illustration af en hest i en stald sammen med mikroskop, prøveflasker, agarplade, feltnotesbog og bakteriofager.
+
+salmonphages:
+  file: salmonphages.jpg
+  width: 1800
+  height: 600
+  alt:
+    en: Natural history illustration of a Nordic fjord with aquaculture pens, Atlantic salmon, marine bacteria, bacteriophages and phylogenetic genome charts.
+    da: Naturhistorisk illustration af en nordisk fjord med akvakultur, atlantisk laks, marine bakterier, bakteriofager og fylogenetiske genomdiagrammer.
+
+leo-nsti:
+  file: nsti.jpg
+  width: 1800
+  height: 771
+  alt:
+    en: Scientific plate illustrating a skin tissue cross-section, streptococcal chains viewed through a magnifying lens, bacteriophages and laboratory glassware.
+    da: Videnskabelig illustration af et hudtværsnit, streptokokkæder set gennem et forstørrelsesglas, bakteriofager og laboratorieglas.
+
+leo-nsti-therapeutics:
+  file: nsti.jpg
+  width: 1800
+  height: 771
+  alt:
+    en: Scientific plate illustrating a skin tissue cross-section, streptococcal chains viewed through a magnifying lens, bacteriophages and laboratory glassware.
+    da: Videnskabelig illustration af et hudtværsnit, streptokokkæder set gennem et forstørrelsesglas, bakteriofager og laboratorieglas.
+
+nsti:
+  file: nsti.jpg
+  width: 1800
+  height: 771
+  alt:
+    en: Scientific plate illustrating a skin tissue cross-section, streptococcal chains viewed through a magnifying lens, bacteriophages and laboratory glassware.
+    da: Videnskabelig illustration af et hudtværsnit, streptokokkæder set gennem et forstørrelsesglas, bakteriofager og laboratorieglas.
+
+gp3-pasteurella:
+  file: gp3.jpg
+  width: 1800
+  height: 771
+  alt:
+    en: Natural history illustration of a Nordic fjord and marine aquaculture, Atlantic salmon, marine microbial diversity, bacteriophages and field sampling notes.
+    da: Naturhistorisk illustration af en nordisk fjord med akvakultur, atlantisk laks, marin mikrobiel diversitet, bakteriofager og feltnoter.
+
+gp3:
+  file: gp3.jpg
+  width: 1800
+  height: 771
+  alt:
+    en: Natural history illustration of a Nordic fjord and marine aquaculture, Atlantic salmon, marine microbial diversity, bacteriophages and field sampling notes.
+    da: Naturhistorisk illustration af en nordisk fjord med akvakultur, atlantisk laks, marin mikrobiel diversitet, bakteriofager og feltnoter.
+
+project-phageclouds:
+  file: phageclouds.jpg
+  width: 1800
+  height: 1012
+  alt:
+    en: Natural history atlas plate depicting a hand-inked circular genomic similarity network of bacteriophage clusters linked to diverse phage morphologies, circular genome maps, evolutionary trees and open study folios.
+
+project-phageleads:
+  file: phageleads.jpg
+  width: 1800
+  height: 1012
+  alt:
+    en: Victorian microbiology laboratory workbench with brass microscope, culture dishes, specimen vials, open comparative phage genome notebook, lytic infection medallions and a central circular cluster screening diagram.
+
+project-klebreach:
+  file: klebreach.jpg
+  width: 1800
+  height: 1012
+  alt:
+    en: Anatomical natural history plate showing a cross-section of an encapsulated Klebsiella bacterium with bacteriophages interacting across the polysaccharide capsule, accompanied by magnified insets of sugar chains, receptor recognition and capsule degradation.
+
+project-phage-knowledge-graphs:
+  file: phage-knowledge-graphs.jpg
+  width: 1800
+  height: 1012
+  alt:
+    en: Illustrated scientific knowledge graph connecting medallions of diverse bacteriophages, bacterial hosts, protein structures, DNA fragments, aquatic habitats and scientific manuscripts via fine ink network edges.
+
+project-phager:
+  file: phager.jpg
+  width: 1800
+  height: 1012
+  alt:
+    en: Naturalist workbench illustration featuring a brass microscope, an unlabelled scientific compass rose encircled by diverse bacteriophages and DNA medallions, and open atlas sheets distinguishing phage genome fragments from bacterial chromosomes.
+
+project-endolysins:
+  file: endolysins.jpg
+  width: 1800
+  height: 1012
+  alt:
+    en: Victorian anatomical plate illustrating modular bacteriophage endolysin ribbon domains cleaving a cross-linked bacterial peptidoglycan cell wall, flanked by phage and paired enzyme insets and laboratory instruments.
+
+leo-twin-endolysins:
+  file: endolysins.jpg
+  width: 1800
+  height: 1012
+  alt:
+    en: Victorian anatomical plate illustrating modular bacteriophage endolysin ribbon domains cleaving a cross-linked bacterial peptidoglycan cell wall, flanked by phage and paired enzyme insets and laboratory instruments.
+
+project-depolymerases:
+  file: depolymerases.jpg
+  width: 1800
+  height: 1012
+  alt:
+    en: Anatomical study plate showing elongated helical bacteriophage tailspike depolymerases, a phage baseplate interacting with branching bacterial surface polysaccharides, magnified carbohydrate cleavage insets and open structural notebooks.
+
+project-phage-ecology:
+  file: phage-ecology.jpg
+  width: 1800
+  height: 1012
+  alt:
+    en: Natural history landscape connecting Nordic woodland, river, coastal waters and pasture with magnified microbial ecosystem medallions of diverse bacteriophages and a subtle unlabelled continuous ecological strategy triangle.
+
+project-baps:
+  file: baps.jpg
+  width: 1800
+  height: 1012
+  alt:
+    en: Natural history archive illustration featuring a central circular cluster planisphere of complete lytic bacteriophage genomes flanked by museum specimen drawers, genomic folios, independent circular phage genomes and diverse free phage morphologies.

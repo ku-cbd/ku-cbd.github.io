@@ -1,0 +1,117 @@
+<!doctype html>
+{% assign lang = page.lang | default: 'en' %}
+{% assign html_lang = lang %}
+{% if lang == 'zh' %}{% assign html_lang = 'zh-Hans' %}{% endif %}
+{% assign ui = site.data.languages[lang] | default: site.data.languages.en %}
+{% assign allpages = site.pages | concat: site.documents %}
+{% if page.translation_key %}
+  {% assign translations = allpages | where: 'translation_key', page.translation_key %}
+{% else %}
+  {% assign translations = '' | split: '' %}
+{% endif %}
+{% assign page_description = page.summary | default: page.subtitle %}
+{% assign active_theme = site.visual_theme | default: 'scientific-atlas' %}
+<html lang="{{ html_lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.home %}{{ site.title }}{% else %}{{ page.title | escape }} | {{ site.title }}{% endif %}</title>
+  {% if page_description %}<meta name="description" content="{{ page_description | strip_html | normalize_whitespace | escape }}">{% endif %}
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% if translations.size > 1 %}
+    {% for t in translations %}
+      {% assign t_lang = t.lang | default: 'en' %}
+      {% assign t_hreflang = t_lang %}
+      {% if t_lang == 'zh' %}{% assign t_hreflang = 'zh-Hans' %}{% endif %}
+      <link rel="alternate" hreflang="{{ t_hreflang }}" href="{{ t.url | absolute_url }}">
+      {% if t_lang == 'en' %}
+        <link rel="alternate" hreflang="x-default" href="{{ t.url | absolute_url }}">
+      {% endif %}
+    {% endfor %}
+  {% endif %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/themes/' | append: active_theme | append: '.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#content">{{ ui.skip }}</a>
+
+  <header class="site-header">
+    <div class="wrap mast">
+      <a class="brand" href="{% if lang == 'en' %}{{ '/' | relative_url }}{% else %}{{ lang | prepend: '/' | append: '/' | relative_url }}{% endif %}">
+        <span class="mark" aria-hidden="true">CBD</span>
+        <span class="brand-text">
+          <span class="brand-title">Computational Phage Biodiscovery Group</span>
+          <small class="brand-affiliation">Globe Institute · University of Copenhagen</small>
+        </span>
+      </a>
+
+      <nav class="languages" aria-label="Languages">
+        {% assign codes = 'en,da,sv,de,zh' | split: ',' %}
+        {% for code in codes %}
+          {% assign code_lang = code %}
+          {% if code == 'zh' %}{% assign code_lang = 'zh-Hans' %}{% endif %}
+          {% assign target = translations | where: 'lang', code | first %}
+          {% if target %}
+            <a lang="{{ code_lang }}" hreflang="{{ code_lang }}" href="{{ target.url | relative_url }}"{% if code == lang %} aria-current="page"{% endif %}>{{ site.data.languages[code].name }}</a>
+          {% else %}
+            <span class="lang-unavailable" aria-disabled="true" title="Translation unavailable">{{ site.data.languages[code].name }}</span>
+          {% endif %}
+        {% endfor %}
+      </nav>
+    </div>
+
+    <div class="nav-bar">
+      <nav class="wrap mainnav" aria-label="Primary navigation">
+        {% assign keys = 'home,research,projects,resources,publications,people,news,contact' | split: ',' %}
+        {% for key in keys %}
+          {% assign candidates = allpages | where: 'translation_key', key %}
+          {% assign target = candidates | where: 'lang', lang | first %}
+          {% unless target %}{% assign target = candidates | where: 'lang', 'en' | first %}{% endunless %}
+          {% if target %}
+            {% assign is_current = false %}
+            {% if page.url == target.url or page.collection == key %}
+              {% assign is_current = true %}
+            {% endif %}
+            <a href="{{ target.url | relative_url }}"{% if is_current %} aria-current="page"{% endif %}{% if target.lang != lang %} hreflang="{{ target.lang | default: 'en' }}"{% endif %}>{{ ui[key] }}{% if target.lang != lang %} <span class="lang-fallback" title="{{ ui.fallback }}">EN</span>{% endif %}</a>
+          {% endif %}
+        {% endfor %}
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="wrap">
+    {% unless page.home %}
+      <div class="page-head">
+        {% if page.collection and ui[page.collection] %}
+          <div class="eyebrow">{{ ui[page.collection] }}</div>
+        {% endif %}
+        <h1>{{ page.title }}</h1>
+        <div class="head-rule" aria-hidden="true"></div>
+      </div>
+      {% include banner.html %}
+    {% endunless %}
+
+    {% if page.image %}
+      <img class="detail-image" src="{{ page.image | relative_url }}" alt="{{ page.title | escape }}" decoding="async">
+    {% endif %}
+
+    <div class="prose">
+      {{ content }}
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-org">Computational Phage Biodiscovery Group · Globe Institute · University of Copenhagen</p>
+      <p class="footer-links">
+        <a href="https://globe.ku.dk/research/hologenomics/sicheritz-group/">{{ ui.official }}</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://github.com/ku-cbd">GitHub</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

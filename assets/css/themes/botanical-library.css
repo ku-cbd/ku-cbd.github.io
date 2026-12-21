@@ -1,0 +1,26 @@
+/* Theme: Victorian botanical library
+ * Deep forest green, ivory, burgundy, and antique brass.
+ */
+
+:root {
+  --page-bg: #F7F4EA;
+  --header-bg: #203D32;
+  --header-text: #F7F4EA;
+  --header-muted: #C6D5CD;
+  --nav-bg: #345346;
+  --nav-text: #F0F3EC;
+  --heading: #203D32;
+  --text: #35352F;
+  --muted: #5A5C52;
+  --muted-light: #93AA9E;
+  --hero-bg: #E3E8D9;
+  --primary: #783F45;
+  --primary-hover: #5D2E33;
+  --accent: #B39758;
+  --accent-bright: #D9C184;
+  --accent-text: #7A622A;
+  --card-bg: #FFFCF5;
+  --border: #C5C6AE;
+  --border-subtle: #DCE0CE;
+  --footer-bg: #E3E8D9;
+}

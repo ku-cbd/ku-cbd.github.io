@@ -1,0 +1,26 @@
+/* Theme: Victorian cabinet of curiosities
+ * Dark burgundy, oxblood, natural paper, deep petrol blue, and copper.
+ */
+
+:root {
+  --page-bg: #F6F0E5;
+  --header-bg: #492B35;
+  --header-text: #F6F0E5;
+  --header-muted: #D9C4CA;
+  --nav-bg: #633B43;
+  --nav-text: #F5ECE9;
+  --heading: #492B35;
+  --text: #38312D;
+  --muted: #645850;
+  --muted-light: #B2949C;
+  --hero-bg: #E9DCC6;
+  --primary: #28565C;
+  --primary-hover: #1D4146;
+  --accent: #B47D48;
+  --accent-bright: #DCAA76;
+  --accent-text: #855628;
+  --card-bg: #FFF9EE;
+  --border: #CCB99C;
+  --border-subtle: #E2D5C0;
+  --footer-bg: #E9DCC6;
+}

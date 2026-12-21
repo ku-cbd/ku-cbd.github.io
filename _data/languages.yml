@@ -1,0 +1,65 @@
+en:
+  name: English
+  home: Home
+  research: Research
+  projects: Projects
+  resources: Resources
+  publications: Publications
+  people: People
+  news: News
+  contact: Contact
+  skip: Skip to content
+  official: Official KU website
+  fallback: English version
+da:
+  name: Dansk
+  home: Forside
+  research: Forskning
+  projects: Projekter
+  resources: Ressourcer
+  publications: Publikationer
+  people: Personer
+  news: Nyheder
+  contact: Kontakt
+  skip: Gå til indhold
+  official: KU’s officielle hjemmeside
+  fallback: Engelsk version
+sv:
+  name: Svenska
+  home: Hem
+  research: Forskning
+  projects: Projekt
+  resources: Resurser
+  publications: Publikationer
+  people: Personer
+  news: Nyheter
+  contact: Kontakt
+  skip: Hoppa till innehållet
+  official: KU:s officiella webbplats
+  fallback: Engelsk version
+de:
+  name: Deutsch
+  home: Startseite
+  research: Forschung
+  projects: Projekte
+  resources: Ressourcen
+  publications: Publikationen
+  people: Personen
+  news: Aktuelles
+  contact: Kontakt
+  skip: Zum Inhalt
+  official: Offizielle KU-Website
+  fallback: Englische Version
+zh:
+  name: 简体中文
+  home: 首页
+  research: 研究
+  projects: 项目
+  resources: 工具与资源
+  publications: 论文
+  people: 团队
+  news: 新闻
+  contact: 联系
+  skip: 跳转到正文
+  official: 哥本哈根大学官方网站
+  fallback: 英文版

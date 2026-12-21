@@ -1,0 +1,24 @@
+# Jekyll build outputs and caches
+/_site/
+/.sass-cache/
+/.jekyll-cache/
+/.jekyll-metadata
+
+# Local Ruby/Bundler directories
+/.bundle/
+/vendor/
+
+# Editor, OS, and backup files
+.DS_Store
+*.bak
+*~
+
+# Local working archives, internal notes, grant documents, and raw originals
+/images/
+/project_docs/
+/ku-cbd.github.io/
+/ku-cbd.github.io_v1/
+/HANDOFF.md
+/DESIGN-NOTES.md
+/KU-web-team.md
+/add-website-illustrations.py

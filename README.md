@@ -1,13 +1,30 @@
-# Group website draft
+# Computational Phage Biodiscovery Group (KU-CBD)
 
-Native GitHub Pages / Jekyll. No custom Actions, Node or external hosting.
+Public research website of the Computational Phage Biodiscovery Group, Section for Hologenomics, Globe Institute, University of Copenhagen, led by Professor Thomas Sicheritz-Pontén.
 
-## Publish
-Check whether ku-cbd/ku-cbd.github.io already exists. Do not overwrite existing content. Create a public repository if absent, copy these files into its root, commit and push. In Settings > Pages select Deploy from a branch, main, / (root). Check the deployment log and public site. Existing project sites such as /BAPS/ should be checked after deployment.
+- **Public site:** https://ku-cbd.github.io/
+- **Official KU group page:** https://globe.ku.dk/research/hologenomics/sicheritz-group/
 
-## Maintain
-Edit Markdown in _projects, _research, _resources, _people; add publications to _data/publications.yml; add news as _posts/YYYY-MM-DD-title.md with title and layout: default. Push changes. Project dates are quoted ISO strings and status is evaluated at build time. Add English projects with lang: en and dates. Danish translations are excluded from the overview.
+## Stack
 
-## Before publishing
-MUK content is based on supplied text. Confirm funder approval for external hosting and retain the KU results commitment. Other grant entries are intentionally omitted until official details are verified (LEO, GP3 and other projects). Verify resource links, complete the publication citation, add staff and approved photographs/logos. No KU logo is included. Check the existing organisation site and institutional branding rules. KU-web-team.md is a separate handover draft, excluded from the website. Jekyll build has not been run in this environment.
-# ku-cbd.github.io
+Built with native Jekyll and GitHub Pages (Markdown, YAML data, Liquid templates, HTML, and CSS), with no custom build pipelines or external backend dependencies.
+
+## Structure
+
+- `_projects/` — Funded grants (`kind` unset, dated for Current/Upcoming/Completed grouping) and ongoing research projects (`kind: research`).
+- `_research/` — Core research themes.
+- `_resources/` — Software, databases, and scientific platforms.
+- `_people/` — Group members.
+- `_data/` — Shared metadata (`banners.yml`, `languages.yml`, `navigation.yml`, `publications.yml`).
+- `da/`, `sv/`, `de/`, `zh/` — Selected multilingual pages linked via `lang` and `translation_key`.
+- `assets/css/themes/` — Interchangeable colour themes (`scientific-atlas`, `botanical-library`, `cabinet-of-curiosities`), selected via `visual_theme` in `_config.yml`.
+
+## Local preview
+
+Requires Ruby 3.3 and Bundler:
+
+```sh
+./preview.sh
+```
+
+Then open `http://localhost:4000/`.

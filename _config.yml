@@ -1,0 +1,37 @@
+title: Computational Phage Biodiscovery Group
+url: https://ku-cbd.github.io
+baseurl: ''
+visual_theme: scientific-atlas
+markdown: kramdown
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+  research:
+    output: true
+    permalink: /research/:name/
+  resources:
+    output: true
+    permalink: /resources/:name/
+  people:
+    output: true
+    permalink: /people/:name/
+exclude:
+- README.md
+- KU-web-team.md
+- DESIGN-NOTES.md
+- HANDOFF.md
+- add-website-illustrations.py
+- images/
+- project_docs/
+- ku-cbd.github.io/
+- ku-cbd.github.io_v1/
+- Gemfile
+- Gemfile.lock
+- Gemfile~
+- preview.sh
+- assets/css/style.css.bak
+- assets/css/style.css~
+- _layouts/default.html.bak
+- vendor/
+- .bundle/

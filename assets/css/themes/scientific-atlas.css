@@ -1,0 +1,26 @@
+/* Theme: Victorian scientific atlas
+ * Deep Prussian blue, antique ivory, burnished copper, and botanical green.
+ */
+
+:root {
+  --page-bg: #F8F5ED;
+  --header-bg: #183747;
+  --header-text: #F8F5ED;
+  --header-muted: #C7D4DB;
+  --nav-bg: #244858;
+  --nav-text: #EEF2F0;
+  --heading: #183747;
+  --text: #35332F;
+  --muted: #5C5951;
+  --muted-light: #8A9CA6;
+  --hero-bg: #EDE5D5;
+  --primary: #3E6553;
+  --primary-hover: #2E4E3F;
+  --accent: #AD7043;
+  --accent-bright: #D69B6C;
+  --accent-text: #8A532B;
+  --card-bg: #FFFDF7;
+  --border: #C9B48C;
+  --border-subtle: #E1D5BE;
+  --footer-bg: #EDE5D5;
+}

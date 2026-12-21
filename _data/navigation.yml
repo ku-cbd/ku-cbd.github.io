@@ -1,0 +1,16 @@
+- label: Home
+  url: /
+- label: Research
+  url: /research/
+- label: Projects
+  url: /projects/
+- label: Resources
+  url: /resources/
+- label: Publications
+  url: /publications/
+- label: People
+  url: /people/
+- label: News
+  url: /news/
+- label: Contact
+  url: /contact/

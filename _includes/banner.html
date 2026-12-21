@@ -1,0 +1,34 @@
+{% unless page.banner == false %}
+  {% assign banner_lang = page.lang | default: 'en' %}
+  {% assign banner_entry = nil %}
+  {% assign banner_filename = nil %}
+  {% if page.banner %}
+    {% if site.data.banners[page.banner] %}
+      {% assign banner_entry = site.data.banners[page.banner] %}
+    {% else %}
+      {% assign banner_filename = page.banner %}
+    {% endif %}
+  {% elsif page.translation_key and site.data.banners[page.translation_key] %}
+    {% assign banner_entry = site.data.banners[page.translation_key] %}
+  {% endif %}
+  {% if banner_entry %}
+    {% assign banner_filename = banner_entry.file %}
+  {% endif %}
+  {% if banner_filename %}
+    {% assign banner_path = banner_filename | prepend: '/assets/images/banners/' %}
+    {% assign banner_file = site.static_files | where: 'path', banner_path | first %}
+    {% if banner_file %}
+      {% assign banner_alt = page.banner_alt %}
+      {% unless banner_alt %}
+        {% if banner_entry and banner_entry.alt %}
+          {% assign banner_alt = banner_entry.alt[banner_lang] | default: banner_entry.alt.en | default: '' %}
+        {% else %}
+          {% assign banner_alt = '' %}
+        {% endif %}
+      {% endunless %}
+      <figure class="page-banner">
+        <img src="{{ banner_path | relative_url }}" alt="{{ banner_alt | escape }}"{% if banner_entry.width and banner_entry.height %} width="{{ banner_entry.width }}" height="{{ banner_entry.height }}"{% endif %} decoding="async">
+      </figure>
+    {% endif %}
+  {% endif %}
+{% endunless %}
