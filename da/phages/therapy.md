@@ -76,4 +76,4 @@ Intet fagbaseret lægemiddel til mennesker har i dag markedsføringstilladelse i
 
 I Danmark findes intet fagbaseret lægemiddel med markedsføringstilladelse. Den første danske patient blev i 2023 behandlet for en kronisk *Pseudomonas aeruginosa*-infektion i en aortaprotese efter godkendelse fra Lægemiddelstyrelsen, med fager fra Bruxelles og et magistrelt lægemiddel fremstillet af sygehusapoteket ([Ugeskrift for Læger, januar 2024](https://ugeskriftet.dk/nyhed/doren-er-abnet-til-bakteriofagterapi-i-danmark)).
 
-Vores egen forskningsgruppe arbejder med translationel fagforskning mod alvorlige bakterielle infektioner, herunder [fagterapi mod gruppe A-streptokokker i nekrotiserende bløddelsinfektion (NSTI)]({{ '/projects/leo-nsti-therapeutics/' | relative_url }}). Se også [alle vores projekter]({{ '/da/projects/' | relative_url }}).
+Vores egen forskningsgruppe arbejder med translationel fagforskning mod alvorlige bakterielle infektioner, herunder [fagterapi mod gruppe A-streptokokker i nekrotiserende bløddelsinfektion (NSTI)]({{ '/da/projects/leo-nsti-therapeutics/' | relative_url }}). Se også [alle vores projekter]({{ '/da/projects/' | relative_url }}).

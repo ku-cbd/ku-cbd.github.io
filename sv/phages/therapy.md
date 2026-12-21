@@ -60,4 +60,4 @@ Under 2026 inledde EU finansieringen av tre kliniska prövningar genom Horizon E
 
 Inget fagbaserat humanläkemedel har ännu marknadsgodkännande i EU, men regelverken utvecklas snabbt: Europeiska farmakopén antog ett allmänt kapitel om fagläkemedel (5.31, i kraft sedan januari 2025) och EMA publicerade i oktober 2025 ett utkast till kvalitetsriktlinje för humanläkemedel. I Belgien är magistrella fagberedningar tillåtna sedan 2018, och i Danmark behandlades den första patienten 2023 efter tillstånd från Lægemiddelstyrelsen.
 
-Inom vår grupp bedrivs translationell forskning om fagterapi mot grupp A-streptokocker vid [nekrotiserande mjukdelsinfektion (NSTI)]({{ '/projects/leo-nsti-therapeutics/' | relative_url }}).
+Inom vår grupp bedrivs translationell forskning om fagterapi mot grupp A-streptokocker vid [nekrotiserande mjukdelsinfektion (NSTI)]({{ '/sv/projects/leo-nsti-therapeutics/' | relative_url }}).

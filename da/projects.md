@@ -5,7 +5,7 @@ lang: da
 translation_key: projects
 permalink: /da/projects/
 ---
-Vores forskning omfatter grundlæggende fagbiologi, beregningsbaseret opdagelse og translationel forskning. Eksternt finansierede bevillinger vises adskilt fra gruppens løbende forskningsprojekter. Hvor en projektside endnu kun findes på engelsk, linker titlen til den engelske projektside.
+Vores forskning omfatter grundlæggende fagbiologi, beregningsbaseret opdagelse og translationel forskning. Eksternt finansierede bevillinger vises adskilt fra gruppens løbende forskningsprojekter.
 
 {% assign today = site.time | date: "%Y-%m-%d" %}
 {% assign en_funded = site.projects | where: "lang", "en" | where_exp: "p", "p.kind != 'research'" | sort: "start_date" | reverse %}

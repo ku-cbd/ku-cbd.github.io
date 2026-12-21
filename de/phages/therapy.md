@@ -60,4 +60,4 @@ Seit 2026 fördert die EU über Horizon Europe drei klinische Phagentherapiestud
 
 Bislang besitzt kein Phagenarzneimittel für den Menschen eine EU-Marktzulassung, doch die regulatorischen Standards entwickeln sich rasch: Das Europäische Arzneibuch führte das allgemeine Kapitel 5.31 ein (gültig seit Januar 2025), und die EMA veröffentlichte im Oktober 2025 einen Leitlinienentwurf zur Qualität humaner Phagenpräparate. In Belgien sind magistrale Phagenzubereitungen seit 2018 zulässig, und in Dänemark wurde 2023 der erste Patient nach behördlicher Genehmigung behandelt.
 
-Unsere Gruppe forscht unter anderem an Phagentherapeutika gegen Gruppe-A-Streptokokken bei [nekrotisierenden Weichteilinfektionen (NSTI)]({{ '/projects/leo-nsti-therapeutics/' | relative_url }}).
+Unsere Gruppe forscht unter anderem an Phagentherapeutika gegen Gruppe-A-Streptokokken bei [nekrotisierenden Weichteilinfektionen (NSTI)]({{ '/de/projects/leo-nsti-therapeutics/' | relative_url }}).

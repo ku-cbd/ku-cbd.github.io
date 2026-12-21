@@ -5,13 +5,14 @@ permalink: /el/projects/
 lang: el
 translation_key: projects
 ---
-Η έρευνά μας εκτείνεται από τη θεμελιώδη βιολογία φάγων και την υπολογιστική βιοανακάλυψη έως τη μεταφραστική έρευνα. Τα εξωτερικά χρηματοδοτούμενα έργα παρουσιάζονται ξεχωριστά από τα συνεχιζόμενα ερευνητικά προγράμματα της ομάδας (αναλυτικές σελίδες έργων στα αγγλικά).
+Η έρευνά μας εκτείνεται από τη θεμελιώδη βιολογία φάγων και την υπολογιστική βιοανακάλυψη έως τη μεταφραστική έρευνα. Τα εξωτερικά χρηματοδοτούμενα έργα παρουσιάζονται ξεχωριστά από τα συνεχιζόμενα ερευνητικά προγράμματα της ομάδας.
 
 {% assign today = site.time | date: "%Y-%m-%d" %}
-{% assign funded_projects = site.projects | where: "lang", "en" | where_exp: "p", "p.kind != 'research'" | sort: "start_date" | reverse %}
+{% assign en_funded = site.projects | where: "lang", "en" | where_exp: "p", "p.kind != 'research'" | sort: "start_date" | reverse %}
+{% assign el_funded = site.projects | where: "lang", "el" %}
 {% assign labels = "Current,Upcoming,Completed" | split: "," %}
 {% for label in labels %}
-{% capture category_items %}{% for p in funded_projects %}{% assign status = "Current" %}{% if p.start_date > today %}{% assign status = "Upcoming" %}{% elsif p.end_date < today %}{% assign status = "Completed" %}{% endif %}{% if status == label %}<li class="project-item"><div class="project-main"><h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3><p class="project-subtitle">{{ p.subtitle }}</p></div><div class="project-meta"><span class="project-period">{{ p.period }}</span><span class="project-funder">{{ p.funder }}</span></div></li>{% endif %}{% endfor %}{% endcapture %}
+{% capture category_items %}{% for p in en_funded %}{% assign status = "Current" %}{% if p.start_date > today %}{% assign status = "Upcoming" %}{% elsif p.end_date < today %}{% assign status = "Completed" %}{% endif %}{% if status == label %}{% assign localized = el_funded | where: "translation_key", p.translation_key | first %}{% assign item = localized | default: p %}<li class="project-item"><div class="project-main"><h3><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h3><p class="project-subtitle">{{ item.subtitle }}</p></div><div class="project-meta"><span class="project-period">{{ item.period }}</span><span class="project-funder">{{ item.funder }}</span></div></li>{% endif %}{% endfor %}{% endcapture %}
 {% assign trimmed = category_items | strip %}
 {% if trimmed != "" %}
 <section class="project-section">
