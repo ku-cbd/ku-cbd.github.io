@@ -21,6 +21,9 @@ These collaborations connect computational discovery with experimental validatio
         <div class="project-main">
           <h3>{{ c.name }}</h3>
           <p class="project-subtitle">{{ c.institution }}{% if c.focus %} · <span class="collab-focus">{{ c.focus }}</span>{% endif %}</p>
+          {% if c.secondary_institution %}
+            <p class="project-subtitle">{{ c.secondary_institution }}{% if c.secondary_focus %} · <span class="collab-focus">{{ c.secondary_focus }}</span>{% endif %}</p>
+          {% endif %}
         </div>
         <div class="project-meta">
           <span class="sector-tag sector-{{ c.sector | downcase }}">{{ c.sector }}</span>

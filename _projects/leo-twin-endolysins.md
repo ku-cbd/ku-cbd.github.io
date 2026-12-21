@@ -29,6 +29,6 @@ This basic research Serendipity project investigates why phages carry paired end
 ### Project details
 
 - **Principal investigator:** Professor Thomas Sicheritz-Pontén, Computational Phage Biodiscovery Group, University of Copenhagen
-- **Collaborating institution:** Becky Mayer Centre for Phage Research, University of Leicester (Professor Martha Clokie and Associate Professor Edouard Galyov)
+- **Collaborating institution:** Becky Mayer Centre for Phage Research, University of Leicester (Professor Martha Clokie and Associate Professor Ed Galyov)
 - **Project period:** 1 July 2026 to 30 June 2028
 - **Funder:** LEO Foundation, Serendipity Grant (grant `LF-SE-25-800082`)
