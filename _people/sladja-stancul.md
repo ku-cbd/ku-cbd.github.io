@@ -2,7 +2,7 @@
 title: Sladja Stancul
 layout: default
 group: guest
-order: 4
+order: 5
 summary: Guest member
 lang: en
 translation_key: person-sladja-stancul

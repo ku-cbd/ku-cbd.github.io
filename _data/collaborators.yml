@@ -5,7 +5,7 @@
 - country: Denmark
   entries:
     - name: Lars Hestbjerg Hansen
-      institution: Aarhus University
+      institution: Department of Plant and Environmental Sciences (PLEN), University of Copenhagen
       sector: Academic
     - name: Hanne Ingmer
       institution: University of Copenhagen
@@ -32,21 +32,21 @@
     - name: Martha Clokie
       institution: Becky Mayer Centre for Phage Research, University of Leicester
       sector: Academic
-    - name: Andrew Millard
-      institution: Centre for Phage Research, University of Leicester
+    - name: Andy Millard
+      institution: Becky Mayer Centre for Phage Research, University of Leicester
       sector: Academic
     - name: Ed Galyov
       institution: Becky Mayer Centre for Phage Research, University of Leicester
       sector: Academic
       focus: Phage endolysins
-    - name: Amaya Albalat
-      institution: Institute of Aquaculture, University of Stirling
-      sector: Academic
-      focus: Aquaculture and seafood phage research
     - name: Ben Clokie
       institution: Institute of Aquaculture, University of Stirling
       sector: Academic
       focus: Aquaculture phage research
+    - name: Amaya Albalat
+      institution: Institute of Aquaculture, University of Stirling
+      sector: Academic
+      focus: Aquaculture and seafood phage research
 
 - country: Norway
   entries:
@@ -75,15 +75,26 @@
     - name: Sivachandran Parimannan
       institution: COMBio, AIMST University
       sector: Academic
+    - name: Yukgehnaish Kumarasan
+      institution: COMBio, AIMST University
+      sector: Academic
 
 - country: China
   entries:
-    - name: Yuqing Liu, Qing Zhang and Zhengjie Liu
+    - name: Yuqing Liu
       institution: Shandong Academy of Agricultural Sciences
       sector: Academic
       focus: Salmonella, Klebsiella and Riemerella phages
       secondary_institution: Danish-Chinese Center for Microinformatics
       secondary_focus: Computational biodiscovery
+    - name: Qing Zhang
+      institution: Shandong Academy of Agricultural Sciences
+      sector: Academic
+      focus: Salmonella, Klebsiella and Riemerella phages
+    - name: Zhengjie Liu
+      institution: Shandong Academy of Agricultural Sciences
+      sector: Academic
+      focus: Salmonella, Klebsiella and Riemerella phages
 
 - country: Brazil
   entries:
