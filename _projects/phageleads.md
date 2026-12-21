@@ -4,6 +4,8 @@ layout: default
 lang: en
 kind: research
 order: 2
+research_categories:
+  - Computational biodiscovery
 subtitle: Computational identification of phages for therapeutic applications
 translation_key: project-phageleads
 ---

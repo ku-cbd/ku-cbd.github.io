@@ -27,19 +27,27 @@ Our research spans fundamental phage biology, computational discovery and transl
 
 <section class="project-section">
   <h2 class="project-section-title">Ongoing research projects</h2>
-  <p class="project-section-intro">Core computational and biological research activities across the group, spanning phage genomics, enzymes, ecology and engineering.</p>
-  <ul class="project-list">
-    {% for p in research_projects %}
-      <li class="project-item project-item-research">
-        <div class="project-main">
-          <h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
-          <p class="project-subtitle">{{ p.subtitle }}</p>
-        </div>
-        <div class="project-meta">
-          <a class="project-arrow" href="{{ p.url | relative_url }}" aria-label="Read about {{ p.title | escape }}">Overview →</a>
-        </div>
-      </li>
-    {% endfor %}
-  </ul>
+  <p class="project-section-intro">Core computational, molecular and applied research activities across the group. Projects may span more than one theme.</p>
+
+  {% assign portfolio_categories = "Computational biodiscovery,Molecular phage biology,Applied phage research" | split: "," %}
+  {% for cat in portfolio_categories %}
+    {% assign cat_projects = research_projects | where_exp: "p", "p.research_categories contains cat" %}
+    {% if cat_projects.size > 0 %}
+      <h3 class="project-category-title">{{ cat }}</h3>
+      <ul class="project-list">
+        {% for p in cat_projects %}
+          <li class="project-item project-item-research">
+            <div class="project-main">
+              <h4><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h4>
+              <p class="project-subtitle">{{ p.subtitle }}</p>
+            </div>
+            <div class="project-meta">
+              <a class="project-arrow" href="{{ p.url | relative_url }}" aria-label="Read about {{ p.title | escape }}">Overview →</a>
+            </div>
+          </li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+  {% endfor %}
 </section>
 {% endif %}

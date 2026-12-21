@@ -21,22 +21,7 @@ translation_key: home
 <div class="atlas-rule" aria-hidden="true"><span>◆</span></div>
 
 <section class="editorial-band">
-  <h2 class="spotlight-heading">Udvalgt projekt</h2>
-  {% assign da_projects = site.projects | where: "lang", "da" %}
-  {% for project in da_projects %}
-    <article class="spotlight">
-      <a class="spotlight-media" href="{{ project.url | relative_url }}" tabindex="-1" aria-hidden="true">
-        <img src="{{ '/assets/images/cards/muk.jpg' | relative_url }}" alt="" width="720" height="480" decoding="async">
-      </a>
-      <div class="spotlight-body">
-        <div class="eyebrow">Nationalt baseline-studie</div>
-        <h3><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
-        <p>{{ project.subtitle }}</p>
-        <div class="spotlight-footer">
-          <span class="meta">{{ project.funder }} · {{ project.period }}</span>
-          <a class="spotlight-link" href="{{ project.url | relative_url }}">Læs om projektet →</a>
-        </div>
-      </div>
-    </article>
-  {% endfor %}
+  <h2>Vores forskning</h2>
+  <p class="focus-lead">Fagbiologi og evolution, beregningsbaseret biodiscovery, fag–vært-interaktioner, fagteknik og translationel forskning.</p>
+  <p><a href="{{ '/da/projects/' | relative_url }}">Se projekter på dansk →</a></p>
 </section>

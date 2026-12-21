@@ -3,7 +3,9 @@ title: BAPS
 layout: default
 lang: en
 kind: research
-order: 9
+order: 5
+research_categories:
+  - Computational biodiscovery
 subtitle: Discovering complete lytic phage genomes in bacterial genome assemblies
 translation_key: project-baps
 ---

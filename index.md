@@ -60,27 +60,3 @@ translation_key: home
     {% endfor %}
   </ul>
 </section>
-
-<div class="atlas-rule" aria-hidden="true"><span>◆</span></div>
-
-<section class="editorial-band">
-  <h2 class="spotlight-heading">Featured project</h2>
-  {% for project in site.projects %}
-    {% if project.featured and project.lang == "en" %}
-      <article class="spotlight">
-        <a class="spotlight-media" href="{{ project.url | relative_url }}" tabindex="-1" aria-hidden="true">
-          <img src="{{ '/assets/images/cards/muk.jpg' | relative_url }}" alt="" width="720" height="480" decoding="async">
-        </a>
-        <div class="spotlight-body">
-          <div class="eyebrow">Funded baseline study</div>
-          <h3><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
-          <p>{{ project.subtitle }}</p>
-          <div class="spotlight-footer">
-            <span class="meta">{{ project.funder }} · {{ project.period }}</span>
-            <a class="spotlight-link" href="{{ project.url | relative_url }}">Project overview →</a>
-          </div>
-        </div>
-      </article>
-    {% endif %}
-  {% endfor %}
-</section>

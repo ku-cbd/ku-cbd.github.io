@@ -661,6 +661,16 @@ hr {
   max-width: 68ch;
 }
 
+.project-category-title {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--accent-text);
+  margin: 22px 0 8px;
+}
+
 .project-list {
   list-style: none;
   padding: 0;
@@ -680,20 +690,25 @@ hr {
 }
 
 .project-main h2,
-.project-main h3 {
+.project-main h3,
+.project-main h4 {
+  font-family: var(--font-serif);
   font-size: 16.5px;
+  font-weight: 700;
   line-height: 1.32;
   margin: 0 0 3px;
 }
 
 .project-main h2 a,
-.project-main h3 a {
+.project-main h3 a,
+.project-main h4 a {
   color: var(--heading);
   text-decoration: none;
 }
 
 .project-main h2 a:hover,
-.project-main h3 a:hover {
+.project-main h3 a:hover,
+.project-main h4 a:hover {
   color: var(--primary);
   text-decoration: underline;
 }

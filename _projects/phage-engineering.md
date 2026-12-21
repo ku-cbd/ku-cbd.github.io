@@ -3,7 +3,9 @@ title: Phage Engineering
 layout: default
 lang: en
 kind: research
-order: 10
+order: 3
+research_categories:
+  - Molecular phage biology
 subtitle: Understanding and engineering the molecular machinery of bacteriophages
 translation_key: project-phage-engineering
 banner: phage-engineering

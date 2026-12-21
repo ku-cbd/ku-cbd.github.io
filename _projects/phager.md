@@ -3,7 +3,9 @@ title: Phager
 layout: default
 lang: en
 kind: research
-order: 5
+order: 4
+research_categories:
+  - Computational biodiscovery
 subtitle: Computational identification and characterisation of bacteriophages
 translation_key: project-phager
 ---

@@ -3,7 +3,9 @@ title: Phage Ecology
 layout: default
 lang: en
 kind: research
-order: 8
+order: 4
+research_categories:
+  - Molecular phage biology
 subtitle: From ecological strategies to microbial ecosystems
 translation_key: project-phage-ecology
 ---

@@ -4,6 +4,8 @@ layout: default
 lang: en
 kind: research
 order: 1
+research_categories:
+  - Computational biodiscovery
 subtitle: Mapping the genomic diversity of bacteriophages
 translation_key: project-phageclouds
 ---

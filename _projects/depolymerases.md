@@ -3,7 +3,9 @@ title: Depolymerases
 layout: default
 lang: en
 kind: research
-order: 7
+order: 2
+research_categories:
+  - Molecular phage biology
 subtitle: Understanding how bacteriophages recognise and degrade bacterial surface polysaccharides
 translation_key: project-depolymerases
 ---

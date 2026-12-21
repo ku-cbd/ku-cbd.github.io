@@ -3,7 +3,9 @@ title: Endolysins
 layout: default
 lang: en
 kind: research
-order: 6
+order: 1
+research_categories:
+  - Molecular phage biology
 subtitle: Discovering and characterising phage encoded antibacterial enzymes
 translation_key: project-endolysins
 ---

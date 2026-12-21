@@ -3,7 +3,9 @@ title: Phage Knowledge Graphs
 layout: default
 lang: en
 kind: research
-order: 4
+order: 3
+research_categories:
+  - Computational biodiscovery
 subtitle: Connecting the fragmented world of phage biology
 translation_key: project-phage-knowledge-graphs
 ---

@@ -3,7 +3,9 @@ title: KlebReach
 layout: default
 lang: en
 kind: research
-order: 3
+order: 2
+research_categories:
+  - Applied phage research
 subtitle: Predicting phage interactions with Klebsiella capsules
 translation_key: project-klebreach
 ---
