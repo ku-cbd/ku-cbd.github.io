@@ -215,57 +215,89 @@ project-phageclouds:
   file: phageclouds.jpg
   width: 1800
   height: 1012
+  pencil:
+    file: phageclouds.jpg
+    width: 1800
+    height: 900
   alt:
-    en: Natural history atlas plate depicting a hand-inked circular genomic similarity network of bacteriophage clusters linked to diverse phage morphologies, circular genome maps, evolutionary trees and open study folios.
+    en: Scientific illustration depicting a genomic similarity network of bacteriophage clusters linked to diverse phage morphologies, comparative genome maps and evolutionary relationships.
 
 project-phageleads:
   file: phageleads.jpg
   width: 1800
   height: 1012
+  pencil:
+    file: phageleads.jpg
+    width: 1800
+    height: 1013
   alt:
-    en: Victorian microbiology laboratory workbench with brass microscope, culture dishes, specimen vials, open comparative phage genome notebook, lytic infection medallions and a central circular cluster screening diagram.
+    en: Microbiology laboratory illustration with culture dishes, specimen vials, comparative phage genome notebooks, lytic infection studies and therapeutic suitability screening clusters.
 
 project-klebreach:
   file: klebreach.jpg
   width: 1800
   height: 1012
+  pencil:
+    file: klebreach.jpg
+    width: 1800
+    height: 1013
   alt:
-    en: Anatomical natural history plate showing a cross-section of an encapsulated Klebsiella bacterium with bacteriophages interacting across the polysaccharide capsule, accompanied by magnified insets of sugar chains, receptor recognition and capsule degradation.
+    en: Anatomical scientific illustration showing a cross-section of an encapsulated Klebsiella bacterium with bacteriophages interacting across the polysaccharide capsule, accompanied by magnified insets of sugar chains, receptor recognition and capsule degradation.
 
 project-phage-knowledge-graphs:
   file: phage-knowledge-graphs.jpg
   width: 1800
   height: 1012
+  pencil:
+    file: phage-knowledge-graphs.jpg
+    width: 1800
+    height: 1013
   alt:
-    en: Illustrated scientific knowledge graph connecting medallions of diverse bacteriophages, bacterial hosts, protein structures, DNA fragments, aquatic habitats and scientific manuscripts via fine ink network edges.
+    en: Illustrated scientific knowledge graph connecting diverse bacteriophages, bacterial hosts, protein structures, DNA fragments, ecological habitats and scientific manuscripts via network edges.
 
 project-phager:
   file: phager.jpg
   width: 1800
   height: 1012
+  pencil:
+    file: phager.jpg
+    width: 1800
+    height: 1013
   alt:
-    en: Naturalist workbench illustration featuring a brass microscope, an unlabelled scientific compass rose encircled by diverse bacteriophages and DNA medallions, and open atlas sheets distinguishing phage genome fragments from bacterial chromosomes.
+    en: Scientific workbench illustration distinguishing bacteriophage genome fragments from bacterial chromosomes alongside diverse bacteriophage morphologies and comparative sequence sketches.
 
 project-endolysins:
   file: endolysins.jpg
   width: 1800
   height: 1012
+  pencil:
+    file: endolysins.jpg
+    width: 1800
+    height: 1013
   alt:
-    en: Victorian anatomical plate illustrating modular bacteriophage endolysin ribbon domains cleaving a cross-linked bacterial peptidoglycan cell wall, flanked by phage and paired enzyme insets and laboratory instruments.
+    en: Anatomical scientific illustration of modular bacteriophage endolysin domains cleaving a cross-linked bacterial peptidoglycan cell wall, flanked by phage and enzyme studies.
 
 leo-twin-endolysins:
   file: endolysins.jpg
   width: 1800
   height: 1012
+  pencil:
+    file: endolysins.jpg
+    width: 1800
+    height: 1013
   alt:
-    en: Victorian anatomical plate illustrating modular bacteriophage endolysin ribbon domains cleaving a cross-linked bacterial peptidoglycan cell wall, flanked by phage and paired enzyme insets and laboratory instruments.
+    en: Anatomical scientific illustration of modular bacteriophage endolysin domains cleaving a cross-linked bacterial peptidoglycan cell wall, flanked by phage and enzyme studies.
 
 project-depolymerases:
   file: depolymerases.jpg
   width: 1800
   height: 1012
+  pencil:
+    file: depolymerases.jpg
+    width: 1800
+    height: 1013
   alt:
-    en: Anatomical study plate showing elongated helical bacteriophage tailspike depolymerases, a phage baseplate interacting with branching bacterial surface polysaccharides, magnified carbohydrate cleavage insets and open structural notebooks.
+    en: Anatomical study showing elongated helical bacteriophage tailspike depolymerases, a phage baseplate interacting with branching bacterial surface polysaccharides and carbohydrate cleavage insets.
 
 project-phage-ecology:
   file: phage-ecology.jpg
@@ -282,8 +314,12 @@ project-baps:
   file: baps.jpg
   width: 1800
   height: 1012
+  pencil:
+    file: baps.jpg
+    width: 1800
+    height: 1013
   alt:
-    en: Natural history archive illustration featuring a central circular cluster planisphere of complete lytic bacteriophage genomes flanked by museum specimen drawers, genomic folios, independent circular phage genomes and diverse free phage morphologies.
+    en: Scientific archive illustration featuring a circular cluster planisphere of complete lytic bacteriophage genomes alongside independent circular phage genomes and diverse free phage morphologies.
 
 project-phages-in-aquaculture:
   file: aquaculture.jpg
