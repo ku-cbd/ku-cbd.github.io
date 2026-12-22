@@ -17,7 +17,7 @@ permalink: /sv/projects/leo-nsti/
 
 ### Översikt
 
-Nekrotiserande mjukdelsinfektioner (NSTI) är svåra, snabbt fortskridande hud- och mjukdelsinfektioner som oftast orsakas av grupp A-*Streptococcus* (*Streptococcus pyogenes*, GAS). Eftersom strikt lytiska fager mot kliniska GAS-stammar historiskt varit svåra att isolera kombinerade detta projekt klinisk mikrobiologi, experimentell fagupptäckt och beräkningsbaserad biodiscovery.
+Nekrotiserande mjukdelsinfektioner (NSTI) är svåra, snabbt fortskridande hud- och mjukdelsinfektioner som oftast orsakas av grupp A-*Streptococcus* (*Streptococcus pyogenes*, GAS). Eftersom lytiska fager mot kliniska GAS-stammar historiskt varit svåra att isolera kombinerade detta projekt klinisk mikrobiologi, experimentell fagupptäckt och beräkningsbaserad biodiscovery.
 
 ### Forskningssätt
 
@@ -29,7 +29,7 @@ Nekrotiserande mjukdelsinfektioner (NSTI) är svåra, snabbt fortskridande hud- 
 
 **Status:** Avslutat (1 april 2024 till 30 september 2026).
 
-- **Lytiska GAS-fager:** Isolerade och karakteriserade 19 strikt lytiska bakteriofager mot kliniska grupp A-streptokocker.
+- **Lytiska GAS-fager:** Isolerade och karakteriserade 19 lytiska bakteriofager mot kliniska grupp A-streptokocker.
 - **BAPS-ramverket:** Utvecklade och publicerade [BAPS]({{ '/sv/resources/baps/' | relative_url }})-katalogen i *Nature Microbiology* (Perfilyev et al., 2026, [DOI: 10.1038/s41564-025-02203-4](https://doi.org/10.1038/s41564-025-02203-4)).
 - **Följdanslag:** Resultaten ledde direkt till två nya anslag från LEO Foundation: [Utveckling av en fagterapi mot grupp A-streptokocker vid NSTI]({{ '/sv/projects/leo-nsti-therapeutics/' | relative_url }}) (`LF-OC-26-002987`) och [Fagkodade tvilling-endolysiner]({{ '/sv/projects/leo-twin-endolysins/' | relative_url }}) (`LF-SE-25-800082`).
 

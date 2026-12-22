@@ -17,7 +17,7 @@ permalink: /zh/projects/leo-nsti/
 
 ### 项目概述
 
-坏死性软组织感染（NSTI）是一种进展迅猛的重症皮肤与软组织感染，最常见致病菌为 A 群链球菌（*Streptococcus pyogenes*，GAS）。由于针对临床 GAS 菌株的严格裂解性噬菌体历史上极难分离，本项目结合临床微生物学、实验筛选与计算生物发现，为靶向噬菌体干预奠定基础。
+坏死性软组织感染（NSTI）是一种进展迅猛的重症皮肤与软组织感染，最常见致病菌为 A 群链球菌（*Streptococcus pyogenes*，GAS）。由于针对临床 GAS 菌株的裂解性噬菌体历史上极难分离，本项目结合临床微生物学、实验筛选与计算生物发现，为靶向噬菌体干预奠定基础。
 
 ### 研究路径
 
@@ -29,7 +29,7 @@ permalink: /zh/projects/leo-nsti/
 
 **项目状态：** 已结题（2024 年 4 月 1 日至 2026 年 9 月 30 日）。
 
-- **裂解性 GAS 噬菌体：** 成功分离并表征了 19 株针对临床 A 群链球菌的严格裂解性噬菌体。
+- **裂解性 GAS 噬菌体：** 成功分离并表征了 19 株针对临床 A 群链球菌的裂解性噬菌体。
 - **BAPS 发现目录：** 开发并在 *Nature Microbiology* 发表了 [BAPS]({{ '/zh/resources/baps/' | relative_url }}) 基因组导向发现资源（Perfilyev et al., 2026, [DOI: 10.1038/s41564-025-02203-4](https://doi.org/10.1038/s41564-025-02203-4)）。
 - **后续资助：** 本项目成果直接促成了两项新的利奥基金会资助项目：[开发面向 A 群链球菌 NSTI 的噬菌体药物]({{ '/zh/projects/leo-nsti-therapeutics/' | relative_url }})（`LF-OC-26-002987`）与[噬菌体编码的双生内溶素]({{ '/zh/projects/leo-twin-endolysins/' | relative_url }})（`LF-SE-25-800082`）。
 

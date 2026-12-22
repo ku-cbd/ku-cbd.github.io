@@ -17,7 +17,7 @@ permalink: /de/projects/leo-nsti/
 
 ### Überblick
 
-Nekrotisierende Weichteilinfektionen (NSTI) sind schwere, rasch fortschreitende Haut- und Weichteilinfektionen, meist ausgelöst durch Gruppe-A-*Streptococcus* (*Streptococcus pyogenes*, GAS). Da streng lytische Phagen gegen klinische GAS-Stämme lange schwer zu isolieren waren, verband dieses Projekt klinische Mikrobiologie, experimentelle Phagensuche und computergestützte Biodiscovery.
+Nekrotisierende Weichteilinfektionen (NSTI) sind schwere, rasch fortschreitende Haut- und Weichteilinfektionen, meist ausgelöst durch Gruppe-A-*Streptococcus* (*Streptococcus pyogenes*, GAS). Da lytische Phagen gegen klinische GAS-Stämme lange schwer zu isolieren waren, verband dieses Projekt klinische Mikrobiologie, experimentelle Phagensuche und computergestützte Biodiscovery.
 
 ### Forschungsansatz
 
@@ -29,7 +29,7 @@ Nekrotisierende Weichteilinfektionen (NSTI) sind schwere, rasch fortschreitende 
 
 **Status:** Abgeschlossen (1. April 2024 bis 30. September 2026).
 
-- **Lytische GAS-Phagen:** Isolierung und Charakterisierung von 19 streng lytischen Bakteriophagen gegen klinische GAS-Stämme.
+- **Lytische GAS-Phagen:** Isolierung und Charakterisierung von 19 lytischen Bakteriophagen gegen klinische GAS-Stämme.
 - **BAPS-Entdeckungsrahmen:** Entwicklung und Veröffentlichung des [BAPS]({{ '/de/resources/baps/' | relative_url }})-Katalogs in *Nature Microbiology* (Perfilyev et al., 2026, [DOI: 10.1038/s41564-025-02203-4](https://doi.org/10.1038/s41564-025-02203-4)).
 - **Anschlussförderungen:** Die Ergebnisse ermöglichten zwei Folgeprojekte der LEO Foundation: [Entwicklung eines Phagentherapeutikums gegen GAS-NSTI]({{ '/de/projects/leo-nsti-therapeutics/' | relative_url }}) (`LF-OC-26-002987`) und [Phagenkodierte Zwillings-Endolysine]({{ '/de/projects/leo-twin-endolysins/' | relative_url }}) (`LF-SE-25-800082`).
 

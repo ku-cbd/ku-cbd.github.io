@@ -16,7 +16,7 @@ translation_key: leo-nsti
 
 ### Overview
 
-Necrotising soft tissue infections (NSTIs) are severe, rapidly progressing skin and soft tissue infections most commonly caused by Group A *Streptococcus* (*Streptococcus pyogenes*, GAS). Because strictly lytic phages active against clinical GAS strains had historically proved difficult to isolate, this translational project combined clinical microbiology, experimental phage discovery and computational biodiscovery to establish a foundation for targeted phage-based interventions.
+Necrotising soft tissue infections (NSTIs) are severe, rapidly progressing skin and soft tissue infections most commonly caused by Group A *Streptococcus* (*Streptococcus pyogenes*, GAS). Because lytic phages active against clinical GAS strains had historically proved difficult to isolate, this translational project combined clinical microbiology, experimental phage discovery and computational biodiscovery to establish a foundation for targeted phage-based interventions.
 
 ### Research approach
 
@@ -28,7 +28,7 @@ Necrotising soft tissue infections (NSTIs) are severe, rapidly progressing skin 
 
 **Status:** Completed (1 April 2024 to 30 September 2026).
 
-- **Lytic GAS phages:** Isolated and characterised 19 strictly lytic bacteriophages active against clinical Group A *Streptococcus* strains.
+- **Lytic GAS phages:** Isolated and characterised 19 lytic bacteriophages active against clinical Group A *Streptococcus* strains.
 - **BAPS discovery framework:** Developed and published the [BAPS]({{ '/resources/baps/' | relative_url }}) genome-led discovery catalogue in *Nature Microbiology* (Perfilyev et al., 2026, [DOI: 10.1038/s41564-025-02203-4](https://doi.org/10.1038/s41564-025-02203-4)).
 - **Follow-on funding:** Outcomes directly enabled two subsequent LEO Foundation grants: [Developing a phage therapeutic for Group A Streptococcus NSTI]({{ '/projects/leo-nsti-therapeutics/' | relative_url }}) (`LF-OC-26-002987`) and [Phage-Encoded Twin Endolysins]({{ '/projects/leo-twin-endolysins/' | relative_url }}) (`LF-SE-25-800082`).
 

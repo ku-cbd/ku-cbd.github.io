@@ -17,7 +17,7 @@ permalink: /da/projects/leo-nsti/
 
 ### Oversigt
 
-Nekrotiserende bløddelsinfektioner (NSTI) er alvorlige, hurtigt fremadskridende hud- og bløddelsinfektioner, hyppigst forårsaget af gruppe A-*Streptococcus* (*Streptococcus pyogenes*, GAS). Da strengt lytiske fager mod kliniske GAS-stammer historisk har været vanskelige at isolere, kombinerede dette translationelle projekt klinisk mikrobiologi, eksperimentel fagopdagelse og beregningsbaseret biodiscovery for at skabe grundlag for målrettede fagbaserede behandlinger.
+Nekrotiserende bløddelsinfektioner (NSTI) er alvorlige, hurtigt fremadskridende hud- og bløddelsinfektioner, hyppigst forårsaget af gruppe A-*Streptococcus* (*Streptococcus pyogenes*, GAS). Da lytiske fager mod kliniske GAS-stammer historisk har været vanskelige at isolere, kombinerede dette translationelle projekt klinisk mikrobiologi, eksperimentel fagopdagelse og beregningsbaseret biodiscovery for at skabe grundlag for målrettede fagbaserede behandlinger.
 
 ### Forskningstilgang
 
@@ -29,7 +29,7 @@ Nekrotiserende bløddelsinfektioner (NSTI) er alvorlige, hurtigt fremadskridende
 
 **Status:** Afsluttet (1. april 2024 til 30. september 2026).
 
-- **Lytiske GAS-fager:** Isolerede og karakteriserede 19 strengt lytiske bakteriofager aktive mod kliniske gruppe A-streptokokker.
+- **Lytiske GAS-fager:** Isolerede og karakteriserede 19 lytiske bakteriofager aktive mod kliniske gruppe A-streptokokker.
 - **BAPS-opdagelsesramme:** Udviklede og publicerede [BAPS]({{ '/da/resources/baps/' | relative_url }})-kataloget i *Nature Microbiology* (Perfilyev et al., 2026, [DOI: 10.1038/s41564-025-02203-4](https://doi.org/10.1038/s41564-025-02203-4)).
 - **Opfølgende bevillinger:** Resultaterne muliggjorde direkte to nye bevillinger fra LEO Fondet: [Udvikling af en fagterapi mod gruppe A-streptokokker i NSTI]({{ '/da/projects/leo-nsti-therapeutics/' | relative_url }}) (`LF-OC-26-002987`) og [Fagkodede tvillinge-endolysiner]({{ '/da/projects/leo-twin-endolysins/' | relative_url }}) (`LF-SE-25-800082`).
 
