@@ -4,6 +4,7 @@ baseurl: ''
 visual_theme: scientific-atlas
 illustration_style: pencil
 show_style_switcher: false
+goatcounter_site: kucbd
 markdown: kramdown
 collections:
   projects:
